@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warzone Meta – loadout-uri, buff-uri și nerf-uri</title>
+<meta name="description" content="Loadout-urile meta din Warzone și toate buff-urile și nerf-urile pe fiecare armă, cu sursele oficiale.">
+<meta name="theme-color" content="#0f1210">
+<style>
+  :root{
+    --bg:#0f1210; --panel:#171b18; --panel2:#1e2420; --line:#2a322c;
+    --text:#e8ece9; --muted:#97a39a; --accent:#c8f25a;
+    --buff:#4ade80; --nerf:#f87171; --neutral:#fbbf24;
+    --t-abs:#f59e0b; --t-meta:#a3e635; --t-cont:#38bdf8; --t-avg:#94a3b8; --t-low:#64748b;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  header{padding:20px 16px 12px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#151a16,#0f1210)}
+  .wrap{max-width:1100px;margin:0 auto}
+  h1{margin:0;font-size:22px;letter-spacing:.5px;text-transform:uppercase}
+  h1 span{color:var(--accent)}
+  .sub{color:var(--muted);font-size:13px;margin-top:4px}
+  nav{position:sticky;top:0;z-index:5;background:rgba(15,18,16,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .tabs{display:flex;gap:4px;padding:8px 12px;overflow-x:auto}
+  .tab{flex:0 0 auto;background:none;border:1px solid var(--line);color:var(--muted);padding:8px 14px;border-radius:8px;font-weight:600;cursor:pointer;font-size:14px}
+  .tab.on{background:var(--accent);color:#111;border-color:var(--accent)}
+  main{padding:14px 12px 40px}
+  .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+  .search{flex:1 1 200px;background:var(--panel);border:1px solid var(--line);color:var(--text);padding:9px 12px;border-radius:8px;font-size:15px}
+  .chip{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:6px 10px;border-radius:999px;font-size:13px;cursor:pointer}
+  .chip.on{border-color:var(--accent);color:var(--accent)}
+  .note{background:var(--panel);border-left:3px solid var(--neutral);padding:8px 12px;border-radius:6px;color:var(--muted);font-size:13px;margin-bottom:14px}
+  .tier{margin:18px 0 8px;display:flex;align-items:center;gap:8px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;font-size:14px}
+  .tier i{width:10px;height:10px;border-radius:2px;display:inline-block}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;border-top:3px solid var(--tc,var(--line))}
+  .card h3{margin:0;font-size:17px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+  .meta{color:var(--muted);font-size:12.5px;margin-top:2px}
+  .badge{font-size:11px;font-weight:700;padding:2px 7px;border-radius:4px;text-transform:uppercase;white-space:nowrap;cursor:pointer;border:none}
+  .b-buff{background:rgba(74,222,128,.15);color:var(--buff)}
+  .b-nerf{background:rgba(248,113,113,.15);color:var(--nerf)}
+  .bar{height:4px;background:var(--panel2);border-radius:2px;margin:8px 0 2px;overflow:hidden}
+  .bar b{display:block;height:100%;background:var(--accent)}
+  .pick{font-size:11.5px;color:var(--muted)}
+  .lo{margin:10px 0 0;padding:0;list-style:none;border-top:1px dashed var(--line)}
+  .lo li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+  .lo li span:first-child{color:var(--muted)}
+  .lo li span:last-child{text-align:right;font-weight:600}
+  .noload{margin-top:10px;font-size:12.5px;color:var(--muted)}
+  .row{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}
+  .code{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;background:var(--panel2);padding:4px 8px;border-radius:5px;border:1px solid var(--line)}
+  .btn{background:var(--panel2);border:1px solid var(--line);color:var(--text);padding:4px 10px;border-radius:5px;font-size:12.5px;cursor:pointer}
+  .src{font-size:11.5px;color:var(--muted);margin-top:8px}
+  .changes{display:none;margin-top:8px;background:var(--panel2);border-radius:6px;padding:6px 10px}
+  .changes.open{display:block}
+  .ch{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:3px 0}
+  .ch .v{font-family:ui-monospace,Consolas,monospace;white-space:nowrap}
+  .up{color:var(--buff)} .down{color:var(--nerf)}
+  .patch{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}
+  .patch h2{margin:0 0 2px;font-size:18px}
+  .patch .date{color:var(--muted);font-size:13px}
+  .patch h4{margin:14px 0 6px;font-size:13px;text-transform:uppercase;color:var(--muted);letter-spacing:.5px}
+  .patch ul{margin:0;padding-left:18px}
+  .patch li{margin:2px 0}
+  .wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px}
+  .wbox{background:var(--panel2);border-radius:8px;padding:10px;border-left:3px solid var(--line)}
+  .wbox.buff{border-left-color:var(--buff)} .wbox.nerf{border-left-color:var(--nerf)}
+  .wbox h5{margin:0 0 4px;font-size:15px;display:flex;justify-content:space-between}
+  .empty{color:var(--muted);padding:30px;text-align:center}
+  footer{border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;padding:16px}
+  .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--accent);color:#111;padding:8px 14px;border-radius:8px;font-weight:700;opacity:0;transition:.2s;pointer-events:none}
+  .toast.show{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Warzone <span>Meta</span></h1>
+    <div class="sub" id="sub">Se încarcă…</div>
+  </div>
+</header>
+<nav>
+  <div class="wrap tabs" role="tablist">
+    <button class="tab on" data-view="br">Meta BR</button>
+    <button class="tab" data-view="resurgence">Resurgence</button>
+    <button class="tab" data-view="patches">Buff / Nerf</button>
+  </div>
+</nav>
+<main class="wrap" id="app"></main>
+<footer>
+  <div class="wrap">
+    Aplicație făcută de fani, gratuită, fără legătură cu Activision sau Raven Software.
+    Buff-urile și nerf-urile vin din patch notes-urile oficiale (callofduty.com). Clasamentele și loadout-urile vin de pe
+    <a href="https://codmunity.gg/" target="_blank" rel="noopener">CODMunity</a> și
+    <a href="https://wzstats.gg/" target="_blank" rel="noopener">WZStats</a>, cu link la fiecare.
+    Probleme: <a href="mailto:kooxvni@gmail.com">kooxvni@gmail.com</a>
+  </div>
+</footer>
+<div class="toast" id="toast">Copiat!</div>
+
+<script>
+const TIER_COLOR = {"Absolute Meta":"var(--t-abs)","Meta":"var(--t-meta)","Contender":"var(--t-cont)","Average":"var(--t-avg)","Below Average":"var(--t-low)"};
+const TIER_RO = {"Absolute Meta":"Absolute Meta","Meta":"Meta","Contender":"Contender","Average":"Mediu","Below Average":"Sub medie"};
+const ROLE_RO = {"Long Range":"Distanță lungă","Close Range":"Distanță scurtă","Sniper Support":"Suport sniper","Sniper":"Sniper"};
+const SLOT_RO = {"Optic":"Optică","Muzzle":"Muzzle","Barrel":"Țeavă","Underbarrel":"Underbarrel","Magazine":"Încărcător","Stock":"Pat","Rear Grip":"Mâner","Ammunition":"Muniție","Laser":"Laser","Bolt":"Închizător","Comb":"Comb","Apex":"Apex"};
+
+let META = null, PATCHES = [], view = "br", cat = "Toate", q = "";
+const $app = document.getElementById("app");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtDate = d => new Date(d + "T12:00:00").toLocaleDateString("ro-RO", {day:"numeric", month:"long", year:"numeric"});
+
+function pct(c){
+  if (typeof c.from !== "number" || typeof c.to !== "number" || c.from === 0) return "";
+  const p = (c.to - c.from) / c.from * 100;
+  return (p > 0 ? "+" : "") + p.toFixed(1).replace(".0", "") + "%";
+}
+function changeLine(c){
+  const cls = c.good ? "up" : "down";
+  const u = !c.unit ? "" : (c.unit === "x" || c.unit === "%") ? c.unit : " " + c.unit;
+  const val = c.text ? c.text : `${c.from}${u} → ${c.to}${u}`;
+  const p = pct(c);
+  return `<div class="ch"><span>${esc(c.stat)}</span><span class="v ${cls}">${esc(val)}${p ? ` (${p})` : ""}</span></div>`;
+}
+// ultima schimbare oficială pentru o armă
+function lastChange(name){
+  for (const p of PATCHES) {
+    const w = (p.weapons || []).find(x => x.name === name);
+    if (w) return { patch: p, w };
+  }
+  return null;
+}
+
+function weaponCard(w, tier, idx){
+  const lc = lastChange(w.name);
+  const id = "c" + idx;
+  const badge = lc ? `<button class="badge b-${lc.w.type}" data-toggle="${id}" title="Vezi detalii">${lc.w.type === "buff" ? "▲ buff" : "▼ nerf"} ${new Date(lc.patch.date).toLocaleDateString("ro-RO",{day:"numeric",month:"short"})}</button>` : "";
+  const changes = lc ? `<div class="changes" id="${id}">
+      <div class="pick" style="margin-bottom:4px">${esc(lc.patch.title)} · <a href="${esc(lc.patch.url)}" target="_blank" rel="noopener">patch notes oficiale</a></div>
+      ${lc.w.changes.map(changeLine).join("")}</div>` : "";
+  const maxPick = 18;
+  const pick = typeof w.pick === "number" ? `<div class="bar"><b style="width:${Math.min(100, w.pick / maxPick * 100)}%"></b></div><div class="pick">Popularitate: ${w.pick}%</div>` : "";
+  const lo = w.loadout ? `<ul class="lo">${w.loadout.map(([s, a]) => `<li><span>${esc(SLOT_RO[s] || s)}</span><span>${esc(a)}</span></li>`).join("")}</ul>` : `<div class="noload">Loadout-ul complet nu e public la sursă. ${w.loadoutSource ? `<a href="${esc(w.loadoutSource.url)}" target="_blank" rel="noopener">Vezi pe ${esc(w.loadoutSource.name)}</a>` : ""}</div>`;
+  const code = w.code ? `<div class="row"><span class="code">${esc(w.code)}</span><button class="btn" data-copy="${esc(w.code)}">Copiază codul</button></div>` : "";
+  const src = w.loadout && w.loadoutSource ? `<div class="src">Loadout: <a href="${esc(w.loadoutSource.url)}" target="_blank" rel="noopener">${esc(w.loadoutSource.name)}</a>${w.loadoutSource.updated ? " · " + fmtDate(w.loadoutSource.updated) : ""}</div>` : "";
+  return `<div class="card" style="--tc:${TIER_COLOR[tier] || "var(--line)"}">
+    <h3><span>${esc(w.name)}</span>${badge}</h3>
+    <div class="meta">${esc(w.category)} · ${esc(ROLE_RO[w.role] || w.role)}</div>
+    ${pick}${changes}${lo}${code}${src}
+  </div>`;
+}
+
+function renderMode(key){
+  const m = META.modes[key];
+  const cats = ["Toate", ...new Set(m.tiers.flatMap(t => t.weapons.map(w => w.category)))];
+  if (!cats.includes(cat)) cat = "Toate";
+  let idx = 0, out = "";
+  for (const t of m.tiers) {
+    const ws = t.weapons.filter(w => (cat === "Toate" || w.category === cat) && (!q || w.name.toLowerCase().includes(q)));
+    if (!ws.length) continue;
+    out += `<div class="tier"><i style="background:${TIER_COLOR[t.name]}"></i>${esc(TIER_RO[t.name] || t.name)} <span style="color:var(--muted);font-weight:500">(${ws.length})</span></div>
+            <div class="grid">${ws.map(w => weaponCard(w, t.name, key + idx++)).join("")}</div>`;
+  }
+  $app.innerHTML = `
+    <div class="toolbar">
+      <input class="search" id="q" placeholder="Caută armă…" value="${esc(q)}">
+    </div>
+    <div class="toolbar">${cats.map(c => `<button class="chip ${c === cat ? "on" : ""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("")}</div>
+    <div class="note">${esc(m.note)} Sursă: <a href="${esc(m.source.url)}" target="_blank" rel="noopener">${esc(m.source.name)}</a>. Apasă pe eticheta ▲/▼ ca să vezi ce s-a schimbat la armă.</div>
+    ${out || `<div class="empty">Nicio armă găsită.</div>`}`;
+  const inp = document.getElementById("q");
+  inp.addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); const pos = e.target.selectionStart; renderMode(key); const n = document.getElementById("q"); n.focus(); n.setSelectionRange(pos, pos); });
+}
+
+function renderPatches(){
+  $app.innerHTML = PATCHES.map(p => {
+    const buffs = p.weapons.filter(w => w.type === "buff").length, nerfs = p.weapons.filter(w => w.type === "nerf").length;
+    return `<div class="patch">
+      <h2>${esc(p.title)}</h2>
+      <div class="date">${fmtDate(p.date)} · ${p.weapons.length ? `<span class="up">${buffs} buff-uri</span> · <span class="down">${nerfs} nerf-uri</span> · ` : ""}<a href="${esc(p.url)}" target="_blank" rel="noopener">patch notes oficiale</a></div>
+      ${p.devNote ? `<div class="note" style="margin-top:10px">${esc(p.devNote)}</div>` : ""}
+      ${p.global && p.global.length ? `<h4>Schimbări generale</h4><ul>${p.global.map(g => `<li class="${g.good ? "up" : "down"}"><span style="color:var(--text)">${esc(g.text)}</span></li>`).join("")}</ul>` : ""}
+      ${p.weapons.length ? `<h4>Pe arme</h4><div class="wgrid">${p.weapons.map(w => `
+        <div class="wbox ${w.type}"><h5><span>${esc(w.name)}</span><span class="badge b-${w.type}">${w.type === "buff" ? "▲ buff" : "▼ nerf"}</span></h5>
+        <div class="meta" style="margin-bottom:4px">${esc(w.category)}</div>${w.changes.map(changeLine).join("")}</div>`).join("")}</div>` : ""}
+      ${p.newItems && p.newItems.length ? `<h4>Nou</h4><ul>${p.newItems.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}
+    </div>`;
+  }).join("");
+}
+
+function render(){
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("on", t.dataset.view === view));
+  if (view === "patches") renderPatches(); else renderMode(view);
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-view]"); if (t) { view = t.dataset.view; cat = "Toate"; q = ""; location.hash = view; render(); return; }
+  const c = e.target.closest("[data-cat]"); if (c) { cat = c.dataset.cat; render(); return; }
+  const tg = e.target.closest("[data-toggle]"); if (tg) { document.getElementById(tg.dataset.toggle).classList.toggle("open"); return; }
+  const cp = e.target.closest("[data-copy]");
+  if (cp) {
+    const done = () => { const el = document.getElementById("toast"); el.classList.add("show"); setTimeout(() => el.classList.remove("show"), 1200); };
+    if (navigator.clipboard) navigator.clipboard.writeText(cp.dataset.copy).then(done, done); else done();
+  }
+});
+
+Promise.all([fetch("data/meta.json").then(r => r.json()), fetch("data/patches.json").then(r => r.json())])
+  .then(([m, p]) => {
+    META = m; PATCHES = p.sort((a, b) => b.date.localeCompare(a.date));
+    document.getElementById("sub").textContent = `${m.game} · ${m.season} · date actualizate pe ${fmtDate(m.updated)}`;
+    const h = location.hash.slice(1); if (["br", "resurgence", "patches"].includes(h)) view = h;
+    render();
+  })
+  .catch(err => { $app.innerHTML = `<div class="empty">Nu am putut încărca datele (${esc(err.message)}).</div>`; });
+</script>
+</body>
+</html>

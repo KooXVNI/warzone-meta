@@ -1,0 +1,130 @@
+[
+  {
+    "date": "2026-12-02",
+    "title": "Season 1 Reloaded",
+    "url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+    "devNote": "Raven spune că e mulțumit de diversitatea meta, dar consideră Cronen Osprey un outlier clar și vrea mai multe arme viabile.",
+    "global": [
+      { "text": "Sway la foc automat redus cu ~30% (toate armele MW4)", "good": true },
+      { "text": "Flinch primit redus cu ~20% (toate armele MW4)", "good": true },
+      { "text": "ADS mai rapid la snipere lente", "good": true }
+    ],
+    "newItems": [
+      "JAK 12 – shotgun automat (Event Pass War on Christmas)",
+      "ZLR Talonhawk – topor (melee, Event Pass)",
+      "JAK Barrage – Apex pentru JAK 12 (explozibili adezivi)",
+      "M16 Burst – Apex pentru M4 (foc în rafale, Event Pass)",
+      "Loadout implicit Assault: M4 → Patriot XMR; Stalker: ISO Nightshade → VEL 46"
+    ],
+    "weapons": [
+      {
+        "name": "Axion", "category": "Assault Rifle", "type": "buff",
+        "changes": [
+          { "stat": "Mid Damage Range 1", "from": 54.99, "to": 59.99, "unit": "m", "good": true },
+          { "stat": "Min Damage", "from": 30, "to": 32, "good": true },
+          { "stat": "Bullet Velocity", "from": 880, "to": 900, "unit": "m/s", "good": true },
+          { "stat": "Gun Kick", "text": "-8%", "good": true },
+          { "stat": "View Kick", "text": "-10%", "good": true }
+        ]
+      },
+      {
+        "name": "Patriot XMR", "category": "Assault Rifle", "type": "buff",
+        "changes": [
+          { "stat": "Gun Kick", "text": "-10%", "good": true },
+          { "stat": "View Kick", "text": "-15%", "good": true },
+          { "stat": "SO 898F 19 – Recoil Control", "from": 10, "to": 18, "unit": "%", "good": true }
+        ]
+      },
+      {
+        "name": "Cronen Osprey", "category": "Assault Rifle", "type": "nerf",
+        "changes": [
+          { "stat": "Max Damage", "from": 31, "to": 30, "good": false },
+          { "stat": "Mid Damage 1", "from": 28, "to": 26, "good": false },
+          { "stat": "Min Damage", "from": 26, "to": 24, "good": false },
+          { "stat": "Headshot", "from": 1.23, "to": 1.15, "unit": "x", "good": false },
+          { "stat": "Recoil", "text": "+8%", "good": false },
+          { "stat": "Bullet Velocity", "from": 900, "to": 870, "unit": "m/s", "good": false }
+        ]
+      },
+      {
+        "name": "PPSh-41", "category": "SMG", "type": "buff",
+        "changes": [
+          { "stat": "Max Damage Range", "from": 10.01, "to": 11, "unit": "m", "good": true },
+          { "stat": "Mid Damage Range 1", "from": 19.99, "to": 20.98, "unit": "m", "good": true },
+          { "stat": "ADS", "from": 210, "to": 200, "unit": "ms", "good": true },
+          { "stat": "Gun Kick", "text": "-8%", "good": true },
+          { "stat": "View Kick", "text": "-5%", "good": true }
+        ]
+      },
+      {
+        "name": "CSG-35", "category": "SMG", "type": "buff",
+        "changes": [
+          { "stat": "Max Damage", "from": 26, "to": 27, "good": true },
+          { "stat": "Max Damage Range", "from": 11, "to": 11.48, "unit": "m", "good": true },
+          { "stat": "Gun Kick", "text": "-5%", "good": true }
+        ]
+      },
+      {
+        "name": "ISO Nightshade", "category": "SMG", "type": "nerf",
+        "changes": [
+          { "stat": "Max Damage", "from": 34, "to": 32, "good": false },
+          { "stat": "Max Damage Range", "from": 14, "to": 12.52, "unit": "m", "good": false },
+          { "stat": "Mid Damage 1", "from": 30, "to": 29, "good": false },
+          { "stat": "Mid Damage Range 1", "from": 24, "to": 21.01, "unit": "m", "good": false },
+          { "stat": "ADS", "from": 175, "to": 185, "unit": "ms", "good": false }
+        ]
+      },
+      {
+        "name": "WZ.55 Striga", "category": "SMG", "type": "nerf",
+        "changes": [
+          { "stat": "Max Damage", "from": 45, "to": 44, "good": false },
+          { "stat": "Mid Damage 1", "from": 41, "to": 39, "good": false },
+          { "stat": "Mid Damage Range 1", "from": 22.99, "to": 21.51, "unit": "m", "good": false }
+        ]
+      },
+      {
+        "name": "VEL 46", "category": "SMG", "type": "nerf",
+        "changes": [
+          { "stat": "Neck multiplier", "from": 1, "to": 0.95, "unit": "x", "good": false },
+          { "stat": "Upper Torso multiplier", "from": 1, "to": 0.95, "unit": "x", "good": false }
+        ]
+      },
+      {
+        "name": "Astaroth .57", "category": "Sniper", "type": "buff",
+        "changes": [
+          { "stat": "ADS", "from": 693, "to": 658, "unit": "ms", "good": true }
+        ]
+      },
+      {
+        "name": "KG-7 Vulcan", "category": "Sniper", "type": "buff",
+        "changes": [
+          { "stat": "ADS", "from": 610, "to": 590, "unit": "ms", "good": true }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "title": "Season 1 – update hitscan",
+    "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes",
+    "global": [
+      { "text": "Hitscan mărit de 3,91x la toate armele balistice, la toate distanțele", "good": true },
+      { "text": "Distanța reală de hitscan +288% față de lansare (în medie ~35 m)", "good": true },
+      { "text": "Timpul de înregistrare a glonțului redus cu 34 ms", "good": true }
+    ],
+    "weapons": []
+  },
+  {
+    "date": "2026-11-05",
+    "title": "Season 1 – lansare MW4 în Warzone",
+    "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes",
+    "global": [
+      { "text": "Bullet velocity crescut la armele de bază și atașamente (fără cifre oficiale)", "good": true },
+      { "text": "Flinch, weapon bob, shake și reticle bounce reduse", "good": true },
+      { "text": "Schimbarea armelor și viteza de mers în ADS mai rapide", "good": true },
+      { "text": "Semtex: damage maxim ușor crescut", "good": true },
+      { "text": "Knockdown eliminat de la RPG-7, Astaroth .57 și unele atașamente Apex", "good": false }
+    ],
+    "weapons": []
+  }
+]
