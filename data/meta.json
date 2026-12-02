@@ -5,7 +5,7 @@
   "modes": {
     "br": {
       "label": "Battle Royale",
-      "note": "O armă apare o singură dată, la rolul cu tier-ul cel mai bun; celelalte roluri sunt în card. Clasament CODMunity (reverificat după patch-ul din 2 dec) + tier Dexerto (6 nov, înainte de patch). „Cel mai meta” = atașamentele alese de cele mai multe surse; cifra 3/3 arată câte surse sunt de acord. Galben = surse la egalitate. „Popularitate” = vizualizări pe CODMunity, nu folosire reală în joc.",
+      "note": "Armele sunt pe roluri; #1 = cea mai meta din rolul respectiv. Clasament CODMunity (reverificat după patch-ul din 2 dec) + tier Dexerto (6 nov, înainte de patch). „Cel mai meta” = atașamentele alese de cele mai multe surse; cifra 3/3 arată câte surse sunt de acord. Galben = surse la egalitate. „Popularitate” = vizualizări pe CODMunity, nu folosire reală în joc.",
       "source": {
         "name": "CODMunity – Warzone Meta",
         "url": "https://codmunity.gg/"

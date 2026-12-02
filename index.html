@@ -69,8 +69,8 @@
   .wbox h5{margin:0 0 4px;font-size:15px;display:flex;justify-content:space-between}
   .empty{color:var(--muted);padding:30px;text-align:center}
   footer{border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;padding:16px}
-  .role{display:flex;justify-content:space-between;margin-top:10px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.4px}
-  .role .rt{font-size:12px}
+  .rank{color:var(--muted);font-weight:600;font-size:14px}
+  .rolehd{font-size:16px;margin-top:22px;border-bottom:1px solid var(--line);padding-bottom:6px}
   .tiers{font-size:12px;color:var(--muted);margin-top:4px}
   .tiers b{color:var(--text);font-weight:600}
   .blk{margin-top:12px}
@@ -118,7 +118,9 @@ const TIER_RO = {"Absolute Meta":"Absolute Meta","Meta":"Meta","Contender":"Cont
 const ROLE_RO = {"Long Range":"Distanță lungă","Close Range":"Distanță scurtă","Sniper Support":"Suport sniper","Sniper":"Sniper"};
 const SLOT_RO = {"Optic":"Optică","Muzzle":"Muzzle","Barrel":"Țeavă","Underbarrel":"Underbarrel","Magazine":"Încărcător","Stock":"Pat","Rear Grip":"Mâner","Ammunition":"Muniție","Laser":"Laser","Bolt":"Închizător","Comb":"Comb","Apex":"Apex"};
 
-let META = null, PATCHES = [], view = "br", cat = "Toate", q = "";
+let META = null, PATCHES = [], view = "br", cat = "Toate", q = "", role = "Toate";
+const ROLE_ORDER = ["Long Range", "Close Range", "Sniper Support", "Sniper"];
+const ROLE_ICON = {"Long Range":"🎯","Close Range":"💥","Sniper Support":"🤝","Sniper":"🔭"};
 const $app = document.getElementById("app");
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const shortDate = d => d.length === 7 ? new Date(d + "-15T12:00:00").toLocaleDateString("ro-RO", {month:"short", year:"numeric"}) : new Date(d + "T12:00:00").toLocaleDateString("ro-RO", {day:"numeric", month:"short"});
@@ -145,9 +147,8 @@ function lastChange(name){
   return null;
 }
 
-// un card pe armă: rolul cu tier-ul cel mai bun e principal, celelalte roluri apar în card
-function weaponCard(entries, idx){
-  const [main, ...rest] = entries;
+// card pentru o armă într-un rol: locul în clasamentul rolului + tier
+function weaponCard(main, idx, rank){
   const w = main.w;
   const lc = lastChange(w.name);
   const id = "c" + idx;
@@ -157,12 +158,10 @@ function weaponCard(entries, idx){
       ${lc.w.changes.map(changeLine).join("")}</div>` : "";
   const pick = typeof w.pick === "number" ? `<div class="bar"><b style="width:${Math.min(100, w.pick / 18 * 100)}%"></b></div><div class="pick">Popularitate: ${w.pick}%</div>` : "";
   const dex = w.dexerto ? `<div class="tiers">Dexerto: <b>${esc(w.dexerto)}</b></div>` : "";
-  const roleHead = e => `<div class="role"><span>${esc(ROLE_RO[e.w.role] || e.w.role)}</span><span class="rt" style="color:${TIER_COLOR[e.tier]}">${esc(TIER_RO[e.tier] || e.tier)}</span></div>`;
-  const others = rest.map(e => `<details class="cm"><summary>Și ca ${esc((ROLE_RO[e.w.role] || e.w.role).toLowerCase())} · ${esc(TIER_RO[e.tier] || e.tier)}</summary>${roleBody(e.w)}</details>`).join("");
   return `<div class="card" style="--tc:${TIER_COLOR[main.tier] || "var(--line)"}">
-    <h3><span>${esc(w.name)}</span>${badge}</h3>
-    <div class="meta">${esc(w.category)}</div>
-    ${dex}${pick}${changes}${roleHead(main)}${roleBody(w)}${others}
+    <h3><span><span class="rank">#${rank}</span> ${esc(w.name)}</span>${badge}</h3>
+    <div class="meta">${esc(w.category)} · <b style="color:${TIER_COLOR[main.tier]}">${esc(TIER_RO[main.tier] || main.tier)}</b></div>
+    ${dex}${pick}${changes}${roleBody(w)}
   </div>`;
 }
 
@@ -190,21 +189,22 @@ function renderMode(key){
   const m = META.modes[key];
   const cats = ["Toate", ...new Set(m.tiers.flatMap(t => t.weapons.map(w => w.category)))];
   if (!cats.includes(cat)) cat = "Toate";
-  // grupăm rolurile pe armă; arma apare o singură dată, la tier-ul ei cel mai bun
-  const byName = new Map();
-  m.tiers.forEach(t => t.weapons.forEach(w => {
-    if (!byName.has(w.name)) byName.set(w.name, []);
-    byName.get(w.name).push({ w, tier: t.name });
-  }));
+  // secțiuni pe rol; în fiecare rol armele sunt în ordinea clasamentului (tier, apoi poziția din tier)
+  const all = m.tiers.flatMap(t => t.weapons.map(w => ({ w, tier: t.name })));
+  const roles = ROLE_ORDER.filter(r => all.some(e => e.w.role === r));
+  if (role !== "Toate" && !roles.includes(role)) role = "Toate";
   let idx = 0, out = "";
-  for (const t of m.tiers) {
-    const ws = [...byName.values()].filter(es => es[0].tier === t.name)
-      .filter(es => (cat === "Toate" || es[0].w.category === cat) && (!q || es[0].w.name.toLowerCase().includes(q)));
+  for (const r of roles) {
+    if (role !== "Toate" && role !== r) continue;
+    const ranked = all.filter(e => e.w.role === r);
+    const ws = ranked.map((e, i) => ({ e, rank: i + 1 }))
+      .filter(({ e }) => (cat === "Toate" || e.w.category === cat) && (!q || e.w.name.toLowerCase().includes(q)));
     if (!ws.length) continue;
-    out += `<div class="tier"><i style="background:${TIER_COLOR[t.name]}"></i>${esc(TIER_RO[t.name] || t.name)} <span style="color:var(--muted);font-weight:500">(${ws.length})</span></div>
-            <div class="grid">${ws.map(es => weaponCard(es, key + idx++)).join("")}</div>`;
+    out += `<div class="tier rolehd">${ROLE_ICON[r] || ""} ${esc(ROLE_RO[r] || r)} <span style="color:var(--muted);font-weight:500">(${ws.length})</span></div>
+            <div class="grid">${ws.map(({ e, rank }) => weaponCard(e, key + idx++, rank)).join("")}</div>`;
   }
   $app.innerHTML = `
+    <div class="toolbar">${["Toate", ...roles].map(r => `<button class="chip ${r === role ? "on" : ""}" data-role="${esc(r)}">${r === "Toate" ? "Toate rolurile" : (ROLE_ICON[r] || "") + " " + esc(ROLE_RO[r] || r)}</button>`).join("")}</div>
     <div class="toolbar">
       <input class="search" id="q" placeholder="Caută armă…" value="${esc(q)}">
     </div>
@@ -237,8 +237,9 @@ function render(){
 }
 
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-view]"); if (t) { view = t.dataset.view; cat = "Toate"; q = ""; location.hash = view; render(); return; }
+  const t = e.target.closest("[data-view]"); if (t) { view = t.dataset.view; cat = "Toate"; q = ""; role = "Toate"; location.hash = view; render(); return; }
   const c = e.target.closest("[data-cat]"); if (c) { cat = c.dataset.cat; render(); return; }
+  const rl = e.target.closest("[data-role]"); if (rl) { role = rl.dataset.role; render(); return; }
   const tg = e.target.closest("[data-toggle]"); if (tg) { document.getElementById(tg.dataset.toggle).classList.toggle("open"); return; }
   const cp = e.target.closest("[data-copy]");
   if (cp) {
