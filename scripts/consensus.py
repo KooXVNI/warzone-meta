@@ -13,14 +13,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ORDER = ["Optic", "Muzzle", "Barrel", "Underbarrel", "Magazine", "Stock", "Rear Grip", "Ammunition", "Laser", "Bolt", "Comb"]
 
-# Tier-list Dexerto pentru Warzone Season 1 (publicat 6 nov 2026, înainte de patch-ul din 2 dec)
-DEXERTO = {
-    "S": ["CSG-35", "Han 86", "ISO Nightshade", "KG-7 Vulcan", "M4", "VEL 46"],
-    "A": ["Astaroth .57", "Axion", "Cronen Osprey", "FiNN LMG", "Hyeon Burst", "PPSh-41", "WZ.55 Striga", "X-58 Nyx"],
-    "B": ["APOC-338", "Cronen Squall", "Kastov 762", "Mosin-Nagant", "Oden", "Patriot XMR", "Rezi 12", "SANG 9mm", "Signal 50"],
-    "C": [".50 GS", "MAR-9", "Mojave .357", "Oris 8.6", "Type 73", "Warlord"],
-}
-DEX = {w: t for t, ws in DEXERTO.items() for w in ws}
 
 
 def consensus(sources):
@@ -61,9 +53,7 @@ def main():
     meta = json.loads((ROOT / "data/meta.json").read_text(encoding="utf-8"))
     for tier in meta["modes"]["br"]["tiers"]:
         for w in tier["weapons"]:
-            w.pop("consensus", None); w.pop("streamer", None)
-            if w["name"] in DEX:
-                w["dexerto"] = DEX[w["name"]]
+            w.pop("consensus", None); w.pop("streamer", None); w.pop("dexerto", None)
             key = f'{w["name"]}|{w["role"]}'
             if key in src:
                 s = src[key]
@@ -77,7 +67,6 @@ def main():
                         "name": st["name"], "url": st["url"], "date": st["date"], "note": st.get("note"),
                         "slots": [[k, v] for k, v in sorted(st["slots"].items(), key=lambda kv: ORDER.index(kv[0]))],
                     }
-    meta["modes"]["br"]["dexertoSource"] = {"name": "Dexerto – tier list Warzone Season 1", "url": "https://www.dexerto.com/wikis/warzone/weapon-tier-list/", "date": "2026-11-06"}
     (ROOT / "data/meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for tier in meta["modes"]["br"]["tiers"]:
         for w in tier["weapons"]:
