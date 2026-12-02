@@ -1,0 +1,70 @@
+{
+  "_info": "Build-uri de Warzone (MW4 Season 1) din fiecare sursă, introduse de mână. Consensul se calculează cu scripts/consensus.py și se scrie în data/meta.json.",
+  "Axion|Long Range": {
+    "sources": [
+      { "name": "CODMunity", "url": "https://codmunity.gg/weapon/mw4/axion", "date": "2026-12-02",
+        "slots": { "Optic": "Locus PX3 Canted", "Muzzle": "FSS IS300", "Barrel": "SA DMN-L 30\"", "Underbarrel": "FSS Fireline Grip", "Magazine": "40 Round Mag" } },
+      { "name": "DotEsports", "url": "https://dotesports.com/call-of-duty/guides/best-axion-loadout-in-mw4-warzone-to-max-out-recoil-control-and-range", "date": "2026-12-01",
+        "slots": { "Muzzle": "FSS IS300", "Barrel": "Cronen DC-Forge 40", "Stock": "TA Harrow Stock", "Optic": "Locus PX3 Canted", "Magazine": "100 Round Drum" } },
+      { "name": "Dexerto", "url": "https://www.dexerto.com/wikis/warzone/weapons/assault-rifles/axion/", "date": "2026-11-04",
+        "slots": { "Muzzle": "FSS IS300", "Barrel": "Cronen DC-Forge 40", "Optic": "Locus PX3 Canted", "Magazine": "40 Round Mag", "Underbarrel": "FSS Fireline Grip" } }
+    ],
+    "streamer": { "name": "Cbass", "url": "https://ads.bestloadout.com/loadouts/ar/axion-top-loadout-for-mw4-warzone", "date": "2026-11",
+      "slots": { "Muzzle": "FSS IS300", "Barrel": "Cronen DC-Forge 40", "Underbarrel": "FSS Fireline Grip", "Magazine": "40 Round Mag" },
+      "note": "Are și o optică, dar sursa nu spune care." }
+  },
+  "WZ.55 Striga|Close Range": {
+    "sources": [
+      { "name": "CODMunity", "url": "https://codmunity.gg/weapon/mw4/wz55-striga", "date": "2026-12-02",
+        "slots": { "Optic": "ZLR Type C", "Muzzle": "FTAC Silent Recon", "Barrel": "GW Sender 500", "Magazine": "50 Round Drum Mag", "Stock": "Wire Stock" } },
+      { "name": "DotEsports", "url": "https://dotesports.com/call-of-duty/guides/best-wz-55-striga-loadout-mw4-warzone", "date": "2026-11-16",
+        "slots": { "Muzzle": "Full Port Comp", "Barrel": "GW Sender 500", "Stock": "Wire Stock", "Rear Grip": "Matuzek 532-L Grip", "Magazine": "50 Round Drum Mag" } },
+      { "name": "Dexerto", "url": "https://www.dexerto.com/wikis/warzone/weapons/submachine-guns/wz55-striga/", "date": "2026-11-04",
+        "slots": { "Muzzle": "Full Port Comp", "Barrel": "GW Sender 500", "Magazine": "50 Round Drum Mag", "Rear Grip": "Matuzek 532-L Grip", "Stock": "Wire Stock" } },
+      { "name": "TheClick", "url": "https://www.theclick.gg/best-wz55-striga-loadout-warzone/", "date": "2026-11-17",
+        "slots": { "Muzzle": "Full Port Comp", "Barrel": "GW Sender 500", "Stock": "Wire Stock", "Rear Grip": "Matuzek 532-L Grip", "Magazine": "50 Round Drum Mag" } },
+      { "name": "FPSMeta", "url": "https://fpsmeta.gg/warzone-meta/wz55-striga-loadout", "date": "2026-11",
+        "slots": { "Optic": "Slimline Elite", "Muzzle": "FTAC Silent Recon", "Barrel": "GW Sender 500", "Magazine": "50 Round Drum Mag", "Stock": "Wire Stock" } }
+    ],
+    "streamer": { "name": "DiazBiffle", "url": "https://bestloadout.com/loadouts/smg/wz55striga-wz55-striga-best-loadout-warzone-by-diazbiffle", "date": "2026-11-26",
+      "slots": { "Muzzle": "FTAC Silent Recon", "Optic": "Slimline Elite", "Barrel": "GW Sender 500", "Magazine": "50 Round Drum Mag", "Stock": "Wire Stock" } }
+  },
+  "VEL 46|Close Range": {
+    "sources": [
+      { "name": "CODMunity", "url": "https://codmunity.gg/weapon/mw4/vel-46", "date": "2026-12-02",
+        "slots": { "Muzzle": "TA TacPro-56", "Barrel": "RV-B v2 Barrel", "Underbarrel": "FSS Fireline Grip", "Stock": "EXP U-Turn Stock", "Ammunition": "4.6x30mm High Velocity" } },
+      { "name": "DotEsports", "url": "https://dotesports.com/call-of-duty/guides/best-vel-46-loadout-mw4-warzone", "date": "2026-11-08",
+        "slots": { "Muzzle": "212 LC40 Comp", "Barrel": "VB-46 Series 11", "Underbarrel": "FSS TAC90 Grip", "Magazine": "60 Round Drum", "Stock": "EXP U-Turn Stock" } },
+      { "name": "Dexerto", "url": "https://www.dexerto.com/wikis/warzone/weapons/submachine-guns/vel-46/", "date": "2026-11-04",
+        "slots": { "Muzzle": "TA TacPro-56", "Stock": "VEL 46 Extended", "Underbarrel": "FSS Fireline Grip", "Laser": "Schlager VISIV-5", "Ammunition": "4.6x30mm High Velocity" } }
+    ]
+  },
+  "KG-7 Vulcan|Sniper": {
+    "sources": [
+      { "name": "CODMunity", "url": "https://codmunity.gg/weapon/mw4/kg-7-vulcan", "date": "2026-12-02",
+        "slots": { "Muzzle": "Gauge-12 Mono", "Barrel": "Haebang RMT762 29\"", "Stock": "TT G76-RP Stock", "Ammunition": "7.62x54mmR High Velocity", "Bolt": "KT76 Light Bolt" } },
+      { "name": "Dexerto", "url": "https://www.dexerto.com/wikis/warzone/weapons/sniper-rifles/kg-7-vulcan/", "date": "2026-11-04",
+        "slots": { "Muzzle": "Gauge-12 Mono", "Barrel": "Haebang RMT762 29\"", "Stock": "TT G76-RP Stock", "Comb": "TT Type 40 Comb", "Ammunition": "7.62x54mmR High Velocity" } }
+    ]
+  },
+  "Cronen Osprey|Long Range": {
+    "sources": [
+      { "name": "CODMunity", "url": "https://codmunity.gg/weapon/mw4/cronen-osprey", "date": "2026-12-02",
+        "slots": { "Optic": "Locus PX3 Canted", "Muzzle": "FSS IS300", "Barrel": "IO-556 Tac 18\"", "Underbarrel": "FSS Fireline Grip", "Magazine": "60 Round Mag" } },
+      { "name": "WZStats", "url": "https://wzstats.gg/best-loadouts/cronen-osprey-mw4", "date": "2026-11-06",
+        "slots": { "Optic": "Locus PX3 Canted", "Muzzle": "FSS IS300", "Barrel": "IO-556 Tac 18\"", "Magazine": "60 Round Mag", "Ammunition": "5.56 NATO High Velocity" } },
+      { "name": "DotEsports (parțial)", "url": "https://dotesports.com/call-of-duty/guides/best-cronen-osprey-loadout-mw4-warzone", "date": "2026-11",
+        "slots": { "Muzzle": "FSS IS300", "Optic": "Locus PX3 Canted" } }
+    ],
+    "streamer": { "name": "Hiken", "url": "https://codmunity.gg/loadout/hiken-cronen-osprey-warzone-2-long-range", "date": "2026-11-09",
+      "slots": { "Optic": "Locus PX3 Canted", "Muzzle": "FSS IS300", "Barrel": "IO-556 Tac 18\"", "Underbarrel": "FSS Fireline Grip", "Magazine": "60 Round Mag" } }
+  },
+  "Han 86|Long Range": {
+    "sources": [
+      { "name": "CODMunity", "url": "https://codmunity.gg/weapon/mw4/han-86", "date": "2026-12-02",
+        "slots": { "Optic": "Cronen R808", "Muzzle": "FSS IS300", "Barrel": "Hanbit Lightning-7 465mm", "Magazine": "45 Round Mag", "Ammunition": "5.56 NATO High Velocity" } },
+      { "name": "Dexerto", "url": "https://www.dexerto.com/wikis/warzone/weapons/assault-rifles/han-86/", "date": "2026-11-04",
+        "slots": { "Muzzle": "FSS IS300", "Barrel": "Hanbit Lightning-7 465mm", "Optic": "Cronen R808", "Underbarrel": "FSS Fireline Grip", "Magazine": "60 Round Drum" } }
+    ]
+  }
+}

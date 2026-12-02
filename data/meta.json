@@ -5,7 +5,7 @@
   "modes": {
     "br": {
       "label": "Battle Royale",
-      "note": "Clasament după CODMunity, reverificat după patch-ul din 2 decembrie 2026. „Popularitate” = procentul vizualizărilor pe CODMunity, nu folosirea reală în joc.",
+      "note": "Clasament CODMunity (reverificat după patch-ul din 2 dec) + tier Dexerto (6 nov, înainte de patch). „Cel mai meta” = atașamentele alese de cele mai multe surse; cifra 3/3 arată câte surse sunt de acord. Galben = surse la egalitate. „Popularitate” = vizualizări pe CODMunity, nu folosire reală în joc.",
       "source": {
         "name": "CODMunity – Warzone Meta",
         "url": "https://codmunity.gg/"
@@ -46,6 +46,96 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/axion",
                 "updated": "2026-12-02"
+              },
+              "dexerto": "A",
+              "consensus": {
+                "slots": [
+                  {
+                    "slot": "Optic",
+                    "name": "Locus PX3 Canted",
+                    "votes": 3,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Muzzle",
+                    "name": "FSS IS300",
+                    "votes": 3,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Barrel",
+                    "name": "Cronen DC-Forge 40",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": [
+                      "SA DMN-L 30\" (1)"
+                    ]
+                  },
+                  {
+                    "slot": "Underbarrel",
+                    "name": "FSS Fireline Grip",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Magazine",
+                    "name": "40 Round Mag",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": [
+                      "100 Round Drum (1)"
+                    ]
+                  }
+                ],
+                "sources": [
+                  {
+                    "name": "CODMunity",
+                    "url": "https://codmunity.gg/weapon/mw4/axion",
+                    "date": "2026-12-02"
+                  },
+                  {
+                    "name": "DotEsports",
+                    "url": "https://dotesports.com/call-of-duty/guides/best-axion-loadout-in-mw4-warzone-to-max-out-recoil-control-and-range",
+                    "date": "2026-12-01"
+                  },
+                  {
+                    "name": "Dexerto",
+                    "url": "https://www.dexerto.com/wikis/warzone/weapons/assault-rifles/axion/",
+                    "date": "2026-11-04"
+                  }
+                ]
+              },
+              "streamer": {
+                "name": "Cbass",
+                "url": "https://ads.bestloadout.com/loadouts/ar/axion-top-loadout-for-mw4-warzone",
+                "date": "2026-11",
+                "note": "Are și o optică, dar sursa nu spune care.",
+                "slots": [
+                  [
+                    "Muzzle",
+                    "FSS IS300"
+                  ],
+                  [
+                    "Barrel",
+                    "Cronen DC-Forge 40"
+                  ],
+                  [
+                    "Underbarrel",
+                    "FSS Fireline Grip"
+                  ],
+                  [
+                    "Magazine",
+                    "40 Round Mag"
+                  ]
+                ]
               }
             },
             {
@@ -80,6 +170,76 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/vel-46",
                 "updated": "2026-12-02"
+              },
+              "dexerto": "S",
+              "consensus": {
+                "slots": [
+                  {
+                    "slot": "Muzzle",
+                    "name": "TA TacPro-56",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": [
+                      "212 LC40 Comp (1)"
+                    ]
+                  },
+                  {
+                    "slot": "Barrel",
+                    "name": "RV-B v2 Barrel",
+                    "votes": 1,
+                    "of": 3,
+                    "split": true,
+                    "alt": [
+                      "VB-46 Series 11 (1)"
+                    ]
+                  },
+                  {
+                    "slot": "Underbarrel",
+                    "name": "FSS Fireline Grip",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": [
+                      "FSS TAC90 Grip (1)"
+                    ]
+                  },
+                  {
+                    "slot": "Stock",
+                    "name": "EXP U-Turn Stock",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": [
+                      "VEL 46 Extended (1)"
+                    ]
+                  },
+                  {
+                    "slot": "Ammunition",
+                    "name": "4.6x30mm High Velocity",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  }
+                ],
+                "sources": [
+                  {
+                    "name": "CODMunity",
+                    "url": "https://codmunity.gg/weapon/mw4/vel-46",
+                    "date": "2026-12-02"
+                  },
+                  {
+                    "name": "DotEsports",
+                    "url": "https://dotesports.com/call-of-duty/guides/best-vel-46-loadout-mw4-warzone",
+                    "date": "2026-11-08"
+                  },
+                  {
+                    "name": "Dexerto",
+                    "url": "https://www.dexerto.com/wikis/warzone/weapons/submachine-guns/vel-46/",
+                    "date": "2026-11-04"
+                  }
+                ]
               }
             },
             {
@@ -114,6 +274,108 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/wz55-striga",
                 "updated": "2026-12-02"
+              },
+              "dexerto": "A",
+              "consensus": {
+                "slots": [
+                  {
+                    "slot": "Muzzle",
+                    "name": "Full Port Comp",
+                    "votes": 3,
+                    "of": 5,
+                    "split": false,
+                    "alt": [
+                      "FTAC Silent Recon (2)"
+                    ]
+                  },
+                  {
+                    "slot": "Barrel",
+                    "name": "GW Sender 500",
+                    "votes": 5,
+                    "of": 5,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Magazine",
+                    "name": "50 Round Drum Mag",
+                    "votes": 5,
+                    "of": 5,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Stock",
+                    "name": "Wire Stock",
+                    "votes": 5,
+                    "of": 5,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Rear Grip",
+                    "name": "Matuzek 532-L Grip",
+                    "votes": 3,
+                    "of": 5,
+                    "split": false,
+                    "alt": []
+                  }
+                ],
+                "sources": [
+                  {
+                    "name": "CODMunity",
+                    "url": "https://codmunity.gg/weapon/mw4/wz55-striga",
+                    "date": "2026-12-02"
+                  },
+                  {
+                    "name": "DotEsports",
+                    "url": "https://dotesports.com/call-of-duty/guides/best-wz-55-striga-loadout-mw4-warzone",
+                    "date": "2026-11-16"
+                  },
+                  {
+                    "name": "Dexerto",
+                    "url": "https://www.dexerto.com/wikis/warzone/weapons/submachine-guns/wz55-striga/",
+                    "date": "2026-11-04"
+                  },
+                  {
+                    "name": "TheClick",
+                    "url": "https://www.theclick.gg/best-wz55-striga-loadout-warzone/",
+                    "date": "2026-11-17"
+                  },
+                  {
+                    "name": "FPSMeta",
+                    "url": "https://fpsmeta.gg/warzone-meta/wz55-striga-loadout",
+                    "date": "2026-11"
+                  }
+                ]
+              },
+              "streamer": {
+                "name": "DiazBiffle",
+                "url": "https://bestloadout.com/loadouts/smg/wz55striga-wz55-striga-best-loadout-warzone-by-diazbiffle",
+                "date": "2026-11-26",
+                "note": null,
+                "slots": [
+                  [
+                    "Optic",
+                    "Slimline Elite"
+                  ],
+                  [
+                    "Muzzle",
+                    "FTAC Silent Recon"
+                  ],
+                  [
+                    "Barrel",
+                    "GW Sender 500"
+                  ],
+                  [
+                    "Magazine",
+                    "50 Round Drum Mag"
+                  ],
+                  [
+                    "Stock",
+                    "Wire Stock"
+                  ]
+                ]
               }
             },
             {
@@ -148,6 +410,65 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/kg-7-vulcan",
                 "updated": "2026-12-02"
+              },
+              "dexerto": "S",
+              "consensus": {
+                "slots": [
+                  {
+                    "slot": "Muzzle",
+                    "name": "Gauge-12 Mono",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Barrel",
+                    "name": "Haebang RMT762 29\"",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Stock",
+                    "name": "TT G76-RP Stock",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Ammunition",
+                    "name": "7.62x54mmR High Velocity",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Bolt",
+                    "name": "KT76 Light Bolt",
+                    "votes": 1,
+                    "of": 2,
+                    "split": true,
+                    "alt": [
+                      "Comb: TT Type 40 Comb (1)"
+                    ]
+                  }
+                ],
+                "sources": [
+                  {
+                    "name": "CODMunity",
+                    "url": "https://codmunity.gg/weapon/mw4/kg-7-vulcan",
+                    "date": "2026-12-02"
+                  },
+                  {
+                    "name": "Dexerto",
+                    "url": "https://www.dexerto.com/wikis/warzone/weapons/sniper-rifles/kg-7-vulcan/",
+                    "date": "2026-11-04"
+                  }
+                ]
               }
             }
           ]
@@ -187,7 +508,8 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/wz55-striga",
                 "updated": "2026-11-13"
-              }
+              },
+              "dexerto": "A"
             },
             {
               "name": "M4",
@@ -225,7 +547,8 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/m4",
                 "updated": "2026-11-13"
-              }
+              },
+              "dexerto": "S"
             },
             {
               "name": "VEL 46",
@@ -259,7 +582,8 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/vel-46",
                 "updated": "2026-11-13"
-              }
+              },
+              "dexerto": "S"
             },
             {
               "name": "PPSh-41",
@@ -293,7 +617,8 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/ppsh-41",
                 "updated": "2026-12-02"
-              }
+              },
+              "dexerto": "A"
             },
             {
               "name": "Mosin-Nagant",
@@ -327,7 +652,8 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/mosin-nagant",
                 "updated": "2026-11-09"
-              }
+              },
+              "dexerto": "B"
             },
             {
               "name": "CSG-35",
@@ -361,7 +687,8 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/csg-35",
                 "updated": "2026-12-02"
-              }
+              },
+              "dexerto": "S"
             },
             {
               "name": "Cronen Osprey",
@@ -395,6 +722,98 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/cronen-osprey",
                 "updated": "2026-12-02"
+              },
+              "dexerto": "A",
+              "consensus": {
+                "slots": [
+                  {
+                    "slot": "Optic",
+                    "name": "Locus PX3 Canted",
+                    "votes": 3,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Muzzle",
+                    "name": "FSS IS300",
+                    "votes": 3,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Barrel",
+                    "name": "IO-556 Tac 18\"",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Underbarrel",
+                    "name": "FSS Fireline Grip",
+                    "votes": 1,
+                    "of": 3,
+                    "split": true,
+                    "alt": [
+                      "Ammunition: 5.56 NATO High Velocity (1)"
+                    ]
+                  },
+                  {
+                    "slot": "Magazine",
+                    "name": "60 Round Mag",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  }
+                ],
+                "sources": [
+                  {
+                    "name": "CODMunity",
+                    "url": "https://codmunity.gg/weapon/mw4/cronen-osprey",
+                    "date": "2026-12-02"
+                  },
+                  {
+                    "name": "WZStats",
+                    "url": "https://wzstats.gg/best-loadouts/cronen-osprey-mw4",
+                    "date": "2026-11-06"
+                  },
+                  {
+                    "name": "DotEsports (parțial)",
+                    "url": "https://dotesports.com/call-of-duty/guides/best-cronen-osprey-loadout-mw4-warzone",
+                    "date": "2026-11"
+                  }
+                ]
+              },
+              "streamer": {
+                "name": "Hiken",
+                "url": "https://codmunity.gg/loadout/hiken-cronen-osprey-warzone-2-long-range",
+                "date": "2026-11-09",
+                "note": null,
+                "slots": [
+                  [
+                    "Optic",
+                    "Locus PX3 Canted"
+                  ],
+                  [
+                    "Muzzle",
+                    "FSS IS300"
+                  ],
+                  [
+                    "Barrel",
+                    "IO-556 Tac 18\""
+                  ],
+                  [
+                    "Underbarrel",
+                    "FSS Fireline Grip"
+                  ],
+                  [
+                    "Magazine",
+                    "60 Round Mag"
+                  ]
+                ]
               }
             },
             {
@@ -429,6 +848,67 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/han-86",
                 "updated": "2026-12-02"
+              },
+              "dexerto": "S",
+              "consensus": {
+                "slots": [
+                  {
+                    "slot": "Optic",
+                    "name": "Cronen R808",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Muzzle",
+                    "name": "FSS IS300",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Barrel",
+                    "name": "Hanbit Lightning-7 465mm",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Magazine",
+                    "name": "45 Round Mag",
+                    "votes": 1,
+                    "of": 2,
+                    "split": true,
+                    "alt": [
+                      "60 Round Drum (1)"
+                    ]
+                  },
+                  {
+                    "slot": "Ammunition",
+                    "name": "5.56 NATO High Velocity",
+                    "votes": 1,
+                    "of": 2,
+                    "split": true,
+                    "alt": [
+                      "Underbarrel: FSS Fireline Grip (1)"
+                    ]
+                  }
+                ],
+                "sources": [
+                  {
+                    "name": "CODMunity",
+                    "url": "https://codmunity.gg/weapon/mw4/han-86",
+                    "date": "2026-12-02"
+                  },
+                  {
+                    "name": "Dexerto",
+                    "url": "https://www.dexerto.com/wikis/warzone/weapons/assault-rifles/han-86/",
+                    "date": "2026-11-04"
+                  }
+                ]
               }
             },
             {
@@ -463,7 +943,8 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/patriot-xmr",
                 "updated": "2026-12-02"
-              }
+              },
+              "dexerto": "B"
             }
           ]
         },
@@ -474,7 +955,8 @@
               "name": "Kastov 762",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "pick": null
+              "pick": null,
+              "dexerto": "B"
             },
             {
               "name": "M4",
@@ -508,7 +990,8 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/m4",
                 "updated": "2026-12-02"
-              }
+              },
+              "dexerto": "S"
             },
             {
               "name": "ISO Nightshade",
@@ -542,7 +1025,8 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/iso-nightshade",
                 "updated": "2026-12-02"
-              }
+              },
+              "dexerto": "S"
             },
             {
               "name": "Cronen Osprey",
@@ -576,13 +1060,15 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/cronen-osprey",
                 "updated": "2026-12-02"
-              }
+              },
+              "dexerto": "A"
             },
             {
               "name": "X-58 Nyx",
               "category": "SMG",
               "role": "Sniper Support",
-              "pick": 2.7
+              "pick": 2.7,
+              "dexerto": "A"
             },
             {
               "name": "Han 86",
@@ -616,19 +1102,22 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/han-86",
                 "updated": "2026-12-02"
-              }
+              },
+              "dexerto": "S"
             },
             {
               "name": "X-58 Nyx",
               "category": "SMG",
               "role": "Close Range",
-              "pick": 2.7
+              "pick": 2.7,
+              "dexerto": "A"
             },
             {
               "name": ".50 GS",
               "category": "Pistol",
               "role": "Close Range",
-              "pick": null
+              "pick": null,
+              "dexerto": "C"
             }
           ]
         },
@@ -667,49 +1156,57 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/iso-nightshade",
                 "updated": "2026-12-02"
-              }
+              },
+              "dexerto": "S"
             },
             {
               "name": "Hyeon Burst",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "pick": 1.6
+              "pick": 1.6,
+              "dexerto": "A"
             },
             {
               "name": "Rezi 12",
               "category": "Shotgun",
               "role": "Close Range",
-              "pick": 1.2
+              "pick": 1.2,
+              "dexerto": "B"
             },
             {
               "name": "Cronen Squall",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "pick": null
+              "pick": null,
+              "dexerto": "B"
             },
             {
               "name": "FiNN LMG",
               "category": "LMG",
               "role": "Long Range",
-              "pick": 0.8
+              "pick": 0.8,
+              "dexerto": "A"
             },
             {
               "name": "MAR-9",
               "category": "Marksman Rifle",
               "role": "Long Range",
-              "pick": 0.7
+              "pick": 0.7,
+              "dexerto": "C"
             },
             {
               "name": "Astaroth .57",
               "category": "Sniper",
               "role": "Sniper",
-              "pick": 0.8
+              "pick": 0.8,
+              "dexerto": "A"
             },
             {
               "name": "Oden",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "pick": 1.0
+              "pick": 1.0,
+              "dexerto": "B"
             },
             {
               "name": "Krait P68",
@@ -721,13 +1218,15 @@
               "name": "SANG 9mm",
               "category": "Pistol",
               "role": "Close Range",
-              "pick": 0.5
+              "pick": 0.5,
+              "dexerto": "B"
             },
             {
               "name": "Kastov 762",
               "category": "Assault Rifle",
               "role": "Sniper Support",
-              "pick": null
+              "pick": null,
+              "dexerto": "B"
             },
             {
               "name": "Axion",
@@ -761,7 +1260,8 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/axion",
                 "updated": "2026-11-13"
-              }
+              },
+              "dexerto": "A"
             },
             {
               "name": "Patriot XMR",
@@ -795,13 +1295,15 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/patriot-xmr",
                 "updated": "2026-11-13"
-              }
+              },
+              "dexerto": "B"
             },
             {
               "name": "Warlord",
               "category": "Shotgun",
               "role": "Close Range",
-              "pick": 0.7
+              "pick": 0.7,
+              "dexerto": "C"
             }
           ]
         },
@@ -812,41 +1314,52 @@
               "name": "Mojave .357",
               "category": "Pistol",
               "role": "Close Range",
-              "pick": null
+              "pick": null,
+              "dexerto": "C"
             },
             {
               "name": "Hyeon Burst",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "pick": 1.6
+              "pick": 1.6,
+              "dexerto": "A"
             },
             {
               "name": "Signal 50",
               "category": "Sniper",
               "role": "Sniper",
-              "pick": 0.7
+              "pick": 0.7,
+              "dexerto": "B"
             },
             {
               "name": "Oris 8.6",
               "category": "Marksman Rifle",
               "role": "Long Range",
-              "pick": 0.8
+              "pick": 0.8,
+              "dexerto": "C"
             },
             {
               "name": "APOC-338",
               "category": "LMG",
               "role": "Long Range",
-              "pick": 0.5
+              "pick": 0.5,
+              "dexerto": "B"
             },
             {
               "name": "Type 73",
               "category": "LMG",
               "role": "Long Range",
-              "pick": 0.7
+              "pick": 0.7,
+              "dexerto": "C"
             }
           ]
         }
-      ]
+      ],
+      "dexertoSource": {
+        "name": "Dexerto – tier list Warzone Season 1",
+        "url": "https://www.dexerto.com/wikis/warzone/weapon-tier-list/",
+        "date": "2026-11-06"
+      }
     },
     "resurgence": {
       "label": "Resurgence",

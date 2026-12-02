@@ -15,10 +15,13 @@ Pagină gratuită cu **loadout-urile meta din Call of Duty: Warzone** și **toat
 | Ce | Sursă |
 |---|---|
 | Buff-uri și nerf-uri | Patch notes oficiale – [callofduty.com/patchnotes](https://www.callofduty.com/patchnotes) |
-| Clasament meta BR | [CODMunity](https://codmunity.gg/) |
-| Loadout-uri | CODMunity și [WZStats](https://wzstats.gg/), cu link pe fiecare card |
+| Clasament meta BR | [CODMunity](https://codmunity.gg/) + tier list [Dexerto](https://www.dexerto.com/wikis/warzone/weapon-tier-list/) |
+| „Cel mai meta” | consens din CODMunity, DotEsports, Dexerto, WZStats, TheClick, FPSMeta (cât are fiecare armă) |
+| Streamer | build-uri de creatori (Cbass, DiazBiffle, Hiken…), cu link la sursă |
 
-Datele sunt introduse de mână în `data/meta.json` și `data/patches.json`. Nimic nu se copiază automat de pe alte site-uri.
+**Cum se calculează „Cel mai meta”:** build-urile din fiecare sursă sunt în `scripts/sources.json`. `python3 scripts/consensus.py` alege pe fiecare slot atașamentul pus de cele mai multe surse (max. 5 sloturi) și scrie rezultatul în `data/meta.json`. Pe card, `3/3` înseamnă că toate cele 3 surse sunt de acord; galben = egalitate între surse.
+
+Datele sunt introduse de mână. Nimic nu se copiază automat de pe alte site-uri.
 
 ## Actualizare
 
