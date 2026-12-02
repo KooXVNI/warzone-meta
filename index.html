@@ -204,7 +204,7 @@ document.addEventListener("click", e => {
   }
 });
 
-Promise.all([fetch("data/meta.json").then(r => r.json()), fetch("data/patches.json").then(r => r.json())])
+Promise.all([fetch("data/meta.json", {cache: "no-cache"}).then(r => r.json()), fetch("data/patches.json", {cache: "no-cache"}).then(r => r.json())])
   .then(([m, p]) => {
     META = m; PATCHES = p.sort((a, b) => b.date.localeCompare(a.date));
     document.getElementById("sub").textContent = `${m.game} · ${m.season} · date actualizate pe ${fmtDate(m.updated)}`;
