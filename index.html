@@ -181,7 +181,7 @@ function roleBody(w){
       ? `<div class="blk"><div class="bh">🎮 Streamer: ${esc(w.streamer.name)}</div><ul class="lo">${w.streamer.slots.map(([s, a]) => `<li><span>${esc(SLOT_RO[s] || s)}</span><span>${esc(a)}</span></li>`).join("")}</ul>${w.streamer.note ? `<div class="alt">${esc(w.streamer.note)}</div>` : ""}<div class="src">Sursă: ${link(w.streamer)}</div></div>`
       : `<div class="blk"><div class="bh">🎮 Streamer</div><div class="noload">N-am găsit încă un build de streamer verificat pentru Warzone MW4.</div></div>`;
     const cm = w.loadout ? `<details class="cm"><summary>Varianta CODMunity${w.code ? " + cod de build" : ""}</summary>${lo}${code}${src}</details>` : "";
-    body = `<div class="blk best"><div class="bh">🏆 Cel mai meta <span class="pick">· consens din ${n} surse</span></div><ul class="lo">${rows}</ul><div class="src">Surse: ${c.sources.map(link).join(", ")}</div></div>${st}${cm}`;
+    body = `<div class="blk best"><div class="bh">🏆 Build recomandat <span class="pick">· consens din ${n} surse</span></div><ul class="lo">${rows}</ul><div class="src">Surse: ${c.sources.map(link).join(", ")}</div></div>${st}${cm}`;
   } else if (w.loadout) {
     body = `<div class="blk"><div class="bh">Build <span class="pick">· o singură sursă (n-am găsit alte build-uri de Warzone verificabile)</span></div>${lo}${code}${src}</div>`;
   } else body = lo;

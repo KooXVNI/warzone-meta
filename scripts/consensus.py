@@ -1,4 +1,4 @@
-"""Calculează build-ul „Cel mai meta” (consens) din scripts/sources.json și îl scrie în data/meta.json.
+"""Calculează build-ul „Build recomandat” (consens) din scripts/sources.json și îl scrie în data/meta.json.
 
 Reguli:
 - un slot intră în build dacă îl folosesc cele mai multe surse (max. 5 sloturi, cât permite jocul);
