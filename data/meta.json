@@ -5,7 +5,7 @@
   "modes": {
     "br": {
       "label": "Battle Royale",
-      "note": "Clasament CODMunity (reverificat după patch-ul din 2 dec) + tier Dexerto (6 nov, înainte de patch). „Cel mai meta” = atașamentele alese de cele mai multe surse; cifra 3/3 arată câte surse sunt de acord. Galben = surse la egalitate. „Popularitate” = vizualizări pe CODMunity, nu folosire reală în joc.",
+      "note": "O armă apare o singură dată, la rolul cu tier-ul cel mai bun; celelalte roluri sunt în card. Clasament CODMunity (reverificat după patch-ul din 2 dec) + tier Dexerto (6 nov, înainte de patch). „Cel mai meta” = atașamentele alese de cele mai multe surse; cifra 3/3 arată câte surse sunt de acord. Galben = surse la egalitate. „Popularitate” = vizualizări pe CODMunity, nu folosire reală în joc.",
       "source": {
         "name": "CODMunity – Warzone Meta",
         "url": "https://codmunity.gg/"
@@ -1316,13 +1316,6 @@
               "role": "Close Range",
               "pick": null,
               "dexerto": "C"
-            },
-            {
-              "name": "Hyeon Burst",
-              "category": "Assault Rifle",
-              "role": "Long Range",
-              "pick": 1.6,
-              "dexerto": "A"
             },
             {
               "name": "Signal 50",

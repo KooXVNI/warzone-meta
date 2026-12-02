@@ -69,6 +69,8 @@
   .wbox h5{margin:0 0 4px;font-size:15px;display:flex;justify-content:space-between}
   .empty{color:var(--muted);padding:30px;text-align:center}
   footer{border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;padding:16px}
+  .role{display:flex;justify-content:space-between;margin-top:10px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.4px}
+  .role .rt{font-size:12px}
   .tiers{font-size:12px;color:var(--muted);margin-top:4px}
   .tiers b{color:var(--text);font-weight:600}
   .blk{margin-top:12px}
@@ -143,15 +145,28 @@ function lastChange(name){
   return null;
 }
 
-function weaponCard(w, tier, idx){
+// un card pe armă: rolul cu tier-ul cel mai bun e principal, celelalte roluri apar în card
+function weaponCard(entries, idx){
+  const [main, ...rest] = entries;
+  const w = main.w;
   const lc = lastChange(w.name);
   const id = "c" + idx;
   const badge = lc ? `<button class="badge b-${lc.w.type}" data-toggle="${id}" title="Vezi detalii">${lc.w.type === "buff" ? "▲ buff" : "▼ nerf"} ${new Date(lc.patch.date).toLocaleDateString("ro-RO",{day:"numeric",month:"short"})}</button>` : "";
   const changes = lc ? `<div class="changes" id="${id}">
       <div class="pick" style="margin-bottom:4px">${esc(lc.patch.title)} · <a href="${esc(lc.patch.url)}" target="_blank" rel="noopener">patch notes oficiale</a></div>
       ${lc.w.changes.map(changeLine).join("")}</div>` : "";
-  const maxPick = 18;
-  const pick = typeof w.pick === "number" ? `<div class="bar"><b style="width:${Math.min(100, w.pick / maxPick * 100)}%"></b></div><div class="pick">Popularitate: ${w.pick}%</div>` : "";
+  const pick = typeof w.pick === "number" ? `<div class="bar"><b style="width:${Math.min(100, w.pick / 18 * 100)}%"></b></div><div class="pick">Popularitate: ${w.pick}%</div>` : "";
+  const dex = w.dexerto ? `<div class="tiers">Dexerto: <b>${esc(w.dexerto)}</b></div>` : "";
+  const roleHead = e => `<div class="role"><span>${esc(ROLE_RO[e.w.role] || e.w.role)}</span><span class="rt" style="color:${TIER_COLOR[e.tier]}">${esc(TIER_RO[e.tier] || e.tier)}</span></div>`;
+  const others = rest.map(e => `<details class="cm"><summary>Și ca ${esc((ROLE_RO[e.w.role] || e.w.role).toLowerCase())} · ${esc(TIER_RO[e.tier] || e.tier)}</summary>${roleBody(e.w)}</details>`).join("");
+  return `<div class="card" style="--tc:${TIER_COLOR[main.tier] || "var(--line)"}">
+    <h3><span>${esc(w.name)}</span>${badge}</h3>
+    <div class="meta">${esc(w.category)}</div>
+    ${dex}${pick}${changes}${roleHead(main)}${roleBody(w)}${others}
+  </div>`;
+}
+
+function roleBody(w){
   const link = s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.date ? " (" + shortDate(s.date) + ")" : ""}`;
   const lo = w.loadout ? `<ul class="lo">${w.loadout.map(([s, a]) => `<li><span>${esc(SLOT_RO[s] || s)}</span><span>${esc(a)}</span></li>`).join("")}</ul>` : `<div class="noload">Loadout-ul complet nu e public la sursă. ${w.loadoutSource ? `<a href="${esc(w.loadoutSource.url)}" target="_blank" rel="noopener">Vezi pe ${esc(w.loadoutSource.name)}</a>` : ""}</div>`;
   const code = w.code ? `<div class="row"><span class="code">${esc(w.code)}</span><button class="btn" data-copy="${esc(w.code)}">Copiază codul</button></div>` : "";
@@ -168,24 +183,26 @@ function weaponCard(w, tier, idx){
   } else if (w.loadout) {
     body = `<div class="blk"><div class="bh">Build <span class="pick">· o singură sursă (n-am găsit alte build-uri de Warzone verificabile)</span></div>${lo}${code}${src}</div>`;
   } else body = lo;
-  const tiers = `<div class="tiers">CODMunity: <b>${esc(TIER_RO[tier] || tier)}</b>${w.dexerto ? ` · Dexerto: <b>${esc(w.dexerto)}</b>` : ""}</div>`;
-  return `<div class="card" style="--tc:${TIER_COLOR[tier] || "var(--line)"}">
-    <h3><span>${esc(w.name)}</span>${badge}</h3>
-    <div class="meta">${esc(w.category)} · ${esc(ROLE_RO[w.role] || w.role)}</div>
-    ${tiers}${pick}${changes}${body}
-  </div>`;
+  return body;
 }
 
 function renderMode(key){
   const m = META.modes[key];
   const cats = ["Toate", ...new Set(m.tiers.flatMap(t => t.weapons.map(w => w.category)))];
   if (!cats.includes(cat)) cat = "Toate";
+  // grupăm rolurile pe armă; arma apare o singură dată, la tier-ul ei cel mai bun
+  const byName = new Map();
+  m.tiers.forEach(t => t.weapons.forEach(w => {
+    if (!byName.has(w.name)) byName.set(w.name, []);
+    byName.get(w.name).push({ w, tier: t.name });
+  }));
   let idx = 0, out = "";
   for (const t of m.tiers) {
-    const ws = t.weapons.filter(w => (cat === "Toate" || w.category === cat) && (!q || w.name.toLowerCase().includes(q)));
+    const ws = [...byName.values()].filter(es => es[0].tier === t.name)
+      .filter(es => (cat === "Toate" || es[0].w.category === cat) && (!q || es[0].w.name.toLowerCase().includes(q)));
     if (!ws.length) continue;
     out += `<div class="tier"><i style="background:${TIER_COLOR[t.name]}"></i>${esc(TIER_RO[t.name] || t.name)} <span style="color:var(--muted);font-weight:500">(${ws.length})</span></div>
-            <div class="grid">${ws.map(w => weaponCard(w, t.name, key + idx++)).join("")}</div>`;
+            <div class="grid">${ws.map(es => weaponCard(es, key + idx++)).join("")}</div>`;
   }
   $app.innerHTML = `
     <div class="toolbar">
