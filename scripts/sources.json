@@ -125,18 +125,6 @@
           "Stock": "EXP Narrow-Lite",
           "Laser": "Schlager VISIV-5"
         }
-      },
-      {
-        "name": "WZStats (prin TourneyTime)",
-        "url": "https://tourneytimenetwork.com/guides/best-warzone-loadouts-meta/",
-        "date": "2026-11-23",
-        "slots": {
-          "Muzzle": "RX-5 Overstrike",
-          "Rear Grip": "Matuzek 532-L Grip",
-          "Barrel": "GW Sender 500",
-          "Magazine": "50 Round Drum Mag",
-          "Stock": "Wire Stock"
-        }
       }
     ],
     "streamer": {
@@ -272,18 +260,6 @@
         }
       },
       {
-        "name": "WZStats",
-        "url": "https://wzstats.gg/best-loadouts/cronen-osprey-mw4",
-        "date": "2026-11-06",
-        "slots": {
-          "Optic": "Locus PX3 Canted",
-          "Muzzle": "FSS IS300",
-          "Barrel": "IO-556 Tac 18\"",
-          "Magazine": "60 Round Mag",
-          "Ammunition": "5.56 NATO High Velocity"
-        }
-      },
-      {
         "name": "DotEsports (parțial)",
         "url": "https://dotesports.com/call-of-duty/guides/best-cronen-osprey-loadout-mw4-warzone",
         "date": "2026-11",
@@ -406,18 +382,6 @@
           "Underbarrel": "FSS Fireline Grip",
           "Magazine": "40 Round Mag",
           "Laser": "Schlager VISIV-5"
-        }
-      },
-      {
-        "name": "WZStats (prin TourneyTime)",
-        "url": "https://tourneytimenetwork.com/guides/best-warzone-loadouts-meta/",
-        "date": "2026-11-23",
-        "slots": {
-          "Muzzle": "XRK Herder 40",
-          "Barrel": "RT Outride-X 8\"",
-          "Underbarrel": "FSS Tac90 Grip",
-          "Magazine": "50 Round Drum Mag",
-          "Laser": "XRK Clutch-LS"
         }
       }
     ]

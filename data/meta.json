@@ -321,34 +321,33 @@
                     "slot": "Muzzle",
                     "name": "FTAC Silent Recon",
                     "votes": 3,
-                    "of": 7,
+                    "of": 6,
                     "split": true,
                     "alt": [
-                      "Full Port Comp (3)",
-                      "RX-5 Overstrike (1)"
+                      "Full Port Comp (3)"
                     ]
                   },
                   {
                     "slot": "Barrel",
                     "name": "GW Sender 500",
-                    "votes": 7,
-                    "of": 7,
+                    "votes": 6,
+                    "of": 6,
                     "split": false,
                     "alt": []
                   },
                   {
                     "slot": "Magazine",
                     "name": "50 Round Drum Mag",
-                    "votes": 7,
-                    "of": 7,
+                    "votes": 6,
+                    "of": 6,
                     "split": false,
                     "alt": []
                   },
                   {
                     "slot": "Stock",
                     "name": "Wire Stock",
-                    "votes": 6,
-                    "of": 7,
+                    "votes": 5,
+                    "of": 6,
                     "split": false,
                     "alt": [
                       "EXP Narrow-Lite (1)"
@@ -357,8 +356,8 @@
                   {
                     "slot": "Rear Grip",
                     "name": "Matuzek 532-L Grip",
-                    "votes": 4,
-                    "of": 7,
+                    "votes": 3,
+                    "of": 6,
                     "split": false,
                     "alt": []
                   }
@@ -393,11 +392,6 @@
                     "name": "GameRant",
                     "url": "https://gamerant.com/call-of-duty-cod-warzone-best-meta-loadouts-weapon-builds-season-1-mw4/",
                     "date": "2026-11-11"
-                  },
-                  {
-                    "name": "WZStats (prin TourneyTime)",
-                    "url": "https://tourneytimenetwork.com/guides/best-warzone-loadouts-meta/",
-                    "date": "2026-11-23"
                   }
                 ]
               },
@@ -773,24 +767,24 @@
                   {
                     "slot": "Optic",
                     "name": "Locus PX3 Canted",
-                    "votes": 5,
-                    "of": 5,
+                    "votes": 4,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   },
                   {
                     "slot": "Muzzle",
                     "name": "FSS IS300",
-                    "votes": 5,
-                    "of": 5,
+                    "votes": 4,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   },
                   {
                     "slot": "Barrel",
                     "name": "IO-556 Tac 18\"",
-                    "votes": 4,
-                    "of": 5,
+                    "votes": 3,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   },
@@ -798,17 +792,15 @@
                     "slot": "Underbarrel",
                     "name": "FSS Fireline Grip",
                     "votes": 2,
-                    "of": 5,
-                    "split": true,
-                    "alt": [
-                      "Ammunition: 5.56 NATO High Velocity (2)"
-                    ]
+                    "of": 4,
+                    "split": false,
+                    "alt": []
                   },
                   {
                     "slot": "Magazine",
                     "name": "60 Round Mag",
-                    "votes": 3,
-                    "of": 5,
+                    "votes": 2,
+                    "of": 4,
                     "split": false,
                     "alt": [
                       "100 Round Drum (1)"
@@ -820,11 +812,6 @@
                     "name": "CODMunity",
                     "url": "https://codmunity.gg/weapon/mw4/cronen-osprey",
                     "date": "2026-12-02"
-                  },
-                  {
-                    "name": "WZStats",
-                    "url": "https://wzstats.gg/best-loadouts/cronen-osprey-mw4",
-                    "date": "2026-11-06"
                   },
                   {
                     "name": "DotEsports (parțial)",
@@ -1156,52 +1143,57 @@
               "consensus": {
                 "slots": [
                   {
-                    "slot": "Muzzle",
-                    "name": "XRK Herder 40",
-                    "votes": 2,
-                    "of": 3,
-                    "split": false,
-                    "alt": []
-                  },
-                  {
                     "slot": "Barrel",
                     "name": "ZLR Mag-Z 9\"",
                     "votes": 1,
-                    "of": 3,
+                    "of": 2,
                     "split": true,
                     "alt": [
-                      "ZLR Carbon-900 (1)",
-                      "RT Outride-X 8\" (1)"
-                    ]
-                  },
-                  {
-                    "slot": "Underbarrel",
-                    "name": "FSS Tac90 Grip",
-                    "votes": 1,
-                    "of": 3,
-                    "split": true,
-                    "alt": [
-                      "FSS Fireline Grip (1)"
+                      "ZLR Carbon-900 (1)"
                     ]
                   },
                   {
                     "slot": "Magazine",
                     "name": "40 Round Mag",
                     "votes": 2,
-                    "of": 3,
+                    "of": 2,
                     "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Stock",
+                    "name": "EXP G2-44 Stock",
+                    "votes": 1,
+                    "of": 2,
+                    "split": true,
                     "alt": [
-                      "50 Round Drum Mag (1)"
+                      "Muzzle: XRK Herder 40 (1)",
+                      "Underbarrel: FSS Fireline Grip (1)",
+                      "Laser: Schlager VISIV-5 (1)"
                     ]
                   },
                   {
-                    "slot": "Laser",
-                    "name": "XRK Clutch-LS",
+                    "slot": "Rear Grip",
+                    "name": "Demo STP-1",
                     "votes": 1,
-                    "of": 3,
+                    "of": 2,
                     "split": true,
                     "alt": [
-                      "Schlager VISIV-5 (1)"
+                      "Muzzle: XRK Herder 40 (1)",
+                      "Underbarrel: FSS Fireline Grip (1)",
+                      "Laser: Schlager VISIV-5 (1)"
+                    ]
+                  },
+                  {
+                    "slot": "Ammunition",
+                    "name": "9mm Parabellum High Velocity",
+                    "votes": 1,
+                    "of": 2,
+                    "split": true,
+                    "alt": [
+                      "Muzzle: XRK Herder 40 (1)",
+                      "Underbarrel: FSS Fireline Grip (1)",
+                      "Laser: Schlager VISIV-5 (1)"
                     ]
                   }
                 ],
@@ -1215,11 +1207,6 @@
                     "name": "GameRant",
                     "url": "https://gamerant.com/call-of-duty-cod-warzone-best-meta-loadouts-weapon-builds-season-1-mw4/",
                     "date": "2026-11-11"
-                  },
-                  {
-                    "name": "WZStats (prin TourneyTime)",
-                    "url": "https://tourneytimenetwork.com/guides/best-warzone-loadouts-meta/",
-                    "date": "2026-11-23"
                   }
                 ]
               }

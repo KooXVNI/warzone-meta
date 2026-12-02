@@ -16,7 +16,7 @@ Pagină gratuită cu **loadout-urile meta din Call of Duty: Warzone** și **toat
 |---|---|
 | Buff-uri și nerf-uri | Patch notes oficiale – [callofduty.com/patchnotes](https://www.callofduty.com/patchnotes) |
 | Clasament pe roluri | [CODMunity](https://codmunity.gg/) |
-| „Build recomandat” | consens din CODMunity, DotEsports, Dexerto, GameRant, FPSMeta, WZStats, TheClick (cât are fiecare armă) |
+| „Build recomandat” | consens din CODMunity, DotEsports, Dexerto, GameRant, FPSMeta, TheClick (cât are fiecare armă) |
 | Streamer | build-uri de creatori (Cbass, DiazBiffle, Hiken, Haydz…), cu link la sursă |
 
 **Cum se calculează „Build recomandat”:** build-urile din fiecare sursă sunt în `scripts/sources.json`. `python3 scripts/consensus.py` alege pe fiecare slot atașamentul pus de cele mai multe surse (max. 5 sloturi) și scrie rezultatul în `data/meta.json`. Pe card, `3/3` înseamnă că toate cele 3 surse sunt de acord; galben = egalitate între surse.
