@@ -69,7 +69,9 @@
   .wbox h5{margin:0 0 4px;font-size:15px;display:flex;justify-content:space-between}
   .empty{color:var(--muted);padding:30px;text-align:center}
   footer{border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;padding:16px}
-  .rank{color:var(--muted);font-weight:600;font-size:14px}
+  .rank{color:var(--muted);font-weight:700;font-size:15px}
+  .metatag{background:var(--accent);color:#111;font-size:11px;font-weight:800;letter-spacing:.6px;padding:2px 7px;border-radius:4px;vertical-align:middle}
+  .card.top{border-color:var(--accent)}
   .rolehd{font-size:16px;margin-top:22px;border-bottom:1px solid var(--line);padding-bottom:6px}
   .tiers{font-size:12px;color:var(--muted);margin-top:4px}
   .tiers b{color:var(--text);font-weight:600}
@@ -158,9 +160,10 @@ function weaponCard(main, idx, rank){
       ${lc.w.changes.map(changeLine).join("")}</div>` : "";
   const pick = typeof w.pick === "number" ? `<div class="bar"><b style="width:${Math.min(100, w.pick / 18 * 100)}%"></b></div><div class="pick">Popularitate: ${w.pick}%</div>` : "";
   const dex = w.dexerto ? `<div class="tiers">Dexerto: <b>${esc(w.dexerto)}</b></div>` : "";
-  return `<div class="card" style="--tc:${TIER_COLOR[main.tier] || "var(--line)"}">
-    <h3><span><span class="rank">#${rank}</span> ${esc(w.name)}</span>${badge}</h3>
-    <div class="meta">${esc(w.category)} · <b style="color:${TIER_COLOR[main.tier]}">${esc(TIER_RO[main.tier] || main.tier)}</b></div>
+  const top = rank === 1;
+  return `<div class="card${top ? " top" : ""}" style="--tc:${top ? "var(--accent)" : "var(--line)"}">
+    <h3><span>${top ? `<span class="metatag">META</span>` : `<span class="rank">#${rank}</span>`} ${esc(w.name)}</span>${badge}</h3>
+    <div class="meta">${esc(w.category)}</div>
     ${dex}${pick}${changes}${roleBody(w)}
   </div>`;
 }
