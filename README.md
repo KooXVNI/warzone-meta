@@ -7,7 +7,7 @@ Pagină gratuită cu **loadout-urile meta din Call of Duty: Warzone** și **toat
 ## Ce găsești
 
 - **Meta BR** – armele pe tier-uri (Absolute Meta → Sub medie), cu atașamentele și codul de build gata de copiat.
-- **Resurgence** – armele de top pe fiecare rol.
+- **🤪 Crazy Meta** – build-uri de Warzone cu atașament Apex, ordonate după cât de sus le pun sursele.
 - **Buff / Nerf** – fiecare patch, cu valorile vechi → noi și procentul schimbării. Pe cardul fiecărei arme apare ▲ buff sau ▼ nerf; apeși pe el și vezi exact ce s-a schimbat.
 
 ## De unde vin datele

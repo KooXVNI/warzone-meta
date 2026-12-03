@@ -72,6 +72,8 @@
   .rank{color:var(--muted);font-weight:700;font-size:15px}
   .metatag{background:var(--accent);color:#111;font-size:11px;font-weight:800;letter-spacing:.6px;padding:2px 7px;border-radius:4px;vertical-align:middle}
   .card.top{border-color:var(--accent)}
+  .apexname{color:var(--neutral);font-size:13px;font-weight:600}
+  .lo li span.apex{color:var(--neutral)}
   .rolehd{font-size:16px;margin-top:22px;border-bottom:1px solid var(--line);padding-bottom:6px}
   .tiers{font-size:12px;color:var(--muted);margin-top:4px}
   .tiers b{color:var(--text);font-weight:600}
@@ -98,7 +100,7 @@
 <nav>
   <div class="wrap tabs" role="tablist">
     <button class="tab on" data-view="br">Meta BR</button>
-    <button class="tab" data-view="resurgence">Resurgence</button>
+    <button class="tab" data-view="crazy">🤪 Crazy Meta</button>
     <button class="tab" data-view="patches">Buff / Nerf</button>
   </div>
 </nav>
@@ -120,7 +122,7 @@ const TIER_RO = {"Absolute Meta":"Absolute Meta","Meta":"Meta","Contender":"Cont
 const ROLE_RO = {"Long Range":"Distanță lungă","Close Range":"Distanță scurtă","Sniper Support":"Suport sniper","Sniper":"Sniper"};
 const SLOT_RO = {"Optic":"Optică","Muzzle":"Muzzle","Barrel":"Țeavă","Underbarrel":"Underbarrel","Magazine":"Încărcător","Stock":"Pat","Rear Grip":"Mâner","Ammunition":"Muniție","Laser":"Laser","Bolt":"Închizător","Comb":"Comb","Apex":"Apex"};
 
-let META = null, PATCHES = [], view = "br", cat = "Toate", q = "", role = "Toate";
+let CRAZY = null, META = null, PATCHES = [], view = "br", cat = "Toate", q = "", role = "Toate";
 const ROLE_ORDER = ["Long Range", "Close Range", "Sniper Support", "Sniper"];
 const ROLE_ICON = {"Long Range":"🎯","Close Range":"💥","Sniper Support":"🤝","Sniper":"🔭"};
 const $app = document.getElementById("app");
@@ -232,9 +234,30 @@ function renderPatches(){
   }).join("");
 }
 
+function renderCrazy(){
+  const link = s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.date ? " (" + shortDate(s.date) + ")" : ""}`;
+  const cards = CRAZY.builds.map((b, i) => {
+    const rank = i + 1, top = rank === 1;
+    const lc = lastChange(b.weapon);
+    const tag = lc ? `<span class="badge b-${lc.w.type}">${lc.w.type === "buff" ? "▲ buff" : "▼ nerf"} ${new Date(lc.patch.date).toLocaleDateString("ro-RO",{day:"numeric",month:"short"})}</span>` : "";
+    const variants = b.variants.map((v, j) => {
+      const list = `<ul class="lo">${v.slots.map(([sl, a]) => `<li><span>${esc(SLOT_RO[sl] || sl)}</span><span${sl === "Apex" ? ' class="apex"' : ""}>${esc(a)}</span></li>`).join("")}</ul>`;
+      const code = v.code ? `<div class="row"><span class="code">${esc(v.code)}</span><button class="btn" data-copy="${esc(v.code)}">Copiază codul</button></div>` : "";
+      const who = v.source.name === "Ioan" ? "Build-ul lui Ioan" : `Sursă: ${link(v.source)}`;
+      return j === 0 ? `<div class="blk">${list}${code}<div class="src">${who}</div></div>`
+        : `<details class="cm"><summary>Varianta ${esc(v.source.name)}</summary>${list}${code}<div class="src">${who}</div></details>`;
+    }).join("");
+    return `<div class="card${top ? " top" : ""}" style="--tc:${top ? "var(--accent)" : "var(--line)"}">
+      <h3><span>${top ? '<span class="metatag">META</span>' : `<span class="rank">#${rank}</span>`} ${esc(b.weapon)} <span class="apexname">· ${esc(b.apex)}</span></span>${tag}</h3>
+      <div class="meta">${esc(b.category)} · ${esc(ROLE_RO[b.role] || b.role)}</div>
+      <div class="alt" style="margin-top:6px">${esc(b.why)}</div>${variants}</div>`;
+  }).join("");
+  $app.innerHTML = `<div class="note">${esc(CRAZY.note)}</div><div class="grid">${cards}</div>`;
+}
+
 function render(){
   document.querySelectorAll(".tab").forEach(t => t.classList.toggle("on", t.dataset.view === view));
-  if (view === "patches") renderPatches(); else renderMode(view);
+  if (view === "patches") renderPatches(); else if (view === "crazy") renderCrazy(); else renderMode(view);
 }
 
 document.addEventListener("click", e => {
@@ -249,11 +272,11 @@ document.addEventListener("click", e => {
   }
 });
 
-Promise.all([fetch("data/meta.json", {cache: "no-cache"}).then(r => r.json()), fetch("data/patches.json", {cache: "no-cache"}).then(r => r.json())])
-  .then(([m, p]) => {
-    META = m; PATCHES = p.sort((a, b) => b.date.localeCompare(a.date));
+Promise.all([fetch("data/meta.json", {cache: "no-cache"}).then(r => r.json()), fetch("data/patches.json", {cache: "no-cache"}).then(r => r.json()), fetch("data/crazy.json", {cache: "no-cache"}).then(r => r.json())])
+  .then(([m, p, c]) => {
+    META = m; CRAZY = c; PATCHES = p.sort((a, b) => b.date.localeCompare(a.date));
     document.getElementById("sub").textContent = `${m.game} · ${m.season} · date actualizate pe ${fmtDate(m.updated)}`;
-    const h = location.hash.slice(1); if (["br", "resurgence", "patches"].includes(h)) view = h;
+    const h = location.hash.slice(1); if (["br", "crazy", "patches"].includes(h)) view = h;
     render();
   })
   .catch(err => { $app.innerHTML = `<div class="empty">Nu am putut încărca datele (${esc(err.message)}).</div>`; });

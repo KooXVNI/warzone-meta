@@ -1,0 +1,33 @@
+{
+  "note": "Build-uri de Warzone cu atașament Apex (al 6-lea atașament, peste cele 5 normale). Ordinea: cât de sus pun sursele build-ul în meta de Warzone.",
+  "builds": [
+    {
+      "weapon": "M4", "apex": "M4 Hurricane", "category": "Assault Rifle", "role": "Sniper Support",
+      "why": "Singurul build cu Apex din clasamentul CODMunity pentru Warzone: Meta, #2 la suport sniper. Apex-ul trece arma pe 5.7x28 mm cu cadență mare, se joacă aproape ca un SMG.",
+      "variants": [
+        { "source": { "name": "CODMunity", "url": "https://codmunity.gg/weapon/mw4/m4", "date": "2026-11-13" },
+          "code": "A05-B1GMX-4IEU1-1",
+          "slots": [["Optic", "ZLR Type C"], ["Muzzle", "XRK Mil-Tac Suppressor"], ["Underbarrel", "Hurricane Grip"], ["Stock", "Hurricane Stock"], ["Laser", "SA Laz-500"], ["Apex", "M4 Hurricane"]] }
+      ]
+    },
+    {
+      "weapon": "Hyeon Burst", "apex": "Hyeon Hyperburst", "category": "Assault Rifle", "role": "Long Range",
+      "why": "Meta pe FPSMeta (Warzone, #6). Primele 3 gloanțe ies în rafală foarte rapidă, apoi trage automat normal.",
+      "variants": [
+        { "source": { "name": "FPSMeta", "url": "https://fpsmeta.gg/warzone-meta", "date": "2026-11-16" },
+          "slots": [["Muzzle", "FSS IS40"], ["Barrel", "Mugi Ingoem 559mm"], ["Underbarrel", "FSS Tac90 Grip"], ["Stock", "HVY-80 Stockpad"], ["Laser", "SZ Gen.6 PEQ"], ["Apex", "Hyeon Hyperburst"]] },
+        { "source": { "name": "Dexerto", "url": "https://www.dexerto.com/wikis/warzone/weapons/assault-rifles/hyeon-burst/", "date": "2026-11" },
+          "code": "A09-68Y42-V6M11",
+          "slots": [["Muzzle", "XRK Mil-Tac Suppressor"], ["Barrel", "Mugi Seungri-OP 609mm"], ["Magazine", "40 Round Mag"], ["Stock", "Mugi BAL-202 Stock"], ["Laser", "SA Laz-500"], ["Apex", "Hyeon Hyperburst"]] }
+      ]
+    },
+    {
+      "weapon": "Axion", "apex": "Axion Reaver", "category": "Assault Rifle", "role": "Close Range",
+      "why": "Meta pe FPSMeta (Warzone, #7). Grip ca la drujbă, laser la șold și ochire înclinată – făcut pentru hipfire agresiv la distanță scurtă-medie.",
+      "variants": [
+        { "source": { "name": "FPSMeta", "url": "https://fpsmeta.gg/warzone-meta", "date": "2026-11-16" },
+          "slots": [["Muzzle", "FSS IS300"], ["Barrel", "XRK 09-RTAC Pro"], ["Magazine", "100 Round Drum"], ["Ammunition", ".300 BLK Frangible"], ["Apex", "Axion Reaver"]] }
+      ]
+    }
+  ]
+}
