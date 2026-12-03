@@ -158,12 +158,11 @@ function weaponCard(main, idx, rank){
   const changes = lc ? `<div class="changes" id="${id}">
       <div class="pick" style="margin-bottom:4px">${esc(lc.patch.title)} · <a href="${esc(lc.patch.url)}" target="_blank" rel="noopener">patch notes oficiale</a></div>
       ${lc.w.changes.map(changeLine).join("")}</div>` : "";
-  const pick = typeof w.pick === "number" ? `<div class="bar"><b style="width:${Math.min(100, w.pick / 18 * 100)}%"></b></div><div class="pick">Popularitate: ${w.pick}%</div>` : "";
     const top = rank === 1;
   return `<div class="card${top ? " top" : ""}" style="--tc:${top ? "var(--accent)" : "var(--line)"}">
     <h3><span>${top ? `<span class="metatag">META</span>` : `<span class="rank">#${rank}</span>`} ${esc(w.name)}</span>${badge}</h3>
     <div class="meta">${esc(w.category)}</div>
-    ${pick}${changes}${roleBody(w)}
+    ${changes}${roleBody(w)}
   </div>`;
 }
 

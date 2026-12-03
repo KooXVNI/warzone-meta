@@ -5,7 +5,7 @@
   "modes": {
     "br": {
       "label": "Battle Royale",
-      "note": "Armele sunt pe roluri: META = cea mai bună din rol, apoi #2, #3… Ordinea e după clasamentul CODMunity (reverificat după patch-ul din 2 dec). „Build recomandat” = atașamentele alese de cele mai multe surse; cifra 3/3 arată câte surse sunt de acord. Galben = surse la egalitate. „Popularitate” = vizualizări pe CODMunity, nu folosire reală în joc.",
+      "note": "Armele sunt pe roluri: META = cea mai bună din rol, apoi #2, #3… Ordinea e după clasamentul CODMunity (reverificat după patch-ul din 2 dec). „Build recomandat” = atașamentele alese de cele mai multe surse; cifra 3/3 arată câte surse sunt de acord. Galben = surse la egalitate.",
       "source": {
         "name": "CODMunity – Warzone Meta",
         "url": "https://codmunity.gg/"
@@ -18,7 +18,6 @@
               "name": "Axion",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "pick": 12.6,
               "code": "A04-2TKF8-24ZCW-11",
               "loadout": [
                 [
@@ -141,7 +140,6 @@
               "name": "VEL 46",
               "category": "SMG",
               "role": "Close Range",
-              "pick": 1.7,
               "code": "S03-3K9Y5-L7T46-8711",
               "loadout": [
                 [
@@ -286,7 +284,6 @@
               "name": "WZ.55 Striga",
               "category": "SMG",
               "role": "Close Range",
-              "pick": 14.8,
               "code": "S04-AUXZ6-DU1Q1-1",
               "loadout": [
                 [
@@ -428,7 +425,6 @@
               "name": "KG-7 Vulcan",
               "category": "Sniper",
               "role": "Sniper",
-              "pick": 4.7,
               "code": "R04-3K9Y5-JTFYN-8S51",
               "loadout": [
                 [
@@ -525,7 +521,6 @@
               "name": "WZ.55 Striga",
               "category": "SMG",
               "role": "Sniper Support",
-              "pick": 14.8,
               "code": "S04-AUXZ6-DTWY1-1",
               "loadout": [
                 [
@@ -559,7 +554,6 @@
               "name": "M4",
               "category": "Assault Rifle",
               "role": "Sniper Support",
-              "pick": 0.8,
               "code": "A05-B1GMX-4IEU1-1",
               "loadout": [
                 [
@@ -597,7 +591,6 @@
               "name": "VEL 46",
               "category": "SMG",
               "role": "Sniper Support",
-              "pick": 1.7,
               "code": "S03-3K9Y5-K3HJT-KW11",
               "loadout": [
                 [
@@ -631,7 +624,6 @@
               "name": "PPSh-41",
               "category": "SMG",
               "role": "Close Range",
-              "pick": 0.3,
               "code": "S05-AUXZ4-TF8B1-1",
               "loadout": [
                 [
@@ -665,7 +657,6 @@
               "name": "Mosin-Nagant",
               "category": "Marksman Rifle",
               "role": "Sniper",
-              "pick": 2.9,
               "code": "M03-3KBEJ-HLEHI-CN11",
               "loadout": [
                 [
@@ -699,7 +690,6 @@
               "name": "CSG-35",
               "category": "SMG",
               "role": "Close Range",
-              "pick": 3.4,
               "code": "S01-32TJW-V12UW-B511",
               "loadout": [
                 [
@@ -733,7 +723,6 @@
               "name": "Cronen Osprey",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "pick": 10.4,
               "code": "A02-2TKF8-24ZCN-11",
               "loadout": [
                 [
@@ -863,7 +852,6 @@
               "name": "Han 86",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "pick": 3.3,
               "code": "A03-3KB4J-BPH2Q-FL11",
               "loadout": [
                 [
@@ -970,7 +958,6 @@
               "name": "Patriot XMR",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "pick": 2.1,
               "code": "B04-26ERW-3NI1L-11",
               "loadout": [
                 [
@@ -1008,14 +995,12 @@
             {
               "name": "Kastov 762",
               "category": "Assault Rifle",
-              "role": "Long Range",
-              "pick": null
+              "role": "Long Range"
             },
             {
               "name": "M4",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "pick": 0.8,
               "code": "A05-3KB4J-BPH2Q-EW11",
               "loadout": [
                 [
@@ -1111,7 +1096,6 @@
               "name": "ISO Nightshade",
               "category": "SMG",
               "role": "Close Range",
-              "pick": 5.8,
               "code": "S06-3K9Y5-K39PZ-B911",
               "loadout": [
                 [
@@ -1215,7 +1199,6 @@
               "name": "Cronen Osprey",
               "category": "Assault Rifle",
               "role": "Sniper Support",
-              "pick": 10.4,
               "code": "A02-A46HI-N11",
               "loadout": [
                 [
@@ -1248,14 +1231,12 @@
             {
               "name": "X-58 Nyx",
               "category": "SMG",
-              "role": "Sniper Support",
-              "pick": 2.7
+              "role": "Sniper Support"
             },
             {
               "name": "Han 86",
               "category": "Assault Rifle",
               "role": "Sniper Support",
-              "pick": 3.3,
               "code": "A03-AUXZ7-Y56N1-1",
               "loadout": [
                 [
@@ -1288,14 +1269,12 @@
             {
               "name": "X-58 Nyx",
               "category": "SMG",
-              "role": "Close Range",
-              "pick": 2.7
+              "role": "Close Range"
             },
             {
               "name": ".50 GS",
               "category": "Pistol",
-              "role": "Close Range",
-              "pick": null
+              "role": "Close Range"
             }
           ]
         },
@@ -1306,7 +1285,6 @@
               "name": "ISO Nightshade",
               "category": "SMG",
               "role": "Sniper Support",
-              "pick": 5.8,
               "code": "S06-3K9Y5-LJH5N-Z711",
               "loadout": [
                 [
@@ -1339,68 +1317,57 @@
             {
               "name": "Hyeon Burst",
               "category": "Assault Rifle",
-              "role": "Long Range",
-              "pick": 1.6
+              "role": "Long Range"
             },
             {
               "name": "Rezi 12",
               "category": "Shotgun",
-              "role": "Close Range",
-              "pick": 1.2
+              "role": "Close Range"
             },
             {
               "name": "Cronen Squall",
               "category": "Assault Rifle",
-              "role": "Long Range",
-              "pick": null
+              "role": "Long Range"
             },
             {
               "name": "FiNN LMG",
               "category": "LMG",
-              "role": "Long Range",
-              "pick": 0.8
+              "role": "Long Range"
             },
             {
               "name": "MAR-9",
               "category": "Marksman Rifle",
-              "role": "Long Range",
-              "pick": 0.7
+              "role": "Long Range"
             },
             {
               "name": "Astaroth .57",
               "category": "Sniper",
-              "role": "Sniper",
-              "pick": 0.8
+              "role": "Sniper"
             },
             {
               "name": "Oden",
               "category": "Assault Rifle",
-              "role": "Long Range",
-              "pick": 1.0
+              "role": "Long Range"
             },
             {
               "name": "Krait P68",
               "category": "Pistol",
-              "role": "Close Range",
-              "pick": 0.5
+              "role": "Close Range"
             },
             {
               "name": "SANG 9mm",
               "category": "Pistol",
-              "role": "Close Range",
-              "pick": 0.5
+              "role": "Close Range"
             },
             {
               "name": "Kastov 762",
               "category": "Assault Rifle",
-              "role": "Sniper Support",
-              "pick": null
+              "role": "Sniper Support"
             },
             {
               "name": "Axion",
               "category": "Assault Rifle",
               "role": "Sniper Support",
-              "pick": 12.6,
               "code": "A04-5FNB3-5Q11",
               "loadout": [
                 [
@@ -1434,7 +1401,6 @@
               "name": "Patriot XMR",
               "category": "Assault Rifle",
               "role": "Sniper Support",
-              "pick": 2.1,
               "code": "B04-AUY93-9Q6N1-1",
               "loadout": [
                 [
@@ -1467,8 +1433,7 @@
             {
               "name": "Warlord",
               "category": "Shotgun",
-              "role": "Close Range",
-              "pick": 0.7
+              "role": "Close Range"
             }
           ]
         },
@@ -1478,32 +1443,27 @@
             {
               "name": "Mojave .357",
               "category": "Pistol",
-              "role": "Close Range",
-              "pick": null
+              "role": "Close Range"
             },
             {
               "name": "Signal 50",
               "category": "Sniper",
-              "role": "Sniper",
-              "pick": 0.7
+              "role": "Sniper"
             },
             {
               "name": "Oris 8.6",
               "category": "Marksman Rifle",
-              "role": "Long Range",
-              "pick": 0.8
+              "role": "Long Range"
             },
             {
               "name": "APOC-338",
               "category": "LMG",
-              "role": "Long Range",
-              "pick": 0.5
+              "role": "Long Range"
             },
             {
               "name": "Type 73",
               "category": "LMG",
-              "role": "Long Range",
-              "pick": 0.7
+              "role": "Long Range"
             }
           ]
         }
@@ -1524,7 +1484,6 @@
               "name": "Cronen Osprey",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "pick": null,
               "loadout": [
                 [
                   "Optic",
@@ -1557,7 +1516,6 @@
               "name": "ISO Nightshade",
               "category": "SMG",
               "role": "Close Range",
-              "pick": null,
               "loadoutSource": {
                 "name": "WZStats",
                 "url": "https://wzstats.gg/warzone/meta/Best-Warzone-Loadouts:-Your-Ultimate-Guide-to-SMGs-in-Resurgence-Season-1-08b7780a56f649c5bd1165b924ce7f8f"
@@ -1567,7 +1525,6 @@
               "name": "Mosin-Nagant",
               "category": "Marksman Rifle",
               "role": "Sniper",
-              "pick": null,
               "loadoutSource": {
                 "name": "WZStats",
                 "url": "https://wzstats.gg/warzone/meta/Best-Warzone-Loadouts:-Mastering-Sniper-Rifle-Dominance-in-Resurgence-Season-1-c51b300a7974c8ea6c10c374b7e3fe28"
@@ -1581,14 +1538,12 @@
             {
               "name": "Kastov 762",
               "category": "Assault Rifle",
-              "role": "Long Range",
-              "pick": null
+              "role": "Long Range"
             },
             {
               "name": "Han 86",
               "category": "Assault Rifle",
-              "role": "Long Range",
-              "pick": null
+              "role": "Long Range"
             }
           ]
         }
