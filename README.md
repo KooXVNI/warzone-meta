@@ -32,7 +32,7 @@ Datele sunt introduse de mână. Nimic nu se copiază automat de pe alte site-ur
 
 ## Actualizare
 
-**Automat, zilnic:** o rulare programată (Claude) verifică patch-urile oficiale, clasamentul CODMunity, celelalte surse și build-urile streamerilor, actualizează datele și le publică. Procedura exactă și regulile sunt în [`scripts/ACTUALIZARE.md`](scripts/ACTUALIZARE.md).
+**Automat, de 2 ori pe zi (10:43 și 21:43):** o rulare programată (Claude) verifică patch-urile oficiale, tot clasamentul meta pe roluri și tier-uri (CODMunity), build-urile, celelalte surse și build-urile streamerilor, actualizează datele și le publică. Procedura exactă și regulile sunt în [`scripts/ACTUALIZARE.md`](scripts/ACTUALIZARE.md).
 
 În plus, un GitHub Action (`.github/workflows/check-patch.yml`) verifică zilnic pagina oficială de patch notes și deschide un **issue** când apare un patch Warzone nou.
 
