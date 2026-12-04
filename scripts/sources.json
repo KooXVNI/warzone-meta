@@ -57,7 +57,7 @@
       {
         "name": "CODMunity",
         "url": "https://codmunity.gg/weapon/mw4/wz55-striga",
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "slots": {
           "Optic": "ZLR Type C",
           "Muzzle": "FTAC Silent Recon",
@@ -413,5 +413,111 @@
         }
       }
     ]
+  },
+  "PPSh-41|Close Range": {
+    "sources": [
+      {
+        "name": "CODMunity",
+        "url": "https://codmunity.gg/weapon/mw4/ppsh-41",
+        "date": "2026-12-03",
+        "slots": {
+          "Muzzle": "FTAC Silent Recon",
+          "Barrel": "Hanbit RDR-Tiger 50",
+          "Magazine": "53 Round Mag",
+          "Stock": "MT-L5 Jinhwa",
+          "Laser": "Schlager Visiv-5"
+        }
+      },
+      {
+        "name": "FPSMeta",
+        "url": "https://fpsmeta.gg/warzone-meta",
+        "date": "2026-12-03",
+        "slots": {
+          "Muzzle": "FTAC Silent Recon",
+          "Barrel": "Hanbit RDR-Tiger 50",
+          "Magazine": "53 Round Mag",
+          "Stock": "MT-L5 Jinhwa",
+          "Laser": "Schlager Visiv-5"
+        }
+      },
+      {
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/wikis/warzone/weapons/submachine-guns/pp-41/",
+        "date": "2026-11-04",
+        "slots": {
+          "Muzzle": "Full Port Comp",
+          "Barrel": "TT Banseok-24N",
+          "Optic": "ZLR Type C",
+          "Underbarrel": "MIRE-50 Tac Grip",
+          "Stock": "MT-L5 Jinhwa"
+        }
+      }
+    ],
+    "streamer": {
+      "name": "DiazBiffle",
+      "url": "https://codmunity.gg/profile/DiazBiffle",
+      "date": "2026-12-03",
+      "slots": {
+        "Muzzle": "FTAC Silent Recon",
+        "Barrel": "Hanbit RDR-Tiger 50-XL",
+        "Magazine": "53 Round Mag",
+        "Stock": "MT-L5 Jinhwa",
+        "Laser": "Schlager Visiv-5"
+      },
+      "note": "Build-ul lui de după patch-ul din 2 dec."
+    }
+  },
+  "Patriot XMR|Long Range": {
+    "sources": [
+      {
+        "name": "CODMunity",
+        "url": "https://codmunity.gg/weapon/mw4/patriot-xmr",
+        "date": "2026-12-02",
+        "slots": {
+          "Optic": "Cronen R808",
+          "Muzzle": "EXP Undertow Gen. 2",
+          "Barrel": "SO 898F 19\"",
+          "Magazine": "50 Round Drum Mag",
+          "Stock": "Hanbit B56T-L9"
+        }
+      },
+      {
+        "name": "FPSMeta",
+        "url": "https://fpsmeta.gg/warzone-meta",
+        "date": "2026-12-03",
+        "slots": {
+          "Optic": "Locus PX3 Canted",
+          "Muzzle": "EXP Undertow Gen. 2",
+          "Barrel": "EXP Raid Tac 18.5\"",
+          "Magazine": "50 Round Drum Mag",
+          "Rear Grip": "Schlager Attack-7 Grip"
+        }
+      },
+      {
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/wikis/warzone/weapons/assault-rifles/patriot-xmr/",
+        "date": "2026-11-04",
+        "slots": {
+          "Muzzle": "Meiko 30CAL-SP",
+          "Laser": "SA Laz-500",
+          "Optic": "SZ Prima-4 Dot",
+          "Rear Grip": "Schlager Attack-7 Grip",
+          "Magazine": "35 Round Mag"
+        }
+      }
+    ],
+    "streamer": {
+      "name": "DiazBiffle",
+      "url": "https://codmunity.gg/profile/DiazBiffle",
+      "date": "2026-12-03",
+      "slots": {
+        "Optic": "Locus PX3 Canted",
+        "Muzzle": "EXP Undertow Gen. 2",
+        "Barrel": "EXP Raid Tac 18.5\"",
+        "Magazine": "50 Round Drum Mag",
+        "Rear Grip": "Schlager Attack-7 Grip"
+      },
+      "note": "Build-ul lui de după patch-ul din 2 dec."
+    }
   }
 }

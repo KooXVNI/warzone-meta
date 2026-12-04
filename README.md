@@ -4,9 +4,16 @@ Pagină gratuită cu **loadout-urile meta din Call of Duty: Warzone** și **toat
 
 👉 **https://kooxvni.github.io/warzone-meta/**
 
+## Instalare pe telefon
+
+- **Android (Chrome):** deschizi linkul și apeși **📲 Instalează** sus în pagină (sau meniul ⋮ → *Instalează aplicația* / *Adaugă pe ecranul de pornire*).
+- **iPhone (Safari):** butonul de partajare → *Adaugă pe ecranul principal*.
+
+Aplicația se deschide pe tot ecranul, ca una normală. Datele se actualizează singure când ai internet, iar fără internet vezi ultima versiune descărcată.
+
 ## Ce găsești
 
-- **Meta BR** – armele pe tier-uri (Absolute Meta → Sub medie), cu atașamentele și codul de build gata de copiat.
+- **Meta BR** – armele pe roluri (distanță lungă, distanță scurtă, suport sniper, sniper): META, apoi #2, #3…, cu build recomandat, build de streamer și codul gata de copiat.
 - **🤪 Crazy Meta** – build-uri de Warzone cu atașament Apex, ordonate după cât de sus le pun sursele.
 - **Buff / Nerf** – fiecare patch, cu valorile vechi → noi și procentul schimbării. Pe cardul fiecărei arme apare ▲ buff sau ▼ nerf; apeși pe el și vezi exact ce s-a schimbat.
 
@@ -30,6 +37,8 @@ Un GitHub Action (`.github/workflows/check-patch.yml`) verifică zilnic pagina o
 1. adaugi patch-ul la începutul lui `data/patches.json` (același format ca celelalte);
 2. actualizezi `data/meta.json` dacă s-a schimbat meta;
 3. schimbi câmpul `updated` din `data/meta.json`.
+
+Dacă modifici `index.html` sau `sw.js`, crește numărul din `CACHE` în `sw.js` (ex. `wzmeta-v2`).
 
 ## Notă
 

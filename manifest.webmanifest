@@ -1,0 +1,17 @@
+{
+  "name": "Warzone Meta",
+  "short_name": "WZ Meta",
+  "description": "Loadout-urile meta din Warzone pe roluri, Crazy Meta cu Apex și buff-urile/nerf-urile pe fiecare armă.",
+  "lang": "ro",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1210",
+  "theme_color": "#0f1210",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

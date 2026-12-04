@@ -6,6 +6,13 @@
 <title>Warzone Meta – loadout-uri, buff-uri și nerf-uri</title>
 <meta name="description" content="Loadout-urile meta din Warzone și toate buff-urile și nerf-urile pe fiecare armă, cu sursele oficiale.">
 <meta name="theme-color" content="#0f1210">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="WZ Meta">
 <style>
   :root{
     --bg:#0f1210; --panel:#171b18; --panel2:#1e2420; --line:#2a322c;
@@ -88,13 +95,19 @@
   details.cm summary{cursor:pointer;color:var(--muted);font-size:13px}
   .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--accent);color:#111;padding:8px 14px;border-radius:8px;font-weight:700;opacity:0;transition:.2s;pointer-events:none}
   .toast.show{opacity:1}
+  header .wrap{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .install{display:none;flex:0 0 auto;background:var(--accent);color:#111;border:none;border-radius:8px;padding:8px 12px;font-weight:700;font-size:14px;cursor:pointer}
+  .install.show{display:block}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <h1>Warzone <span>Meta</span></h1>
-    <div class="sub" id="sub">Se încarcă…</div>
+    <div>
+      <h1>Warzone <span>Meta</span></h1>
+      <div class="sub" id="sub">Se încarcă…</div>
+    </div>
+    <button class="install" id="install" type="button">📲 Instalează</button>
   </div>
 </header>
 <nav>
@@ -280,6 +293,15 @@ Promise.all([fetch("data/meta.json", {cache: "no-cache"}).then(r => r.json()), f
     render();
   })
   .catch(err => { $app.innerHTML = `<div class="empty">Nu am putut încărca datele (${esc(err.message)}).</div>`; });
+</script>
+<script>
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+(function(){
+  var btn=document.getElementById('install'),ev=null;
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;btn.classList.add('show')});
+  btn.addEventListener('click',function(){if(!ev)return;ev.prompt();ev.userChoice.finally(function(){ev=null;btn.classList.remove('show')})});
+  window.addEventListener('appinstalled',function(){btn.classList.remove('show')});
+})();
 </script>
 </body>
 </html>
