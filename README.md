@@ -32,7 +32,11 @@ Datele sunt introduse de mână. Nimic nu se copiază automat de pe alte site-ur
 
 ## Actualizare
 
-Un GitHub Action (`.github/workflows/check-patch.yml`) verifică zilnic pagina oficială de patch notes. Când apare un patch Warzone nou, deschide un **issue** cu linkul. Apoi:
+**Automat, zilnic:** o rulare programată (Claude) verifică patch-urile oficiale, clasamentul CODMunity, celelalte surse și build-urile streamerilor, actualizează datele și le publică. Procedura exactă și regulile sunt în [`scripts/ACTUALIZARE.md`](scripts/ACTUALIZARE.md).
+
+În plus, un GitHub Action (`.github/workflows/check-patch.yml`) verifică zilnic pagina oficială de patch notes și deschide un **issue** când apare un patch Warzone nou.
+
+**De mână:**
 
 1. adaugi patch-ul la începutul lui `data/patches.json` (același format ca celelalte);
 2. actualizezi `data/meta.json` dacă s-a schimbat meta;
