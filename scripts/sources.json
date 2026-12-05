@@ -413,6 +413,18 @@
           "Ammunition": "5.56 NATO High Velocity",
           "Optic": "Locus PX3 Canted"
         }
+      },
+      {
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/wikis/warzone/weapons/assault-rifles/m4/",
+        "date": "2026-11-04",
+        "slots": {
+          "Muzzle": "FSS IS300",
+          "Barrel": "18\" LE Crosswind",
+          "Optic": "Locus PX3 Canted",
+          "Magazine": "45 Round Mag",
+          "Underbarrel": "FSS Fireline Grip"
+        }
       }
     ]
   },

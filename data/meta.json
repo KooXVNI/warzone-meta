@@ -1325,38 +1325,38 @@
                 "slots": [
                   {
                     "slot": "Optic",
-                    "name": "Cronen R808",
-                    "votes": 1,
-                    "of": 2,
-                    "split": true,
+                    "name": "Locus PX3 Canted",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
                     "alt": [
-                      "Locus PX3 Canted (1)"
+                      "Cronen R808 (1)"
                     ]
                   },
                   {
                     "slot": "Muzzle",
                     "name": "FSS IS300",
-                    "votes": 2,
-                    "of": 2,
+                    "votes": 3,
+                    "of": 3,
                     "split": false,
                     "alt": []
                   },
                   {
                     "slot": "Barrel",
-                    "name": "16\" Highmark Barrel",
-                    "votes": 1,
-                    "of": 2,
-                    "split": true,
+                    "name": "18\" LE Crosswind",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
                     "alt": [
-                      "18\" LE Crosswind (1)"
+                      "16\" Highmark Barrel (1)"
                     ]
                   },
                   {
                     "slot": "Magazine",
                     "name": "45 Round Mag",
-                    "votes": 1,
-                    "of": 2,
-                    "split": true,
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
                     "alt": [
                       "60 Round Drum (1)"
                     ]
@@ -1365,7 +1365,7 @@
                     "slot": "Ammunition",
                     "name": "5.56 NATO High Velocity",
                     "votes": 2,
-                    "of": 2,
+                    "of": 3,
                     "split": false,
                     "alt": []
                   }
@@ -1380,6 +1380,11 @@
                     "name": "GameRant",
                     "url": "https://gamerant.com/call-of-duty-cod-warzone-best-meta-loadouts-weapon-builds-season-1-mw4/",
                     "date": "2026-11-11"
+                  },
+                  {
+                    "name": "Dexerto",
+                    "url": "https://www.dexerto.com/wikis/warzone/weapons/assault-rifles/m4/",
+                    "date": "2026-11-04"
                   }
                 ]
               }
