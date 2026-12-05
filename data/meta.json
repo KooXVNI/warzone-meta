@@ -18,11 +18,11 @@
               "name": "Axion",
               "category": "Assault Rifle",
               "role": "Long Range",
-              "code": "A04-26ETA-CNC6B-11",
+              "code": "A04-2TKF8-253WD-11",
               "loadout": [
                 [
                   "Optic",
-                  "Cronen R808"
+                  "Locus PX3 Canted"
                 ],
                 [
                   "Muzzle",
@@ -43,20 +43,18 @@
               ],
               "loadoutSource": {
                 "name": "CODMunity",
-                "url": "https://codmunity.gg/weapon/mw4/axion",
-                "updated": "2026-12-04"
+                "url": "https://codmunity.gg/best-loadouts/warzone/long-range",
+                "updated": "2026-12-05"
               },
               "consensus": {
                 "slots": [
                   {
                     "slot": "Optic",
                     "name": "Locus PX3 Canted",
-                    "votes": 2,
+                    "votes": 3,
                     "of": 3,
                     "split": false,
-                    "alt": [
-                      "Cronen R808 (1)"
-                    ]
+                    "alt": []
                   },
                   {
                     "slot": "Muzzle",
@@ -98,8 +96,8 @@
                 "sources": [
                   {
                     "name": "CODMunity",
-                    "url": "https://codmunity.gg/weapon/mw4/axion",
-                    "date": "2026-12-04"
+                    "url": "https://codmunity.gg/best-loadouts/warzone/long-range",
+                    "date": "2026-12-05"
                   },
                   {
                     "name": "DotEsports",
@@ -2180,6 +2178,39 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/best-loadouts/warzone/close-range",
                 "updated": "2026-12-04"
+              }
+            },
+            {
+              "name": "Hyeon Burst",
+              "category": "Assault Rifle",
+              "role": "Long Range",
+              "code": "A09-3KB4J-BPH2M-BQ11",
+              "loadout": [
+                [
+                  "Optic",
+                  "Cronen R808"
+                ],
+                [
+                  "Muzzle",
+                  "FSS IS300"
+                ],
+                [
+                  "Barrel",
+                  "Mugi Seungri-0P 609mm"
+                ],
+                [
+                  "Stock",
+                  "HVY-80 Stockpad"
+                ],
+                [
+                  "Ammunition",
+                  "6.8x43mm High Velocity"
+                ]
+              ],
+              "loadoutSource": {
+                "name": "CODMunity",
+                "url": "https://codmunity.gg/best-loadouts/warzone/long-range",
+                "updated": "2026-12-05"
               }
             },
             {
