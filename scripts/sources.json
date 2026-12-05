@@ -5,13 +5,13 @@
       {
         "name": "CODMunity",
         "url": "https://codmunity.gg/weapon/mw4/axion",
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "slots": {
-          "Optic": "Locus PX3 Canted",
+          "Optic": "Cronen R808",
           "Muzzle": "FSS IS300",
           "Barrel": "SA DMN-L 30\"",
           "Underbarrel": "FSS Fireline Grip",
-          "Magazine": "40 Round Mag"
+          "Magazine": "100 Round Drum"
         }
       },
       {
@@ -40,16 +40,17 @@
       }
     ],
     "streamer": {
-      "name": "Cbass",
-      "url": "https://ads.bestloadout.com/loadouts/ar/axion-top-loadout-for-mw4-warzone",
-      "date": "2026-11",
+      "name": "DiazBiffle",
+      "url": "https://codmunity.gg/profile/DiazBiffle",
+      "date": "2026-12-04",
       "slots": {
+        "Optic": "Locus PX3 Canted",
         "Muzzle": "FSS IS300",
-        "Barrel": "Cronen DC-Forge 40",
+        "Barrel": "SA DMN-L 30\"",
         "Underbarrel": "FSS Fireline Grip",
         "Magazine": "40 Round Mag"
       },
-      "note": "Are și o optică, dar sursa nu spune care."
+      "note": "Build-ul lui de după patch-ul din 2 dec."
     }
   },
   "WZ.55 Striga|Close Range": {
@@ -204,17 +205,18 @@
       }
     ],
     "streamer": {
-      "name": "Haydz",
-      "url": "https://tourneytimenetwork.com/guides/best-warzone-loadouts-meta/",
-      "date": "2026-11-23",
+      "name": "DiazBiffle",
+      "url": "https://codmunity.gg/profile/DiazBiffle",
+      "date": "2026-12-04",
       "slots": {
-        "Muzzle": "TA TacPro-56",
-        "Barrel": "RV-B v2 Barrel",
-        "Stock": "EXP U-Turn Stock",
-        "Laser": "XRK Clutch-LS",
-        "Rear Grip": "LM Combat Grip"
+        "Muzzle": "FSS Crackdown",
+        "Barrel": "VB-46 Series 11",
+        "Magazine": "60 Round Drum",
+        "Laser": "Schlager Visiv-5",
+        "Ammunition": "4.6x30mm High Velocity",
+        "Apex": "VEL 46 Snap"
       },
-      "note": "Build-ul lui Haydz, preluat de TourneyTime."
+      "note": "Build-ul lui de după patch-ul din 2 dec., cu Apex (VEL 46 Snap) ca al 6-lea atașament."
     }
   },
   "KG-7 Vulcan|Sniper": {
@@ -456,10 +458,10 @@
     "streamer": {
       "name": "DiazBiffle",
       "url": "https://codmunity.gg/profile/DiazBiffle",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "slots": {
         "Muzzle": "FTAC Silent Recon",
-        "Barrel": "Hanbit RDR-Tiger 50-XL",
+        "Barrel": "Hanbit RDR-Tiger 50",
         "Magazine": "53 Round Mag",
         "Stock": "MT-L5 Jinhwa",
         "Laser": "Schlager Visiv-5"
@@ -519,5 +521,45 @@
       },
       "note": "Build-ul lui de după patch-ul din 2 dec."
     }
+  },
+  "CSG-35|Close Range": {
+    "sources": [
+      {
+        "name": "CODMunity",
+        "url": "https://codmunity.gg/weapon/mw4/csg-35",
+        "date": "2026-12-04",
+        "slots": {
+          "Muzzle": "NIL-RISE 90 Comp",
+          "Magazine": "40 Round Mag",
+          "Rear Grip": "Matuzek Fire-Pro",
+          "Stock": "XRK Slight Stock",
+          "Laser": "SZ Gen.6 PEQ"
+        }
+      },
+      {
+        "name": "GameRant",
+        "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-warzone-best-meta-csg-35-loadout-build/",
+        "date": "2026-11-07",
+        "slots": {
+          "Muzzle": "EXP Forage-HVY",
+          "Underbarrel": "CQC Stop",
+          "Laser": "SZ Gen.6 PEQ",
+          "Magazine": "40 Round Mag",
+          "Stock": "XRK Slight Stock"
+        }
+      },
+      {
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/wikis/warzone/weapons/submachine-guns/csg-35/",
+        "date": "2026-11-04",
+        "slots": {
+          "Muzzle": "EXP Forage-HVY",
+          "Laser": "SZ Gen.6 PEQ",
+          "Ammunition": "9mm Parabellum Frangible",
+          "Magazine": "40 Round Mag",
+          "Rear Grip": "Matuzek Fire-Pro"
+        }
+      }
+    ]
   }
 }

@@ -6,7 +6,7 @@
       "apex": "M4 Hurricane",
       "category": "Assault Rifle",
       "role": "Sniper Support",
-      "why": "Singurul build cu Apex din clasamentul CODMunity pentru Warzone: Meta, #2 la suport sniper. Apex-ul trece arma pe 5.7x28 mm cu cadență mare, se joacă aproape ca un SMG.",
+      "why": "Cel mai sus pus build cu Apex în clasamentul CODMunity pentru Warzone: Meta, #2 la suport sniper. Apex-ul trece arma pe 5.7x28 mm cu cadență mare, se joacă aproape ca un SMG.",
       "variants": [
         {
           "source": {
@@ -49,7 +49,7 @@
       "apex": "Hyeon Hyperburst",
       "category": "Assault Rifle",
       "role": "Long Range",
-      "why": "Meta pe FPSMeta (Warzone, #6). Primele 3 gloanțe ies în rafală foarte rapidă, apoi trage automat normal.",
+      "why": "Meta pe FPSMeta (Warzone, #3). Primele 3 gloanțe ies în rafală foarte rapidă, apoi trage automat normal.",
       "variants": [
         {
           "source": {
@@ -125,7 +125,7 @@
       "apex": "Axion Reaver",
       "category": "Assault Rifle",
       "role": "Close Range",
-      "why": "Meta pe FPSMeta (Warzone, #7). Grip ca la drujbă, laser la șold și ochire înclinată – făcut pentru hipfire agresiv la distanță scurtă-medie.",
+      "why": "Meta pe FPSMeta (Warzone, #4). Grip ca la drujbă, laser la șold și ochire înclinată – făcut pentru hipfire agresiv la distanță scurtă-medie.",
       "variants": [
         {
           "source": {
@@ -153,6 +153,306 @@
             [
               "Apex",
               "Axion Reaver"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "weapon": "M4",
+      "apex": "M16 Burst",
+      "category": "Assault Rifle",
+      "role": "Long Range",
+      "why": "Contender pe CODMunity, #6 la distanță lungă (build-ul de Long Range al M4 e acum varianta cu Apex). Apex-ul o face armă cu rafală.",
+      "variants": [
+        {
+          "source": {
+            "name": "CODMunity",
+            "url": "https://codmunity.gg/best-loadouts/warzone/long-range",
+            "date": "2026-12-04"
+          },
+          "code": "A05-3KBRP-XM6IH-5Y11",
+          "slots": [
+            [
+              "Optic",
+              "Locus PX3 Canted"
+            ],
+            [
+              "Muzzle",
+              "FSS IS300"
+            ],
+            [
+              "Barrel",
+              "16 Highmark Barrel"
+            ],
+            [
+              "Magazine",
+              "45 Round Mag"
+            ],
+            [
+              "Ammunition",
+              "5.56 NATO High Velocity"
+            ],
+            [
+              "Apex",
+              "M16 Burst"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "weapon": ".50 GS",
+      "apex": "GS Magna",
+      "category": "Pistol",
+      "role": "Close Range",
+      "why": "Contender pe CODMunity, #7 la distanță scurtă. Pistolul cu Apex și încărcător-tambur de 25 de gloanțe.",
+      "variants": [
+        {
+          "source": {
+            "name": "CODMunity",
+            "url": "https://codmunity.gg/best-loadouts/warzone/close-range",
+            "date": "2026-12-04"
+          },
+          "code": "P02-VMGBY-353W1-1",
+          "slots": [
+            [
+              "Optic",
+              "KV Corsac Holo"
+            ],
+            [
+              "Muzzle",
+              "Bruen Retort .50"
+            ],
+            [
+              "Magazine",
+              "25 Round Drum Mag"
+            ],
+            [
+              "Rear Grip",
+              "TT Iron Guard Kit"
+            ],
+            [
+              "Laser",
+              "Corvus Aves-3"
+            ],
+            [
+              "Apex",
+              "GS Magna"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "weapon": "Hyeon Burst",
+      "apex": "Hyeon Auto",
+      "category": "Assault Rifle",
+      "role": "Long Range",
+      "why": "Average pe CODMunity, #7 la distanță lungă – mai sus decât varianta fără Apex (#12). Apex-ul o trece pe foc automat.",
+      "variants": [
+        {
+          "source": {
+            "name": "CODMunity",
+            "url": "https://codmunity.gg/best-loadouts/warzone/long-range",
+            "date": "2026-12-04"
+          },
+          "code": "A09-3KBRP-XM6IH-6911",
+          "slots": [
+            [
+              "Optic",
+              "Locus PX3 Canted"
+            ],
+            [
+              "Muzzle",
+              "FSS IS300"
+            ],
+            [
+              "Barrel",
+              "Mugi Seungri-0P 609mm"
+            ],
+            [
+              "Magazine",
+              "40 Round Mag"
+            ],
+            [
+              "Ammunition",
+              "6.8x43mm High Velocity"
+            ],
+            [
+              "Apex",
+              "Hyeon Auto"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "weapon": "Rezi 12",
+      "apex": "Rezi 12 Enforcer",
+      "category": "Shotgun",
+      "role": "Close Range",
+      "why": "Average pe CODMunity, #8 la distanță scurtă. Shotgun-ul cu Apex, fără pat.",
+      "variants": [
+        {
+          "source": {
+            "name": "CODMunity",
+            "url": "https://codmunity.gg/best-loadouts/warzone/close-range",
+            "date": "2026-12-04"
+          },
+          "code": "C03-FTTCP-X11",
+          "slots": [
+            [
+              "Muzzle",
+              "EXP Firelite 12"
+            ],
+            [
+              "Barrel",
+              "ZLR 12GA Ported 21\""
+            ],
+            [
+              "Rear Grip",
+              "XRK Bygone-39"
+            ],
+            [
+              "Stock",
+              "No Stock"
+            ],
+            [
+              "Guard",
+              "Demo Service-12G"
+            ],
+            [
+              "Apex",
+              "Rezi 12 Enforcer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "weapon": "MAR-9",
+      "apex": "MAR-9 Auto",
+      "category": "Marksman Rifle",
+      "role": "Long Range",
+      "why": "Average pe CODMunity, #10 la distanță lungă. Apex-ul face pușca de marksman automată.",
+      "variants": [
+        {
+          "source": {
+            "name": "CODMunity",
+            "url": "https://codmunity.gg/best-loadouts/warzone/long-range",
+            "date": "2026-12-04"
+          },
+          "code": "M02-2R4N6-PWBNF-11",
+          "slots": [
+            [
+              "Optic",
+              "Locus PX3 Canted"
+            ],
+            [
+              "Muzzle",
+              "EXP Undertow Gen. 2"
+            ],
+            [
+              "Barrel",
+              "LM Class 6 HBL"
+            ],
+            [
+              "Magazine",
+              "30 Round Mag"
+            ],
+            [
+              "Rear Grip",
+              "Hanbit Wrap 76"
+            ],
+            [
+              "Apex",
+              "MAR-9 Auto"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "weapon": "Kastov 762",
+      "apex": "Kastov 545",
+      "category": "Assault Rifle",
+      "role": "Sniper Support",
+      "why": "Average pe CODMunity, #9 la suport sniper.",
+      "variants": [
+        {
+          "source": {
+            "name": "CODMunity",
+            "url": "https://codmunity.gg/weapon/mw4/kastov-762",
+            "date": "2026-12-04"
+          },
+          "code": "A01-T4472-C9931-1",
+          "slots": [
+            [
+              "Optic",
+              "SZ Helios Holo"
+            ],
+            [
+              "Barrel",
+              "FJX Ghostfire 16.3\""
+            ],
+            [
+              "Magazine",
+              "45 Round Mag"
+            ],
+            [
+              "Rear Grip",
+              "FJX Kastov Grip"
+            ],
+            [
+              "Stock",
+              "Kastov Dogfighter 27"
+            ],
+            [
+              "Apex",
+              "Kastov 545"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "weapon": "VEL 46",
+      "apex": "VEL 46 Snap",
+      "category": "SMG",
+      "role": "Close Range",
+      "why": "Build de streamer (DiazBiffle, după patch-ul din 2 dec.). Nu apare în clasamentele CODMunity/FPSMeta, de-asta e jos.",
+      "variants": [
+        {
+          "source": {
+            "name": "DiazBiffle (streamer)",
+            "url": "https://codmunity.gg/profile/DiazBiffle",
+            "date": "2026-12-04"
+          },
+          "slots": [
+            [
+              "Muzzle",
+              "FSS Crackdown"
+            ],
+            [
+              "Barrel",
+              "VB-46 Series 11"
+            ],
+            [
+              "Magazine",
+              "60 Round Drum"
+            ],
+            [
+              "Laser",
+              "Schlager Visiv-5"
+            ],
+            [
+              "Ammunition",
+              "4.6x30mm High Velocity"
+            ],
+            [
+              "Apex",
+              "VEL 46 Snap"
             ]
           ]
         }

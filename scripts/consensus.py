@@ -11,7 +11,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ORDER = ["Optic", "Muzzle", "Barrel", "Underbarrel", "Magazine", "Stock", "Rear Grip", "Ammunition", "Laser", "Bolt", "Comb"]
+ORDER = ["Optic", "Muzzle", "Barrel", "Underbarrel", "Magazine", "Stock", "Rear Grip", "Ammunition", "Laser", "Bolt", "Comb", "Apex"]
 
 
 

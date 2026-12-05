@@ -1,7 +1,7 @@
 // Warzone Meta: funcționare offline.
 // Pagina și datele (meta, patch-uri) se iau întâi de pe internet, ca să vină mereu ultima versiune;
 // fără internet se folosește ultima copie salvată.
-const CACHE = 'wzmeta-v1';
+const CACHE = 'wzmeta-v2';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'data/meta.json', 'data/patches.json', 'data/crazy.json',
   'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 
