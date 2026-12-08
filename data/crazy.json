@@ -41,6 +41,39 @@
               "M4 Hurricane"
             ]
           ]
+        },
+        {
+          "source": {
+            "name": "Booya",
+            "url": "https://bestloadout.com/loadouts/ar/m4-hurricane-sniper-support-top-loadout-by-booya-season-15-warzone",
+            "date": "2026-12-07"
+          },
+          "slots": [
+            [
+              "Apex",
+              "M4 Hurricane"
+            ],
+            [
+              "Optic",
+              "SZ Prima-4 DOT"
+            ],
+            [
+              "Muzzle",
+              "XRK Mil-Tac Suppressor"
+            ],
+            [
+              "Underbarrel",
+              "FSS Fireline Grip"
+            ],
+            [
+              "Rear Grip",
+              "ZLR Phase Grip"
+            ],
+            [
+              "Stock",
+              "No Stock"
+            ]
+          ]
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "game": "Modern Warfare 4",
   "season": "Season 1 Reloaded",
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "modes": {
     "br": {
       "label": "Battle Royale",
@@ -526,6 +526,34 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/weapon/mw4/m4",
                 "updated": "2026-11-13"
+              },
+              "streamer": {
+                "name": "Booya",
+                "url": "https://bestloadout.com/loadouts/ar/m4-hurricane-sniper-support-top-loadout-by-booya-season-15-warzone",
+                "date": "2026-12-07",
+                "note": "Cu Apex-ul M4 Hurricane și fără pat (No Stock). Fără cod de build la sursă.",
+                "slots": [
+                  [
+                    "Optic",
+                    "SZ Prima-4 DOT"
+                  ],
+                  [
+                    "Muzzle",
+                    "XRK Mil-Tac Suppressor"
+                  ],
+                  [
+                    "Underbarrel",
+                    "FSS Fireline Grip"
+                  ],
+                  [
+                    "Rear Grip",
+                    "ZLR Phase Grip"
+                  ],
+                  [
+                    "Apex",
+                    "M4 Hurricane"
+                  ]
+                ]
               }
             },
             {
@@ -845,6 +873,34 @@
                     "url": "https://fpsmeta.gg/warzone-meta",
                     "date": "2026-11-16"
                   }
+                ]
+              },
+              "streamer": {
+                "name": "Metaphor",
+                "url": "https://bestloadout.com/loadouts/ar/han-86-no-recoil-loadout-by-metaphor-season-15-warzone",
+                "date": "2026-12-07",
+                "note": "Build „No Recoil”, după patch-ul din 2 dec. Fără cod de build la sursă.",
+                "slots": [
+                  [
+                    "Optic",
+                    "Locus PX3 Canted"
+                  ],
+                  [
+                    "Muzzle",
+                    "FSS IS300"
+                  ],
+                  [
+                    "Barrel",
+                    "Hanbit Lightning-7 465mm"
+                  ],
+                  [
+                    "Magazine",
+                    "60 Round Drum"
+                  ],
+                  [
+                    "Ammunition",
+                    "5.56 NATO High Velocity"
+                  ]
                 ]
               }
             },
@@ -1938,6 +1994,34 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/best-loadouts/warzone/sniper",
                 "updated": "2026-12-04"
+              },
+              "streamer": {
+                "name": "Booya",
+                "url": "https://bestloadout.com/loadouts/sniper/astaroth-57-new-meta-loadout-sniper-one-shot-by-booya-season-15-warzone",
+                "date": "2026-12-07",
+                "note": "Build „one shot”. Fără cod de build la sursă.",
+                "slots": [
+                  [
+                    "Muzzle",
+                    "Usenko 900 BL-X"
+                  ],
+                  [
+                    "Barrel",
+                    "FTAC Crosswind 30\""
+                  ],
+                  [
+                    "Stock",
+                    "Usenko V8-LKR"
+                  ],
+                  [
+                    "Ammunition",
+                    ".57 CAL High Velocity"
+                  ],
+                  [
+                    "Laser",
+                    "Schlager Visiv-5"
+                  ]
+                ]
               }
             },
             {

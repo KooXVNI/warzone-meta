@@ -57,10 +57,11 @@ def main():
             key = f'{w["name"]}|{w["role"]}'
             if key in src:
                 s = src[key]
-                w["consensus"] = {
+                if s.get("sources"):
+                  w["consensus"] = {
                     "slots": consensus(s["sources"]),
                     "sources": [{k: x[k] for k in ("name", "url", "date")} for x in s["sources"]],
-                }
+                  }
                 if "streamer" in s:
                     st = s["streamer"]
                     w["streamer"] = {
