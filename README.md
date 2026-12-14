@@ -15,6 +15,7 @@ Aplicația se deschide pe tot ecranul, ca una normală. Datele se actualizează 
 
 - **Meta BR** – armele pe roluri (distanță lungă, distanță scurtă, suport sniper, sniper): META, apoi #2, #3…, cu build recomandat, build de streamer și codul gata de copiat.
 - **🤪 Crazy Meta** – build-uri de Warzone cu atașament Apex, ordonate după cât de sus le pun sursele.
+- **🎨 Camouri Shared** – tutorial pas cu pas pentru camourile Shared (Special) din MW4, cu toate cele 99 de camouri ale celor 33 de arme de la lansare. La fiecare: nivelul armei, cerința pentru Warzone, Multiplayer și DMZ, plus bife salvate pe telefon. Linkul direct e https://kooxvni.github.io/warzone-meta/#camos. Datele se refac cu `python3 scripts/build_camos.py`.
 - **Buff / Nerf** – fiecare patch, cu valorile vechi → noi și procentul schimbării. Pe cardul fiecărei arme apare ▲ buff sau ▼ nerf; apeși pe el și vezi exact ce s-a schimbat.
 
 ## De unde vin datele

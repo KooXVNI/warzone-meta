@@ -1,0 +1,1071 @@
+{
+ "updated": "2026-12-14",
+ "sources": {
+  "destructoid": {
+   "name": "Destructoid",
+   "url": "https://www.destructoid.com/all-camos-in-modern-warfare-4-weapon-camos-guide/"
+  },
+  "mypanda": {
+   "name": "MyPandaPlay",
+   "url": "https://mypandaplay.com/tools/mw4-camos/"
+  },
+  "codmunity": {
+   "name": "CODMunity",
+   "url": "https://codmunity.gg/camo-tracker/mw4"
+  },
+  "mw4camo": {
+   "name": "mw4camo.com",
+   "url": "https://mw4camo.com/camos/"
+  }
+ },
+ "missing": "Cronen Osprey și CSG-35 (armele din Battle Pass-ul Season 1) au tot câte 3 camouri Shared, dar cerințele lor nu sunt încă publicate complet (de la CSG-35 se știe doar numele Polyhedron). Le vezi în joc, în Gunsmith → Appearance.",
+ "weapons": [
+  {
+   "name": "Han 86",
+   "class": "Assault Rifle",
+   "sources": [
+    "destructoid",
+    "mypanda",
+    "mw4camo"
+   ],
+   "camos": [
+    {
+     "name": "Smoke",
+     "level": 25,
+     "mp": "20 kill-uri sprijinit (mounted)",
+     "dmz": "75 kill-uri sprijinit (mounted)",
+     "wz": "10 kill-uri sprijinit (mounted)"
+    },
+    {
+     "name": "Stormwave",
+     "level": 46,
+     "mp": "50 kill-uri cu amortizor (suppressor)",
+     "dmz": "125 kill-uri cu amortizor (suppressor)",
+     "wz": "25 kill-uri cu amortizor (suppressor)"
+    },
+    {
+     "name": "Red",
+     "level": 72,
+     "mp": "3 kill-uri fără să mori, de 15 ori",
+     "dmz": "3 kill-uri fără să iei damage, de 50 ori",
+     "wz": "3 kill-uri fără să mori, de 8 ori"
+    }
+   ]
+  },
+  {
+   "name": "M4",
+   "class": "Assault Rifle",
+   "sources": [
+    "destructoid",
+    "mypanda",
+    "mw4camo"
+   ],
+   "camos": [
+    {
+     "name": "Myriad",
+     "level": 26,
+     "mp": "20 kill-uri de foarte aproape (point blank)",
+     "dmz": "75 kill-uri de foarte aproape (point blank)",
+     "wz": "10 kill-uri de foarte aproape (point blank)"
+    },
+    {
+     "name": "Night Ops",
+     "level": 51,
+     "mp": "20 kill-uri sprijinit (mounted)",
+     "dmz": "75 kill-uri sprijinit (mounted)",
+     "wz": "10 kill-uri sprijinit (mounted)"
+    },
+    {
+     "name": "Green",
+     "level": 72,
+     "mp": "25 kill-uri din spate",
+     "dmz": "100 kill-uri din spate",
+     "wz": "15 kill-uri din spate"
+    }
+   ]
+  },
+  {
+   "name": "Hyeon Burst",
+   "class": "Assault Rifle",
+   "sources": [
+    "destructoid",
+    "mypanda",
+    "mw4camo"
+   ],
+   "camos": [
+    {
+     "name": "Ponderosa",
+     "level": 23,
+     "mp": "2 kill-uri fără să reîncarci, de 10 ori",
+     "dmz": "2 kill-uri fără să reîncarci, de 30 ori",
+     "wz": "2 kill-uri fără să reîncarci, de 5 ori"
+    },
+    {
+     "name": "Red Rain",
+     "level": 46,
+     "mp": "20 kill-uri de la distanță mare (longshot)",
+     "dmz": "75 kill-uri de la distanță mare (longshot)",
+     "wz": "10 kill-uri de la distanță mare (longshot)"
+    },
+    {
+     "name": "Kitty Kaos",
+     "level": 68,
+     "mp": "100 kill-uri cu amortizor (suppressor)",
+     "dmz": "250 kill-uri cu amortizor (suppressor)",
+     "wz": null,
+     "check": "Sursele nu se pun de acord: Destructoid și IGN zic kill-uri cu amortizor, MyPandaPlay zice kill-uri pe full-auto. Uită-te în joc la textul provocării."
+    }
+   ]
+  },
+  {
+   "name": "Patriot XMR",
+   "class": "Assault Rifle",
+   "sources": [
+    "destructoid",
+    "mypanda",
+    "mw4camo"
+   ],
+   "camos": [
+    {
+     "name": "Dune Sea",
+     "level": 24,
+     "mp": "20 kill-uri fără să ochești (hipfire)",
+     "dmz": "75 kill-uri fără să ochești (hipfire)",
+     "wz": "10 kill-uri fără să ochești (hipfire)"
+    },
+    {
+     "name": "Scorch",
+     "level": 49,
+     "mp": "50 kill-uri cu amortizor (suppressor)",
+     "dmz": "125 kill-uri cu amortizor (suppressor)",
+     "wz": "25 kill-uri cu amortizor (suppressor)"
+    },
+    {
+     "name": "Disperse",
+     "level": 72,
+     "mp": "30 kill-uri de la distanță mare (longshot)",
+     "dmz": "100 kill-uri de la distanță mare (longshot)",
+     "wz": "15 kill-uri de la distanță mare (longshot)"
+    }
+   ]
+  },
+  {
+   "name": "Kastov 762",
+   "class": "Assault Rifle",
+   "sources": [
+    "destructoid",
+    "mypanda",
+    "mw4camo"
+   ],
+   "camos": [
+    {
+     "name": "Samnim",
+     "level": 24,
+     "mp": "3 kill-uri fără să mori, de 10 ori",
+     "dmz": "5 kill-uri fără să iei damage, de 25 ori",
+     "wz": "3 kill-uri fără să mori, de 5 ori"
+    },
+    {
+     "name": "Raster Aux",
+     "level": 48,
+     "mp": "20 kill-uri de la distanță mare (longshot)",
+     "dmz": "75 kill-uri de la distanță mare (longshot)",
+     "wz": "10 kill-uri de la distanță mare (longshot)"
+    },
+    {
+     "name": "Yellow",
+     "level": 71,
+     "mp": "30 kill-uri fără să ochești (hipfire)",
+     "dmz": "100 kill-uri fără să ochești (hipfire)",
+     "wz": "15 kill-uri fără să ochești (hipfire)"
+    }
+   ]
+  },
+  {
+   "name": "Oden",
+   "class": "Assault Rifle",
+   "sources": [
+    "destructoid",
+    "mypanda",
+    "mw4camo"
+   ],
+   "camos": [
+    {
+     "name": "Dark Moss",
+     "level": 25,
+     "mp": "25 kill-uri cu lansatorul de grenade Miri 40mm",
+     "dmz": "75 kill-uri cu lansatorul de grenade Miri 40mm",
+     "wz": "15 kill-uri cu lansatorul de grenade Miri 40mm"
+    },
+    {
+     "name": "Shale",
+     "level": 44,
+     "mp": "2 kill-uri fără să reîncarci, de 10 ori",
+     "dmz": "2 kill-uri fără să reîncarci, de 30 ori",
+     "wz": "2 kill-uri fără să reîncarci, de 5 ori"
+    },
+    {
+     "name": "Hot Rod",
+     "level": 65,
+     "mp": "100 kill-uri ochind (ADS)",
+     "dmz": "250 kill-uri ochind (ADS)",
+     "wz": "45 kill-uri ochind (ADS)"
+    }
+   ]
+  },
+  {
+   "name": "Axion",
+   "class": "Assault Rifle",
+   "sources": [
+    "destructoid",
+    "mypanda",
+    "mw4camo"
+   ],
+   "camos": [
+    {
+     "name": "Splinter Rock",
+     "level": 23,
+     "mp": "20 kill-uri de la distanță mare (longshot)",
+     "dmz": "75 kill-uri de la distanță mare (longshot)",
+     "wz": "10 kill-uri de la distanță mare (longshot)"
+    },
+    {
+     "name": "Sunset Tropic",
+     "level": 45,
+     "mp": "25 kill-uri cu lansatorul de grenade Miri 40mm",
+     "dmz": "75 kill-uri cu lansatorul de grenade Miri 40mm",
+     "wz": "10 kill-uri cu lansatorul de grenade Miri 40mm"
+    },
+    {
+     "name": "Cyan",
+     "level": 69,
+     "mp": "2 kill-uri fără să reîncarci, de 25 ori",
+     "dmz": "2 kill-uri fără să reîncarci, de 50 ori",
+     "wz": "2 kill-uri fără să reîncarci, de 15 ori",
+     "check": "MyPandaPlay zice „de 10 ori” la MP, Destructoid și mw4camo zic „de 25 de ori”. Am pus varianta cu 2 surse."
+    }
+   ]
+  },
+  {
+   "name": "Cronen Squall",
+   "class": "Assault Rifle",
+   "sources": [
+    "destructoid",
+    "mypanda",
+    "mw4camo"
+   ],
+   "camos": [
+    {
+     "name": "Oni",
+     "level": 24,
+     "mp": "20 kill-uri de foarte aproape (point blank)",
+     "dmz": "75 kill-uri de foarte aproape (point blank)",
+     "wz": "10 kill-uri de foarte aproape (point blank)"
+    },
+    {
+     "name": "Urban Smoke",
+     "level": 45,
+     "mp": "20 kill-uri sprijinit (mounted)",
+     "dmz": "20 kill-uri sprijinit (mounted)",
+     "wz": "10 kill-uri sprijinit (mounted)"
+    },
+    {
+     "name": "Optical Reverb",
+     "level": 67,
+     "mp": "3 kill-uri fără să mori, de 15 ori",
+     "dmz": "50 kill-uri ochind (ADS)",
+     "wz": "3 kill-uri fără să mori, de 10 ori",
+     "check": "La DMZ, cerința nu e confirmată de a doua sursă."
+    }
+   ]
+  },
+  {
+   "name": "ISO Nightshade",
+   "class": "SMG",
+   "sources": [
+    "codmunity",
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Asphalt",
+     "level": 22,
+     "mp": "50 kill-uri ochind (ADS)",
+     "dmz": "125 kill-uri ochind (ADS)",
+     "wz": "25 kill-uri ochind (ADS)"
+    },
+    {
+     "name": "Black Topo",
+     "level": 44,
+     "mp": "10 double kill-uri",
+     "dmz": "30 double kill-uri",
+     "wz": "2 kill-uri în 10 secunde, de 5 ori"
+    },
+    {
+     "name": "Brown",
+     "level": 64,
+     "mp": "3 kill-uri fără să mori, de 15 ori",
+     "dmz": "3 kill-uri fără să iei damage, de 50 ori",
+     "wz": "10 kill-uri de la distanță mare (longshot)",
+     "check": "În Warzone provocarea e alta decât în MP (longshot, nu „fără să mori”), după CODMunity. MyPandaPlay o dă ca longshot și la MP."
+    }
+   ]
+  },
+  {
+   "name": "VEL 46",
+   "class": "SMG",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Jungle Shadow",
+     "level": 20,
+     "mp": "50 kill-uri ochind (ADS)",
+     "dmz": "125 kill-uri ochind (ADS)",
+     "wz": null,
+     "check": "Destructoid zice 50 de kill-uri ochind, MyPandaPlay zice 20 de kill-uri culcat. Uită-te în joc."
+    },
+    {
+     "name": "Ghast",
+     "level": 40,
+     "mp": "20 kill-uri culcat (prone)",
+     "dmz": "100 kill-uri culcat (prone)",
+     "wz": null
+    },
+    {
+     "name": "Gunmetal",
+     "level": 60,
+     "mp": "20 kill-uri cu headshot",
+     "dmz": "75 kill-uri cu headshot",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "WZ.55 Striga",
+   "class": "SMG",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Stellation",
+     "level": 20,
+     "mp": "50 kill-uri cu amortizor (suppressor)",
+     "dmz": "125 kill-uri cu amortizor (suppressor)",
+     "wz": null
+    },
+    {
+     "name": "Rattlesnake",
+     "level": 41,
+     "mp": "20 kill-uri în săritură",
+     "dmz": "50 kill-uri în săritură",
+     "wz": null
+    },
+    {
+     "name": "Dark Tan",
+     "level": 60,
+     "mp": "40 kill-uri de foarte aproape (point blank)",
+     "dmz": "100 kill-uri de foarte aproape (point blank)",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "PPSh-41",
+   "class": "SMG",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Blackwell",
+     "level": 20,
+     "mp": "10 double kill-uri",
+     "dmz": "30 double kill-uri",
+     "wz": null
+    },
+    {
+     "name": "Iron",
+     "level": 41,
+     "mp": "20 kill-uri de la distanță mare (longshot)",
+     "dmz": "75 kill-uri de la distanță mare (longshot)",
+     "wz": null
+    },
+    {
+     "name": "Currents",
+     "level": 62,
+     "mp": "100 kill-uri ochind (ADS)",
+     "dmz": "250 kill-uri ochind (ADS)",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "X-58 Nyx",
+   "class": "SMG",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Sniper Veil",
+     "level": 17,
+     "mp": "20 kill-uri în mișcare",
+     "dmz": "75 kill-uri în mișcare",
+     "wz": null
+    },
+    {
+     "name": "Carbonated",
+     "level": 35,
+     "mp": "20 kill-uri de la distanță mare (longshot)",
+     "dmz": "75 kill-uri de la distanță mare (longshot)",
+     "wz": null
+    },
+    {
+     "name": "Lime",
+     "level": 53,
+     "mp": "40 kill-uri cu headshot",
+     "dmz": "100 kill-uri cu headshot",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "Rezi 12",
+   "class": "Shotgun",
+   "sources": [
+    "codmunity",
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Struck Oil",
+     "level": 22,
+     "mp": "20 kill-uri de foarte aproape (point blank)",
+     "dmz": "75 kill-uri de foarte aproape (point blank)",
+     "wz": "10 kill-uri de foarte aproape (point blank)"
+    },
+    {
+     "name": "Brushstroke",
+     "level": 42,
+     "mp": "10 kill-uri de la distanță mare (longshot)",
+     "dmz": "50 kill-uri de la distanță mare (longshot)",
+     "wz": "5 kill-uri de la distanță mare (longshot)"
+    },
+    {
+     "name": "White Pine",
+     "level": 60,
+     "mp": "40 kill-uri în săritură",
+     "dmz": "100 kill-uri în săritură",
+     "wz": "20 kill-uri în săritură"
+    }
+   ]
+  },
+  {
+   "name": "Warlord",
+   "class": "Shotgun",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Redshift",
+     "level": 21,
+     "mp": "20 kill-uri în mișcare",
+     "dmz": "75 kill-uri în mișcare",
+     "wz": null
+    },
+    {
+     "name": "Corrupted Clay",
+     "level": 41,
+     "mp": "10 double kill-uri",
+     "dmz": "30 double kill-uri",
+     "wz": null
+    },
+    {
+     "name": "Magma Ire",
+     "level": 60,
+     "mp": "50 kill-uri culcat (prone)",
+     "dmz": "125 kill-uri culcat (prone)",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "FiNN LMG",
+   "class": "LMG",
+   "sources": [
+    "codmunity",
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Desert Tactics",
+     "level": 18,
+     "mp": "20 kill-uri de foarte aproape (point blank)",
+     "dmz": "75 kill-uri de foarte aproape (point blank)",
+     "wz": "10 kill-uri de foarte aproape (point blank)"
+    },
+    {
+     "name": "Green Tiger",
+     "level": 39,
+     "mp": "2 kill-uri fără să reîncarci, de 10 ori",
+     "dmz": "2 kill-uri fără să reîncarci, de 30 ori",
+     "wz": "2 kill-uri fără să reîncarci, de 5 ori"
+    },
+    {
+     "name": "Thunderhead",
+     "level": 60,
+     "mp": "30 kill-uri de la distanță mare (longshot)",
+     "dmz": "100 kill-uri de la distanță mare (longshot)",
+     "wz": "15 kill-uri de la distanță mare (longshot)"
+    }
+   ]
+  },
+  {
+   "name": "Type 73",
+   "class": "LMG",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Ash Pine",
+     "level": 23,
+     "mp": "20 kill-uri sprijinit (mounted)",
+     "dmz": "75 kill-uri sprijinit (mounted)",
+     "wz": null
+    },
+    {
+     "name": "Outcrop",
+     "level": 45,
+     "mp": "10 double kill-uri",
+     "dmz": "30 double kill-uri",
+     "wz": null
+    },
+    {
+     "name": "Foxtrail",
+     "level": 65,
+     "mp": "40 kill-uri cu headshot",
+     "dmz": "100 kill-uri cu headshot",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "APOC-338",
+   "class": "LMG",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Phantom Flux",
+     "level": 15,
+     "mp": "20 kill-uri fără să ochești (hipfire)",
+     "dmz": "75 kill-uri fără să ochești (hipfire)",
+     "wz": null
+    },
+    {
+     "name": "Mineral",
+     "level": 36,
+     "mp": "20 kill-uri de la distanță mare (longshot)",
+     "dmz": "75 kill-uri de la distanță mare (longshot)",
+     "wz": null
+    },
+    {
+     "name": "Tiger Swipe",
+     "level": 56,
+     "mp": "100 kill-uri culcat (prone)",
+     "dmz": "250 kill-uri culcat (prone)",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "MAR-9",
+   "class": "Marksman Rifle",
+   "sources": [
+    "codmunity",
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Mangrove",
+     "level": 26,
+     "mp": "20 kill-uri sprijinit (mounted)",
+     "dmz": "75 kill-uri sprijinit (mounted)",
+     "wz": "10 kill-uri sprijinit (mounted)"
+    },
+    {
+     "name": "Fungal Grid",
+     "level": 49,
+     "mp": "25 kill-uri ghemuit (crouch)",
+     "dmz": "75 kill-uri ghemuit (crouch)",
+     "wz": "15 kill-uri ghemuit (crouch)"
+    },
+    {
+     "name": "White",
+     "level": 73,
+     "mp": "30 kill-uri de la distanță mare (longshot)",
+     "dmz": "100 kill-uri de la distanță mare (longshot)",
+     "wz": "15 kill-uri de la distanță mare (longshot)"
+    }
+   ]
+  },
+  {
+   "name": "Oris 8.6",
+   "class": "Marksman Rifle",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Hibiscus",
+     "level": 27,
+     "mp": "10 kill-uri quickscope",
+     "dmz": "50 kill-uri quickscope",
+     "wz": null
+    },
+    {
+     "name": "Fire Topo",
+     "level": 49,
+     "mp": "20 double kill-uri",
+     "dmz": "50 double kill-uri",
+     "wz": null
+    },
+    {
+     "name": "Deep Space",
+     "level": 70,
+     "mp": "3 kill-uri fără să mori, de 15 ori",
+     "dmz": "3 kill-uri fără să iei damage, de 50 ori",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "Mosin-Nagant",
+   "class": "Marksman Rifle",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Ice Sheer",
+     "level": 25,
+     "mp": "25 kill-uri cu headshot",
+     "dmz": "75 kill-uri cu headshot",
+     "wz": null
+    },
+    {
+     "name": "Fractal Snow",
+     "level": null,
+     "mp": "2 kill-uri fără să reîncarci, de 10 ori",
+     "dmz": "2 kill-uri fără să iei damage, de 30 ori",
+     "wz": null,
+     "check": "Nivelul la care se deschide nu e publicat; o singură sursă pentru cerință."
+    },
+    {
+     "name": "Sticker Shock",
+     "level": null,
+     "mp": "100 kill-uri în Focus (ținând respirația)",
+     "dmz": "250 kill-uri în Focus (ținând respirația)",
+     "wz": null,
+     "check": "Nivelul la care se deschide nu e publicat; o singură sursă pentru cerință."
+    }
+   ]
+  },
+  {
+   "name": "KG-7 Vulcan",
+   "class": "Sniper",
+   "sources": [
+    "codmunity",
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Treeline",
+     "level": 22,
+     "mp": "10 kill-uri fără să ochești (hipfire)",
+     "dmz": "25 kill-uri fără să ochești (hipfire)",
+     "wz": "5 kill-uri fără să ochești (hipfire)"
+    },
+    {
+     "name": "Spidersilk",
+     "level": 47,
+     "mp": "20 kill-uri cu headshot",
+     "dmz": "75 kill-uri cu headshot",
+     "wz": "10 kill-uri cu headshot"
+    },
+    {
+     "name": "Tension",
+     "level": 75,
+     "mp": "2 kill-uri fără să iei damage, de 20 ori",
+     "dmz": "2 kill-uri fără să iei damage, de 30 ori",
+     "wz": "2 kill-uri fără să iei damage, de 10 ori"
+    }
+   ]
+  },
+  {
+   "name": "Astaroth .57",
+   "class": "Sniper",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Dry Brush",
+     "level": 20,
+     "mp": "3 kill-uri fără să mori, de 10 ori",
+     "dmz": "3 kill-uri fără să iei damage, de 25 ori",
+     "wz": null
+    },
+    {
+     "name": "Backcountry",
+     "level": 37,
+     "mp": "20 kill-uri sprijinit (mounted)",
+     "dmz": "75 kill-uri sprijinit (mounted)",
+     "wz": null
+    },
+    {
+     "name": "Dread Plague",
+     "level": 54,
+     "mp": "2 kill-uri în 5 secunde, de 20 ori",
+     "dmz": "2 kill-uri în 5 secunde, de 50 ori",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "Signal 50",
+   "class": "Sniper",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Anaconda",
+     "level": 28,
+     "mp": "2 kill-uri în 5 secunde, de 10 ori",
+     "dmz": "2 kill-uri în 5 secunde, de 25 ori",
+     "wz": null
+    },
+    {
+     "name": "Ripplewave",
+     "level": 52,
+     "mp": "20 kill-uri quickscope",
+     "dmz": "30 kill-uri quickscope",
+     "wz": null
+    },
+    {
+     "name": "Sunburn",
+     "level": 74,
+     "mp": "40 kill-uri de la distanță mare (longshot)",
+     "dmz": "100 kill-uri dintr-un foc (one shot)",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "SANG 9mm",
+   "class": "Pistol",
+   "sources": [
+    "codmunity",
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Autumn",
+     "level": 13,
+     "mp": "25 kill-uri ochind (ADS)",
+     "dmz": "75 kill-uri ochind (ADS)",
+     "wz": "15 kill-uri ochind (ADS)"
+    },
+    {
+     "name": "Snakeskin",
+     "level": 25,
+     "mp": "3 kill-uri fără să mori, de 5 ori",
+     "dmz": "3 kill-uri fără să iei damage, de 15 ori",
+     "wz": "3 kill-uri fără să mori, de 3 ori"
+    },
+    {
+     "name": "Space Time",
+     "level": 38,
+     "mp": "50 kill-uri cu Akimbo (două pistoale)",
+     "dmz": "125 kill-uri cu Akimbo (două pistoale)",
+     "wz": "25 kill-uri cu Akimbo (două pistoale)"
+    }
+   ]
+  },
+  {
+   "name": "Krait P68",
+   "class": "Pistol",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Off Grid",
+     "level": 13,
+     "mp": "15 kill-uri atârnat de o margine",
+     "dmz": "50 kill-uri atârnat de o margine",
+     "wz": null
+    },
+    {
+     "name": "Urban Flamingo",
+     "level": 25,
+     "mp": "15 kill-uri de foarte aproape (point blank)",
+     "dmz": "50 kill-uri de foarte aproape (point blank)",
+     "wz": null
+    },
+    {
+     "name": "Smokescreen",
+     "level": 38,
+     "mp": "50 kill-uri cu amortizor (suppressor)",
+     "dmz": "125 kill-uri cu amortizor (suppressor)",
+     "wz": null,
+     "check": "Destructoid zice 50, MyPandaPlay zice 30. Uită-te în joc."
+    }
+   ]
+  },
+  {
+   "name": ".50 GS",
+   "class": "Pistol",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Frosted",
+     "level": 18,
+     "mp": "20 kill-uri cu headshot",
+     "dmz": "75 kill-uri cu headshot",
+     "wz": null,
+     "check": "Destructoid zice 20, MyPandaPlay zice 25. Uită-te în joc."
+    },
+    {
+     "name": "Splatter Ops",
+     "level": 34,
+     "mp": "7 double kill-uri",
+     "dmz": "20 double kill-uri",
+     "wz": null
+    },
+    {
+     "name": "Red Tiger",
+     "level": 50,
+     "mp": "30 kill-uri de foarte aproape (point blank)",
+     "dmz": "75 kill-uri de foarte aproape (point blank)",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "Mojave .357",
+   "class": "Pistol",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Miami",
+     "level": 16,
+     "mp": "15 kill-uri dintr-un foc (one shot)",
+     "dmz": "50 kill-uri dintr-un foc (one shot)",
+     "wz": null
+    },
+    {
+     "name": "Wallpaper",
+     "level": 30,
+     "mp": "2 kill-uri fără să reîncarci, de 10 ori",
+     "dmz": "2 kill-uri fără să reîncarci, de 20 ori",
+     "wz": null
+    },
+    {
+     "name": "Garland",
+     "level": 44,
+     "mp": "30 kill-uri de foarte aproape (point blank)",
+     "dmz": "75 kill-uri de foarte aproape (point blank)",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "PILA",
+   "class": "Launcher",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Frontier",
+     "level": 16,
+     "mp": "10 kill-uri cu lovitură directă",
+     "dmz": "25 kill-uri cu lovitură directă",
+     "wz": null
+    },
+    {
+     "name": "Sandwash",
+     "level": 31,
+     "mp": "5 double kill-uri",
+     "dmz": "100 double kill-uri",
+     "wz": null
+    },
+    {
+     "name": "Digital Fall",
+     "level": 46,
+     "mp": "Distruge 30 killstreak-uri sau vehicule",
+     "dmz": "Distruge 50 killstreak-uri sau vehicule",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "RPG-8",
+   "class": "Launcher",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Digi Bark",
+     "level": 16,
+     "mp": "10 kill-uri culcat (prone)",
+     "dmz": "25 kill-uri culcat (prone)",
+     "wz": null,
+     "check": "Destructoid zice kill-uri culcat, MyPandaPlay zice kill-uri cu lovitură directă. Uită-te în joc."
+    },
+    {
+     "name": "Stone Bits",
+     "level": 31,
+     "mp": "10 kill-uri de la distanță mare (longshot)",
+     "dmz": "25 kill-uri de la distanță mare (longshot)",
+     "wz": null
+    },
+    {
+     "name": "Bubblegum Ops",
+     "level": 46,
+     "mp": "Distruge 30 killstreak-uri sau vehicule",
+     "dmz": "Distruge 50 killstreak-uri sau vehicule",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "JOKR",
+   "class": "Launcher",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Thicket",
+     "level": 16,
+     "mp": "5 double kill-uri",
+     "dmz": "15 double kill-uri",
+     "wz": null
+    },
+    {
+     "name": "Tectonic",
+     "level": 31,
+     "mp": "10 kill-uri de la distanță mare (longshot)",
+     "dmz": "25 kill-uri de la distanță mare (longshot)",
+     "wz": null
+    },
+    {
+     "name": "Blue Tiger",
+     "level": 46,
+     "mp": "Distruge 30 killstreak-uri sau vehicule",
+     "dmz": "Distruge 50 killstreak-uri sau vehicule",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "PM-40 Anvil",
+   "class": "Launcher",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Night Snow",
+     "level": 16,
+     "mp": "25 kill-uri cu lovitură directă",
+     "dmz": "25 kill-uri cu lovitură directă",
+     "wz": null
+    },
+    {
+     "name": "Recursive",
+     "level": 31,
+     "mp": "2 kill-uri fără să reîncarci, de 5 ori",
+     "dmz": "2 kill-uri fără să reîncarci, de 20 ori",
+     "wz": null
+    },
+    {
+     "name": "Urban Standard",
+     "level": 46,
+     "mp": "40 kill-uri în mișcare",
+     "dmz": "100 kill-uri în mișcare",
+     "wz": null
+    }
+   ]
+  },
+  {
+   "name": "FSS Carbon Edge 1095",
+   "class": "Melee",
+   "sources": [
+    "destructoid",
+    "mypanda"
+   ],
+   "camos": [
+    {
+     "name": "Raster Lite",
+     "level": 16,
+     "mp": "25 kill-uri în săritură",
+     "dmz": "100 kill-uri în săritură",
+     "wz": null
+    },
+    {
+     "name": "Stockpile",
+     "level": 31,
+     "mp": "25 kill-uri cu lovitura grea de melee (heavy melee)",
+     "dmz": "75 kill-uri cu lovitura grea de melee (heavy melee)",
+     "wz": null
+    },
+    {
+     "name": "Deathbed",
+     "level": 46,
+     "mp": "2 kill-uri în 5 secunde, de 25 ori",
+     "dmz": "2 kill-uri în 5 secunde, de 50 ori",
+     "wz": null
+    }
+   ]
+  }
+ ]
+}

@@ -95,6 +95,28 @@
   details.cm summary{cursor:pointer;color:var(--muted);font-size:13px}
   .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--accent);color:#111;padding:8px 14px;border-radius:8px;font-weight:700;opacity:0;transition:.2s;pointer-events:none}
   .toast.show{opacity:1}
+  .tut{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:4px 14px 12px;margin-bottom:14px}
+  .tut summary{cursor:pointer;font-weight:800;font-size:16px;padding:10px 0;color:var(--accent)}
+  .tut ol{margin:4px 0 0;padding-left:20px}
+  .tut li{margin:8px 0}
+  .tut b{color:var(--text)}
+  .tut .tip{background:var(--panel2);border-radius:8px;padding:8px 10px;margin-top:10px;font-size:13.5px}
+  .gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px;margin-top:8px}
+  .gl div{background:var(--panel2);border-radius:6px;padding:6px 9px;font-size:13px}
+  .gl b{color:var(--accent)}
+  .prog{font-size:13px;color:var(--muted);margin:0 0 10px}
+  .prog b{color:var(--accent)}
+  .camo{border-top:1px dashed var(--line);padding:9px 0 3px;display:flex;gap:10px;align-items:flex-start}
+  .camo:first-of-type{margin-top:8px}
+  .camo input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent);flex:0 0 auto}
+  .camo.done .cn{text-decoration:line-through;color:var(--muted)}
+  .cn{font-weight:700;font-size:15px}
+  .lv{display:inline-block;font-size:11px;font-weight:700;background:var(--panel2);color:var(--muted);padding:1px 6px;border-radius:4px;margin-left:6px;vertical-align:middle}
+  .rq{font-size:13px;margin-top:3px}
+  .rq .m{display:inline-block;min-width:34px;font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.4px}
+  .rq.wz{color:var(--text)} .rq.wz .m{color:var(--accent)}
+  .rq.other{color:var(--muted)}
+  .chk{font-size:12px;color:var(--neutral);margin-top:4px}
   header .wrap{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
   .install{display:none;flex:0 0 auto;background:var(--accent);color:#111;border:none;border-radius:8px;padding:8px 12px;font-weight:700;font-size:14px;cursor:pointer}
   .install.show{display:block}
@@ -115,6 +137,7 @@
     <button class="tab on" data-view="br">Meta BR</button>
     <button class="tab" data-view="crazy">🤪 Crazy Meta</button>
     <button class="tab" data-view="patches">Buff / Nerf</button>
+    <button class="tab" data-view="camos">🎨 Camouri Shared</button>
   </div>
 </nav>
 <main class="wrap" id="app"></main>
@@ -267,14 +290,108 @@ function renderCrazy(){
   $app.innerHTML = `<div class="note">${esc(CRAZY.note)}</div><div class="grid">${cards}</div>`;
 }
 
+
+const CLASS_RO = {"Assault Rifle":"Puști de asalt","SMG":"SMG","Shotgun":"Shotgun","LMG":"LMG","Marksman Rifle":"Marksman","Sniper":"Sniper","Pistol":"Pistoale","Launcher":"Lansatoare","Melee":"Melee"};
+let CAMOS = null, camoOnlyLeft = false, camoTutOpen = true;
+const CAMO_KEY = "wzmeta-camos";
+function camoDone(){ try { return JSON.parse(localStorage.getItem(CAMO_KEY) || "{}"); } catch (e) { return {}; } }
+function camoSave(d){ try { localStorage.setItem(CAMO_KEY, JSON.stringify(d)); } catch (e) {} }
+
+function camoTutorial(){
+  return `<details class="tut" id="tut"${camoTutOpen ? " open" : ""}><summary>📖 Cum iei camourile Shared, pas cu pas</summary>
+  <p style="margin:0;font-size:14px">Fiecare armă din MW4 are <b>3 camouri speciale</b>. Le deblochezi o singură dată, pe arma lor, iar apoi le poți pune pe <b>orice armă</b>. De aici le vine numele de „Shared” (comune).</p>
+  <ol>
+    <li><b>Alege arma</b> de la care vrei camoul. Lista e mai jos: la fiecare camo scrie de pe ce armă se ia.</li>
+    <li><b>Joacă cu arma aia până ajunge la nivelul scris în dreptul camoului</b> (de ex. <span class="lv" style="margin:0">Nivel 25</span>). Până atunci provocarea e blocată și nu-ți numără nimic.</li>
+    <li><b>Verifică provocarea în joc:</b> Weapons → alegi arma → Gunsmith → Appearance (Camo). Dai pe camoul blocat și vezi dedesubt ce trebuie să faci și cât mai ai.</li>
+    <li><b>Fă provocarea în orice mod:</b> Warzone, Multiplayer sau DMZ. Progresul se adună la aceeași armă, indiferent unde joci. În Warzone numerele sunt de obicei mai mici decât în Multiplayer, dar kill-urile trebuie făcute pe jucători, nu pe boți.</li>
+    <li><b>Ai terminat? Pune camoul pe altă armă:</b> Gunsmith → Appearance → tab-ul <b>Shared</b>. Acolo apar toate camourile Shared pe care le-ai deblocat.</li>
+    <li><b>Bifează-l aici</b>, ca să știi ce ți-a mai rămas. Bifele se salvează doar pe telefonul ăsta.</li>
+  </ol>
+  <div class="tip">💡 <b>Sfaturi:</b> pune-ți token-uri de Double Weapon XP ca să urci arma mai repede la nivel. Fă întâi provocările ușoare (cele cu numere mici în Warzone). Pentru „sprijinit” sau „ghemuit”, joacă defensiv lângă geamuri și ziduri. Dacă cerința de aici nu se potrivește cu ce scrie în joc, ce e în joc are dreptate.</div>
+  <details style="margin-top:10px"><summary style="font-size:14px;padding:4px 0">📚 Ce înseamnă termenii din provocări</summary>
+  <div class="gl">
+    <div><b>Hipfire</b>: tragi fără să ochești (fără să ții click dreapta / L2).</div>
+    <div><b>ADS</b>: tragi ochind, cu click dreapta / L2 ținut.</div>
+    <div><b>Point blank</b>: kill de foarte aproape, practic lipit de inamic.</div>
+    <div><b>Longshot</b>: kill de la distanță mare. Distanța minimă diferă după tipul armei.</div>
+    <div><b>Mounted (sprijinit)</b>: ochești lângă un perete sau o margine și apeși tasta de sprijin, iar arma se fixează.</div>
+    <div><b>Headshot</b>: kill-ul se face cu glonț în cap.</div>
+    <div><b>Double kill</b>: 2 kill-uri unul după altul, foarte repede.</div>
+    <div><b>Fără să reîncarci</b>: faci 2 kill-uri cu același încărcător.</div>
+    <div><b>Fără să mori / fără damage</b>: faci kill-urile la rând fără să mori, respectiv fără să te atingă nimeni.</div>
+    <div><b>Amortizor (suppressor)</b>: pui un muzzle de tip suppressor pe armă.</div>
+    <div><b>Prone / crouch</b>: culcat, respectiv ghemuit.</div>
+    <div><b>Quickscope</b>: la lunetă, ochești și tragi imediat.</div>
+    <div><b>Focus</b>: ții respirația când ochești cu luneta.</div>
+    <div><b>Akimbo</b>: atașament cu care ții câte un pistol în fiecare mână.</div>
+    <div><b>Miri 40mm</b>: lansatorul de grenade pus ca atașament sub armă.</div>
+    <div><b>Lovitură directă</b>: racheta lovește direct inamicul, nu explodează lângă el.</div>
+  </div></details>
+  </details>`;
+}
+
+function renderCamos(){
+  if (!CAMOS) {
+    $app.innerHTML = `<div class="empty">Se încarcă camourile…</div>`;
+    fetch("data/camos.json", {cache: "no-cache"}).then(r => r.json()).then(c => { CAMOS = c; if (view === "camos") renderCamos(); })
+      .catch(err => { $app.innerHTML = `<div class="empty">Nu am putut încărca camourile (${esc(err.message)}).</div>`; });
+    return;
+  }
+  const done = camoDone();
+  const all = CAMOS.weapons.flatMap(w => w.camos.map(c => w.name + "|" + c.name));
+  const nDone = all.filter(k => done[k]).length;
+  const cats = ["Toate", ...new Set(CAMOS.weapons.map(w => w.class))];
+  if (!cats.includes(cat)) cat = "Toate";
+  const ql = q.trim().toLowerCase();
+  const ws = CAMOS.weapons.filter(w => (cat === "Toate" || w.class === cat) &&
+    (!ql || w.name.toLowerCase().includes(ql) || w.camos.some(c => c.name.toLowerCase().includes(ql))));
+  const cards = ws.map(w => {
+    const camos = w.camos.filter(c => !camoOnlyLeft || !done[w.name + "|" + c.name]);
+    if (!camos.length) return "";
+    const rows = camos.map(c => {
+      const k = w.name + "|" + c.name, d = !!done[k];
+      const wz = c.wz ? `<div class="rq wz"><span class="m">WZ</span>${esc(c.wz)}</div>`
+                      : `<div class="rq wz"><span class="m">WZ</span><span style="color:var(--muted)">numărul exact îl vezi în joc</span></div>`;
+      return `<label class="camo${d ? " done" : ""}"><input type="checkbox" data-camo="${esc(k)}"${d ? " checked" : ""}>
+        <div><div><span class="cn">${esc(c.name)}</span><span class="lv">${c.level ? "Nivel " + c.level : "Nivel nepublicat"}</span></div>
+        ${wz}<div class="rq other"><span class="m">MP</span>${esc(c.mp)}</div><div class="rq other"><span class="m">DMZ</span>${esc(c.dmz)}</div>
+        ${c.check ? `<div class="chk">⚠️ ${esc(c.check)}</div>` : ""}</div></label>`;
+    }).join("");
+    const left = w.camos.filter(c => !done[w.name + "|" + c.name]).length;
+    const src = w.sources.map(s => `<a href="${esc(CAMOS.sources[s].url)}" target="_blank" rel="noopener">${esc(CAMOS.sources[s].name)}</a>`).join(", ");
+    return `<div class="card" style="--tc:${left ? "var(--line)" : "var(--accent)"}"><h3><span>${esc(w.name)}</span><span class="pick">${3 - left}/3</span></h3>
+      <div class="meta">${esc(CLASS_RO[w.class] || w.class)}</div>${rows}<div class="src">Surse: ${src}</div></div>`;
+  }).join("");
+  $app.innerHTML = `${camoTutorial()}
+    <div class="prog">Ai bifat <b>${nDone}</b> din <b>${all.length}</b> camouri Shared.</div>
+    <div class="toolbar"><input class="search" id="q" placeholder="Caută armă sau camo…" value="${esc(q)}">
+      <button class="chip${camoOnlyLeft ? " on" : ""}" data-left="1">Doar ce nu am</button></div>
+    <div class="toolbar">${cats.map(c => `<button class="chip${c === cat ? " on" : ""}" data-cat="${esc(c)}">${esc(c === "Toate" ? c : (CLASS_RO[c] || c))}</button>`).join("")}</div>
+    <div class="note">⚠️ ${esc(CAMOS.missing)} Cerințele de aici sunt adunate din ghiduri publice. Dacă în joc scrie altceva, ce scrie în joc are dreptate.</div>
+    <div class="grid">${cards || '<div class="empty">Nimic de arătat.</div>'}</div>`;
+  document.getElementById("tut").addEventListener("toggle", e => { camoTutOpen = e.target.open; });
+  const qi = document.getElementById("q");
+  qi.addEventListener("input", () => { q = qi.value; const pos = qi.selectionStart; renderCamos(); const n = document.getElementById("q"); n.focus(); n.setSelectionRange(pos, pos); });
+}
+
+window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (META && ["br", "crazy", "patches", "camos"].includes(h) && h !== view) { view = h; render(); } });
+
+document.addEventListener("change", e => {
+  const cb = e.target.closest("[data-camo]"); if (!cb) return;
+  const d = camoDone(); if (cb.checked) d[cb.dataset.camo] = 1; else delete d[cb.dataset.camo];
+  camoSave(d); renderCamos();
+});
+
 function render(){
   document.querySelectorAll(".tab").forEach(t => t.classList.toggle("on", t.dataset.view === view));
-  if (view === "patches") renderPatches(); else if (view === "crazy") renderCrazy(); else renderMode(view);
+  if (view === "patches") renderPatches(); else if (view === "crazy") renderCrazy(); else if (view === "camos") renderCamos(); else renderMode(view);
 }
 
 document.addEventListener("click", e => {
   const t = e.target.closest("[data-view]"); if (t) { view = t.dataset.view; cat = "Toate"; q = ""; role = "Toate"; location.hash = view; render(); return; }
   const c = e.target.closest("[data-cat]"); if (c) { cat = c.dataset.cat; render(); return; }
+  const lf = e.target.closest("[data-left]"); if (lf) { camoOnlyLeft = !camoOnlyLeft; render(); return; }
   const rl = e.target.closest("[data-role]"); if (rl) { role = rl.dataset.role; render(); return; }
   const tg = e.target.closest("[data-toggle]"); if (tg) { document.getElementById(tg.dataset.toggle).classList.toggle("open"); return; }
   const cp = e.target.closest("[data-copy]");
@@ -288,7 +405,7 @@ Promise.all([fetch("data/meta.json", {cache: "no-cache"}).then(r => r.json()), f
   .then(([m, p, c]) => {
     META = m; CRAZY = c; PATCHES = p.sort((a, b) => b.date.localeCompare(a.date));
     document.getElementById("sub").textContent = `${m.game} · ${m.season} · date actualizate pe ${fmtDate(m.updated)}`;
-    const h = location.hash.slice(1); if (["br", "crazy", "patches"].includes(h)) view = h;
+    const h = location.hash.slice(1); if (["br", "crazy", "patches", "camos"].includes(h)) view = h;
     render();
   })
   .catch(err => { $app.innerHTML = `<div class="empty">Nu am putut încărca datele (${esc(err.message)}).</div>`; });
