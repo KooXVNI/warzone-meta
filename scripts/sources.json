@@ -42,15 +42,15 @@
     "streamer": {
       "name": "DiazBiffle",
       "url": "https://codmunity.gg/profile/DiazBiffle",
-      "date": "2026-12-04",
+      "date": "2026-12-09",
       "slots": {
         "Optic": "Locus PX3 Canted",
         "Muzzle": "FSS IS300",
         "Barrel": "SA DMN-L 30\"",
-        "Underbarrel": "FSS Fireline Grip",
-        "Magazine": "40 Round Mag"
+        "Magazine": "100 Round Drum",
+        "Rear Grip": "C838 Grip"
       },
-      "note": "Build-ul lui de după patch-ul din 2 dec."
+      "note": "Build-ul lui actualizat pe 9 dec., după patch-ul din 2 dec."
     }
   },
   "WZ.55 Striga|Close Range": {
@@ -245,7 +245,20 @@
           "Ammunition": "7.62x54mmR High Velocity"
         }
       }
-    ]
+    ],
+    "streamer": {
+      "name": "Metaphor",
+      "url": "https://codmunity.gg/profile/Metaphor",
+      "date": "2026-12-08",
+      "slots": {
+        "Optic": "Hanbit 3080 Fireline",
+        "Muzzle": "Gauge-12 Mono",
+        "Barrel": "Haebang RMT762 29\"",
+        "Stock": "TT G76-RP Stock",
+        "Laser": "Schlager Visiv-5"
+      },
+      "note": "Build-ul lui din 8 dec., după patch-ul din 2 dec."
+    }
   },
   "Cronen Osprey|Long Range": {
     "sources": [
@@ -428,6 +441,18 @@
         }
       },
       {
+        "name": "DotEsports",
+        "url": "https://dotesports.com/call-of-duty/guides/best-m4-loadout-mw4-warzone",
+        "date": "2026-11-10",
+        "slots": {
+          "Optic": "Locus PX3 Canted",
+          "Muzzle": "FSS IS300",
+          "Barrel": "16\" Highmark Barrel",
+          "Magazine": "60 Round Drum",
+          "Stock": "PF1 Fixed Stock"
+        }
+      },
+      {
         "name": "Dexerto",
         "url": "https://www.dexerto.com/wikis/warzone/weapons/assault-rifles/m4/",
         "date": "2026-11-04",
@@ -585,7 +610,20 @@
           "Rear Grip": "Matuzek Fire-Pro"
         }
       }
-    ]
+    ],
+    "streamer": {
+      "name": "DiazBiffle",
+      "url": "https://codmunity.gg/profile/DiazBiffle",
+      "date": "2026-12-09",
+      "slots": {
+        "Muzzle": "EXP Forage-HVY",
+        "Underbarrel": "IV-M Hand Stop",
+        "Magazine": "40 Round Mag",
+        "Rear Grip": "Sakin Contour-7",
+        "Stock": "RASH-90 Heavy Stock"
+      },
+      "note": "Build-ul lui actualizat pe 9 dec., după patch-ul din 2 dec."
+    }
   },
   "M4|Sniper Support": {
     "sources": [],
@@ -617,6 +655,39 @@
         "Laser": "Schlager Visiv-5"
       },
       "note": "Build „one shot”. Fără cod de build la sursă."
+    }
+  },
+  "X-58 Nyx|Close Range": {
+    "sources": [],
+    "streamer": {
+      "name": "Metaphor",
+      "url": "https://codmunity.gg/profile/Metaphor",
+      "date": "2026-12-07",
+      "slots": {
+        "Optic": "ZLR Type C",
+        "Barrel": "LX3-V 409mm",
+        "Underbarrel": "Mire-50 Tac Grip",
+        "Rear Grip": "BOK-980",
+        "Stock": "Mugi HUL-73.M Stock"
+      },
+      "note": "Build-ul lui din 7 dec., după patch-ul din 2 dec."
+    }
+  },
+  "Rezi 12|Close Range": {
+    "sources": [],
+    "streamer": {
+      "name": "Metaphor",
+      "url": "https://codmunity.gg/profile/Metaphor",
+      "date": "2026-12-08",
+      "slots": {
+        "Muzzle": "EXP Firelite 12",
+        "Barrel": "ZLR L48 Siege 13\"",
+        "Stock": "No Stock",
+        "Laser": "Schlager Visiv-5",
+        "Guard": "Demo Service-12G",
+        "Apex": "Rezi 12 Enforcer"
+      },
+      "note": "Build-ul lui din 8 dec., cu Apex Rezi 12 Enforcer."
     }
   }
 }

@@ -360,6 +360,39 @@
               "Rezi 12 Enforcer"
             ]
           ]
+        },
+        {
+          "source": {
+            "name": "Metaphor (streamer)",
+            "url": "https://codmunity.gg/profile/Metaphor",
+            "date": "2026-12-08"
+          },
+          "slots": [
+            [
+              "Muzzle",
+              "EXP Firelite 12"
+            ],
+            [
+              "Barrel",
+              "ZLR L48 Siege 13\""
+            ],
+            [
+              "Stock",
+              "No Stock"
+            ],
+            [
+              "Laser",
+              "Schlager Visiv-5"
+            ],
+            [
+              "Guard",
+              "Demo Service-12G"
+            ],
+            [
+              "Apex",
+              "Rezi 12 Enforcer"
+            ]
+          ]
         }
       ]
     },

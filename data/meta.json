@@ -1,7 +1,7 @@
 {
   "game": "Modern Warfare 4",
   "season": "Season 1 Reloaded",
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "modes": {
     "br": {
       "label": "Battle Royale",
@@ -114,8 +114,8 @@
               "streamer": {
                 "name": "DiazBiffle",
                 "url": "https://codmunity.gg/profile/DiazBiffle",
-                "date": "2026-12-04",
-                "note": "Build-ul lui de după patch-ul din 2 dec.",
+                "date": "2026-12-09",
+                "note": "Build-ul lui actualizat pe 9 dec., după patch-ul din 2 dec.",
                 "slots": [
                   [
                     "Optic",
@@ -130,12 +130,136 @@
                     "SA DMN-L 30\""
                   ],
                   [
+                    "Magazine",
+                    "100 Round Drum"
+                  ],
+                  [
+                    "Rear Grip",
+                    "C838 Grip"
+                  ]
+                ]
+              }
+            },
+            {
+              "name": "CSG-35",
+              "category": "SMG",
+              "role": "Close Range",
+              "code": "S01-3MBW3-4W911",
+              "loadout": [
+                [
+                  "Muzzle",
+                  "NIL-RISE 90 Comp"
+                ],
+                [
+                  "Magazine",
+                  "40 Round Mag"
+                ],
+                [
+                  "Rear Grip",
+                  "Matuzek Fire-Pro"
+                ],
+                [
+                  "Stock",
+                  "XRK Slight Stock"
+                ],
+                [
+                  "Laser",
+                  "SZ Gen.6 PEQ"
+                ]
+              ],
+              "loadoutSource": {
+                "name": "CODMunity",
+                "url": "https://codmunity.gg/weapon/mw4/csg-35",
+                "updated": "2026-12-04"
+              },
+              "consensus": {
+                "slots": [
+                  {
+                    "slot": "Muzzle",
+                    "name": "EXP Forage-HVY",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": [
+                      "NIL-RISE 90 Comp (1)"
+                    ]
+                  },
+                  {
+                    "slot": "Magazine",
+                    "name": "40 Round Mag",
+                    "votes": 3,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Stock",
+                    "name": "XRK Slight Stock",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Rear Grip",
+                    "name": "Matuzek Fire-Pro",
+                    "votes": 2,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Laser",
+                    "name": "SZ Gen.6 PEQ",
+                    "votes": 3,
+                    "of": 3,
+                    "split": false,
+                    "alt": []
+                  }
+                ],
+                "sources": [
+                  {
+                    "name": "CODMunity",
+                    "url": "https://codmunity.gg/weapon/mw4/csg-35",
+                    "date": "2026-12-04"
+                  },
+                  {
+                    "name": "GameRant",
+                    "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-warzone-best-meta-csg-35-loadout-build/",
+                    "date": "2026-11-07"
+                  },
+                  {
+                    "name": "Dexerto",
+                    "url": "https://www.dexerto.com/wikis/warzone/weapons/submachine-guns/csg-35/",
+                    "date": "2026-11-04"
+                  }
+                ]
+              },
+              "streamer": {
+                "name": "DiazBiffle",
+                "url": "https://codmunity.gg/profile/DiazBiffle",
+                "date": "2026-12-09",
+                "note": "Build-ul lui actualizat pe 9 dec., după patch-ul din 2 dec.",
+                "slots": [
+                  [
+                    "Muzzle",
+                    "EXP Forage-HVY"
+                  ],
+                  [
                     "Underbarrel",
-                    "FSS Fireline Grip"
+                    "IV-M Hand Stop"
                   ],
                   [
                     "Magazine",
                     "40 Round Mag"
+                  ],
+                  [
+                    "Stock",
+                    "RASH-90 Heavy Stock"
+                  ],
+                  [
+                    "Rear Grip",
+                    "Sakin Contour-7"
                   ]
                 ]
               }
@@ -267,102 +391,6 @@
               }
             },
             {
-              "name": "CSG-35",
-              "category": "SMG",
-              "role": "Close Range",
-              "code": "S01-3MBW3-4W911",
-              "loadout": [
-                [
-                  "Muzzle",
-                  "NIL-RISE 90 Comp"
-                ],
-                [
-                  "Magazine",
-                  "40 Round Mag"
-                ],
-                [
-                  "Rear Grip",
-                  "Matuzek Fire-Pro"
-                ],
-                [
-                  "Stock",
-                  "XRK Slight Stock"
-                ],
-                [
-                  "Laser",
-                  "SZ Gen.6 PEQ"
-                ]
-              ],
-              "loadoutSource": {
-                "name": "CODMunity",
-                "url": "https://codmunity.gg/weapon/mw4/csg-35",
-                "updated": "2026-12-04"
-              },
-              "consensus": {
-                "slots": [
-                  {
-                    "slot": "Muzzle",
-                    "name": "EXP Forage-HVY",
-                    "votes": 2,
-                    "of": 3,
-                    "split": false,
-                    "alt": [
-                      "NIL-RISE 90 Comp (1)"
-                    ]
-                  },
-                  {
-                    "slot": "Magazine",
-                    "name": "40 Round Mag",
-                    "votes": 3,
-                    "of": 3,
-                    "split": false,
-                    "alt": []
-                  },
-                  {
-                    "slot": "Stock",
-                    "name": "XRK Slight Stock",
-                    "votes": 2,
-                    "of": 3,
-                    "split": false,
-                    "alt": []
-                  },
-                  {
-                    "slot": "Rear Grip",
-                    "name": "Matuzek Fire-Pro",
-                    "votes": 2,
-                    "of": 3,
-                    "split": false,
-                    "alt": []
-                  },
-                  {
-                    "slot": "Laser",
-                    "name": "SZ Gen.6 PEQ",
-                    "votes": 3,
-                    "of": 3,
-                    "split": false,
-                    "alt": []
-                  }
-                ],
-                "sources": [
-                  {
-                    "name": "CODMunity",
-                    "url": "https://codmunity.gg/weapon/mw4/csg-35",
-                    "date": "2026-12-04"
-                  },
-                  {
-                    "name": "GameRant",
-                    "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-warzone-best-meta-csg-35-loadout-build/",
-                    "date": "2026-11-07"
-                  },
-                  {
-                    "name": "Dexerto",
-                    "url": "https://www.dexerto.com/wikis/warzone/weapons/submachine-guns/csg-35/",
-                    "date": "2026-11-04"
-                  }
-                ]
-              }
-            },
-            {
               "name": "KG-7 Vulcan",
               "category": "Sniper",
               "role": "Sniper",
@@ -450,6 +478,34 @@
                     "url": "https://www.dexerto.com/wikis/warzone/weapons/sniper-rifles/kg-7-vulcan/",
                     "date": "2026-11-04"
                   }
+                ]
+              },
+              "streamer": {
+                "name": "Metaphor",
+                "url": "https://codmunity.gg/profile/Metaphor",
+                "date": "2026-12-08",
+                "note": "Build-ul lui din 8 dec., după patch-ul din 2 dec.",
+                "slots": [
+                  [
+                    "Optic",
+                    "Hanbit 3080 Fireline"
+                  ],
+                  [
+                    "Muzzle",
+                    "Gauge-12 Mono"
+                  ],
+                  [
+                    "Barrel",
+                    "Haebang RMT762 29\""
+                  ],
+                  [
+                    "Stock",
+                    "TT G76-RP Stock"
+                  ],
+                  [
+                    "Laser",
+                    "Schlager Visiv-5"
+                  ]
                 ]
               }
             }
@@ -1380,8 +1436,8 @@
                   {
                     "slot": "Optic",
                     "name": "Locus PX3 Canted",
-                    "votes": 2,
-                    "of": 3,
+                    "votes": 3,
+                    "of": 4,
                     "split": false,
                     "alt": [
                       "Cronen R808 (1)"
@@ -1390,36 +1446,36 @@
                   {
                     "slot": "Muzzle",
                     "name": "FSS IS300",
-                    "votes": 3,
-                    "of": 3,
+                    "votes": 4,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   },
                   {
                     "slot": "Barrel",
-                    "name": "18\" LE Crosswind",
+                    "name": "16\" Highmark Barrel",
                     "votes": 2,
-                    "of": 3,
-                    "split": false,
+                    "of": 4,
+                    "split": true,
                     "alt": [
-                      "16\" Highmark Barrel (1)"
+                      "18\" LE Crosswind (2)"
                     ]
                   },
                   {
                     "slot": "Magazine",
                     "name": "45 Round Mag",
                     "votes": 2,
-                    "of": 3,
-                    "split": false,
+                    "of": 4,
+                    "split": true,
                     "alt": [
-                      "60 Round Drum (1)"
+                      "60 Round Drum (2)"
                     ]
                   },
                   {
                     "slot": "Ammunition",
                     "name": "5.56 NATO High Velocity",
                     "votes": 2,
-                    "of": 3,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   }
@@ -1434,6 +1490,11 @@
                     "name": "GameRant",
                     "url": "https://gamerant.com/call-of-duty-cod-warzone-best-meta-loadouts-weapon-builds-season-1-mw4/",
                     "date": "2026-11-11"
+                  },
+                  {
+                    "name": "DotEsports",
+                    "url": "https://dotesports.com/call-of-duty/guides/best-m4-loadout-mw4-warzone",
+                    "date": "2026-11-10"
                   },
                   {
                     "name": "Dexerto",
@@ -1676,6 +1737,34 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/best-loadouts/warzone/close-range",
                 "updated": "2026-12-04"
+              },
+              "streamer": {
+                "name": "Metaphor",
+                "url": "https://codmunity.gg/profile/Metaphor",
+                "date": "2026-12-07",
+                "note": "Build-ul lui din 7 dec., după patch-ul din 2 dec.",
+                "slots": [
+                  [
+                    "Optic",
+                    "ZLR Type C"
+                  ],
+                  [
+                    "Barrel",
+                    "LX3-V 409mm"
+                  ],
+                  [
+                    "Underbarrel",
+                    "Mire-50 Tac Grip"
+                  ],
+                  [
+                    "Stock",
+                    "Mugi HUL-73.M Stock"
+                  ],
+                  [
+                    "Rear Grip",
+                    "BOK-980"
+                  ]
+                ]
               }
             },
             {
@@ -1858,6 +1947,38 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/best-loadouts/warzone/close-range",
                 "updated": "2026-12-04"
+              },
+              "streamer": {
+                "name": "Metaphor",
+                "url": "https://codmunity.gg/profile/Metaphor",
+                "date": "2026-12-08",
+                "note": "Build-ul lui din 8 dec., cu Apex Rezi 12 Enforcer.",
+                "slots": [
+                  [
+                    "Muzzle",
+                    "EXP Firelite 12"
+                  ],
+                  [
+                    "Barrel",
+                    "ZLR L48 Siege 13\""
+                  ],
+                  [
+                    "Stock",
+                    "No Stock"
+                  ],
+                  [
+                    "Laser",
+                    "Schlager Visiv-5"
+                  ],
+                  [
+                    "Guard",
+                    "Demo Service-12G"
+                  ],
+                  [
+                    "Apex",
+                    "Rezi 12 Enforcer"
+                  ]
+                ]
               }
             },
             {
