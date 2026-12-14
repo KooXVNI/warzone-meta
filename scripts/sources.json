@@ -244,6 +244,30 @@
           "Comb": "TT Type 40 Comb",
           "Ammunition": "7.62x54mmR High Velocity"
         }
+      },
+      {
+        "name": "TheClick",
+        "url": "https://www.theclick.gg/warzone-season-1-best-sniper-loadouts/",
+        "date": "2026-12-05",
+        "slots": {
+          "Muzzle": "Gauge-12 Mono",
+          "Barrel": "Haebang RMT762 29\"",
+          "Stock": "TT G76-RP Stock",
+          "Ammunition": "7.62x54mmR High Velocity",
+          "Bolt": "KT76 Light Bolt"
+        }
+      },
+      {
+        "name": "DotEsports",
+        "url": "https://dotesports.com/call-of-duty/guides/best-kg-7-vulcan-loadout-mw4-warzone",
+        "date": "2026-11-26",
+        "slots": {
+          "Muzzle": "Gauge-12 Mono",
+          "Barrel": "Haebang RMT762 29\"",
+          "Stock": "Bruen KG-7 Mk. IV",
+          "Ammunition": "7.62x54mmR High Velocity",
+          "Bolt": "KT76 Light Bolt"
+        }
       }
     ],
     "streamer": {
@@ -368,6 +392,18 @@
           "Muzzle": "FSS IS300",
           "Barrel": "Hanbit Lightning-7 465mm",
           "Underbarrel": "FSS Fireline Grip",
+          "Magazine": "60 Round Drum"
+        }
+      },
+      {
+        "name": "DotEsports",
+        "url": "https://dotesports.com/call-of-duty/guides/best-han-86-loadout-mw4-warzone",
+        "date": "2026-11-30",
+        "slots": {
+          "Optic": "Locus PX3 Canted",
+          "Muzzle": "FSS IS300",
+          "Barrel": "Hanbit Lightning-7 465mm",
+          "Underbarrel": "FSS Tac90 Grip",
           "Magazine": "60 Round Drum"
         }
       }
@@ -503,6 +539,18 @@
           "Underbarrel": "MIRE-50 Tac Grip",
           "Stock": "MT-L5 Jinhwa"
         }
+      },
+      {
+        "name": "DotEsports",
+        "url": "https://dotesports.com/call-of-duty/guides/best-ppsh-41-loadout-mw4-warzone",
+        "date": "2026-12-11",
+        "slots": {
+          "Optic": "SZ Prima-4 DOT",
+          "Barrel": "Hanbit Chimmuk-Inti",
+          "Underbarrel": "FSS Tac90 Grip",
+          "Stock": "MT-L5 Jinhwa",
+          "Laser": "Schlager Visiv-5"
+        }
       }
     ],
     "streamer": {
@@ -609,6 +657,18 @@
           "Magazine": "40 Round Mag",
           "Rear Grip": "Matuzek Fire-Pro"
         }
+      },
+      {
+        "name": "FPSMeta",
+        "url": "https://fpsmeta.gg/warzone-meta",
+        "date": "2026-12-14",
+        "slots": {
+          "Muzzle": "RTR-8 Pro",
+          "Underbarrel": "IV-M Hand Stop",
+          "Magazine": "40 Round Mag",
+          "Rear Grip": "Sakin Contour-7",
+          "Stock": "RASH-90 Heavy Stock"
+        }
       }
     ],
     "streamer": {
@@ -642,7 +702,32 @@
     }
   },
   "Astaroth .57|Sniper": {
-    "sources": [],
+    "sources": [
+      {
+        "name": "CODMunity",
+        "url": "https://codmunity.gg/best-loadouts/warzone/sniper",
+        "date": "2026-12-04",
+        "slots": {
+          "Muzzle": "Usenko 900 BL-X",
+          "Barrel": "FTAC Harbinger 45\"",
+          "Stock": "Usenko V8-LKR",
+          "Laser": "Schlager Visiv-5",
+          "Ammunition": ".57 Cal High Velocity"
+        }
+      },
+      {
+        "name": "TheClick",
+        "url": "https://www.theclick.gg/warzone-season-1-best-sniper-loadouts/",
+        "date": "2026-12-05",
+        "slots": {
+          "Muzzle": "Usenko 900 BL-X",
+          "Barrel": "FTAC Harbinger 45\"",
+          "Stock": "Usenko V8-LKR",
+          "Laser": "Schlager Visiv-5",
+          "Ammunition": ".57 Cal High Velocity"
+        }
+      }
+    ],
     "streamer": {
       "name": "Booya",
       "url": "https://bestloadout.com/loadouts/sniper/astaroth-57-new-meta-loadout-sniper-one-shot-by-booya-season-15-warzone",

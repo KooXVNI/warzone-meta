@@ -178,17 +178,18 @@
                     "slot": "Muzzle",
                     "name": "EXP Forage-HVY",
                     "votes": 2,
-                    "of": 3,
+                    "of": 4,
                     "split": false,
                     "alt": [
-                      "NIL-RISE 90 Comp (1)"
+                      "NIL-RISE 90 Comp (1)",
+                      "RTR-8 Pro (1)"
                     ]
                   },
                   {
                     "slot": "Magazine",
                     "name": "40 Round Mag",
-                    "votes": 3,
-                    "of": 3,
+                    "votes": 4,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   },
@@ -196,23 +197,27 @@
                     "slot": "Stock",
                     "name": "XRK Slight Stock",
                     "votes": 2,
-                    "of": 3,
+                    "of": 4,
                     "split": false,
-                    "alt": []
+                    "alt": [
+                      "RASH-90 Heavy Stock (1)"
+                    ]
                   },
                   {
                     "slot": "Rear Grip",
                     "name": "Matuzek Fire-Pro",
                     "votes": 2,
-                    "of": 3,
+                    "of": 4,
                     "split": false,
-                    "alt": []
+                    "alt": [
+                      "Sakin Contour-7 (1)"
+                    ]
                   },
                   {
                     "slot": "Laser",
                     "name": "SZ Gen.6 PEQ",
                     "votes": 3,
-                    "of": 3,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   }
@@ -232,6 +237,11 @@
                     "name": "Dexerto",
                     "url": "https://www.dexerto.com/wikis/warzone/weapons/submachine-guns/csg-35/",
                     "date": "2026-11-04"
+                  },
+                  {
+                    "name": "FPSMeta",
+                    "url": "https://fpsmeta.gg/warzone-meta",
+                    "date": "2026-12-14"
                   }
                 ]
               },
@@ -299,10 +309,23 @@
               "consensus": {
                 "slots": [
                   {
+                    "slot": "Optic",
+                    "name": "SZ Prima-4 DOT",
+                    "votes": 1,
+                    "of": 4,
+                    "split": true,
+                    "alt": [
+                      "ZLR Type C (1)",
+                      "Underbarrel: MIRE-50 Tac Grip (1)",
+                      "Underbarrel: FSS Tac90 Grip (1)",
+                      "Magazine: 53 Round Mag (2)"
+                    ]
+                  },
+                  {
                     "slot": "Muzzle",
                     "name": "FTAC Silent Recon",
                     "votes": 2,
-                    "of": 3,
+                    "of": 4,
                     "split": false,
                     "alt": [
                       "Full Port Comp (1)"
@@ -312,33 +335,26 @@
                     "slot": "Barrel",
                     "name": "Hanbit RDR-Tiger 50",
                     "votes": 2,
-                    "of": 3,
+                    "of": 4,
                     "split": false,
                     "alt": [
-                      "TT Banseok-24N (1)"
+                      "TT Banseok-24N (1)",
+                      "Hanbit Chimmuk-Inti (1)"
                     ]
-                  },
-                  {
-                    "slot": "Magazine",
-                    "name": "53 Round Mag",
-                    "votes": 2,
-                    "of": 3,
-                    "split": false,
-                    "alt": []
                   },
                   {
                     "slot": "Stock",
                     "name": "MT-L5 Jinhwa",
-                    "votes": 3,
-                    "of": 3,
+                    "votes": 4,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   },
                   {
                     "slot": "Laser",
                     "name": "Schlager Visiv-5",
-                    "votes": 2,
-                    "of": 3,
+                    "votes": 3,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   }
@@ -358,6 +374,11 @@
                     "name": "Dexerto",
                     "url": "https://www.dexerto.com/wikis/warzone/weapons/submachine-guns/pp-41/",
                     "date": "2026-11-04"
+                  },
+                  {
+                    "name": "DotEsports",
+                    "url": "https://dotesports.com/call-of-duty/guides/best-ppsh-41-loadout-mw4-warzone",
+                    "date": "2026-12-11"
                   }
                 ]
               },
@@ -427,44 +448,44 @@
                   {
                     "slot": "Muzzle",
                     "name": "Gauge-12 Mono",
-                    "votes": 2,
-                    "of": 2,
+                    "votes": 4,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   },
                   {
                     "slot": "Barrel",
                     "name": "Haebang RMT762 29\"",
-                    "votes": 2,
-                    "of": 2,
+                    "votes": 4,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   },
                   {
                     "slot": "Stock",
                     "name": "TT G76-RP Stock",
-                    "votes": 2,
-                    "of": 2,
+                    "votes": 3,
+                    "of": 4,
                     "split": false,
-                    "alt": []
+                    "alt": [
+                      "Bruen KG-7 Mk. IV (1)"
+                    ]
                   },
                   {
                     "slot": "Ammunition",
                     "name": "7.62x54mmR High Velocity",
-                    "votes": 2,
-                    "of": 2,
+                    "votes": 4,
+                    "of": 4,
                     "split": false,
                     "alt": []
                   },
                   {
                     "slot": "Bolt",
                     "name": "KT76 Light Bolt",
-                    "votes": 1,
-                    "of": 2,
-                    "split": true,
-                    "alt": [
-                      "Comb: TT Type 40 Comb (1)"
-                    ]
+                    "votes": 3,
+                    "of": 4,
+                    "split": false,
+                    "alt": []
                   }
                 ],
                 "sources": [
@@ -477,6 +498,16 @@
                     "name": "Dexerto",
                     "url": "https://www.dexerto.com/wikis/warzone/weapons/sniper-rifles/kg-7-vulcan/",
                     "date": "2026-11-04"
+                  },
+                  {
+                    "name": "TheClick",
+                    "url": "https://www.theclick.gg/warzone-season-1-best-sniper-loadouts/",
+                    "date": "2026-12-05"
+                  },
+                  {
+                    "name": "DotEsports",
+                    "url": "https://dotesports.com/call-of-duty/guides/best-kg-7-vulcan-loadout-mw4-warzone",
+                    "date": "2026-11-26"
                   }
                 ]
               },
@@ -864,47 +895,47 @@
                     "slot": "Optic",
                     "name": "Cronen R808",
                     "votes": 2,
-                    "of": 4,
-                    "split": false,
+                    "of": 5,
+                    "split": true,
                     "alt": [
-                      "Locus PX3 Canted (1)",
+                      "Locus PX3 Canted (2)",
                       "GL K230 (1)"
                     ]
                   },
                   {
                     "slot": "Muzzle",
                     "name": "FSS IS300",
-                    "votes": 4,
-                    "of": 4,
+                    "votes": 5,
+                    "of": 5,
                     "split": false,
                     "alt": []
                   },
                   {
                     "slot": "Barrel",
                     "name": "Hanbit Lightning-7 465mm",
-                    "votes": 4,
-                    "of": 4,
+                    "votes": 5,
+                    "of": 5,
                     "split": false,
                     "alt": []
                   },
                   {
-                    "slot": "Magazine",
-                    "name": "60 Round Drum",
-                    "votes": 3,
-                    "of": 4,
+                    "slot": "Underbarrel",
+                    "name": "FSS Fireline Grip",
+                    "votes": 2,
+                    "of": 5,
                     "split": false,
                     "alt": [
-                      "45 Round Mag (1)"
+                      "FSS Tac90 Grip (1)"
                     ]
                   },
                   {
-                    "slot": "Ammunition",
-                    "name": "5.56 NATO High Velocity",
-                    "votes": 2,
-                    "of": 4,
-                    "split": true,
+                    "slot": "Magazine",
+                    "name": "60 Round Drum",
+                    "votes": 4,
+                    "of": 5,
+                    "split": false,
                     "alt": [
-                      "Underbarrel: FSS Fireline Grip (2)"
+                      "45 Round Mag (1)"
                     ]
                   }
                 ],
@@ -928,6 +959,11 @@
                     "name": "FPSMeta",
                     "url": "https://fpsmeta.gg/warzone-meta",
                     "date": "2026-11-16"
+                  },
+                  {
+                    "name": "DotEsports",
+                    "url": "https://dotesports.com/call-of-duty/guides/best-han-86-loadout-mw4-warzone",
+                    "date": "2026-11-30"
                   }
                 ]
               },
@@ -2115,6 +2151,62 @@
                 "name": "CODMunity",
                 "url": "https://codmunity.gg/best-loadouts/warzone/sniper",
                 "updated": "2026-12-04"
+              },
+              "consensus": {
+                "slots": [
+                  {
+                    "slot": "Muzzle",
+                    "name": "Usenko 900 BL-X",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Barrel",
+                    "name": "FTAC Harbinger 45\"",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Stock",
+                    "name": "Usenko V8-LKR",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Ammunition",
+                    "name": ".57 Cal High Velocity",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  },
+                  {
+                    "slot": "Laser",
+                    "name": "Schlager Visiv-5",
+                    "votes": 2,
+                    "of": 2,
+                    "split": false,
+                    "alt": []
+                  }
+                ],
+                "sources": [
+                  {
+                    "name": "CODMunity",
+                    "url": "https://codmunity.gg/best-loadouts/warzone/sniper",
+                    "date": "2026-12-04"
+                  },
+                  {
+                    "name": "TheClick",
+                    "url": "https://www.theclick.gg/warzone-season-1-best-sniper-loadouts/",
+                    "date": "2026-12-05"
+                  }
+                ]
               },
               "streamer": {
                 "name": "Booya",
